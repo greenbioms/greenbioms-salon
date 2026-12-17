@@ -36,7 +36,8 @@
     var declared = parseFloat(p.getAttribute('data-duration'));
     if (isFinite(declared) && declared > 0) {
       seek.max = declared;
-      if (dur) dur.textContent = fmt(Math.round(declared));
+      /* 전체 길이 문구는 HTML에 적힌 값을 그대로 둡니다(원본 길이와 반올림 기준이 달라지지 않도록). */
+      if (dur && !dur.textContent.trim()) dur.textContent = fmt(Math.round(declared));
     }
 
     var paint = function () {
