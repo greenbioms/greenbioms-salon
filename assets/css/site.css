@@ -779,6 +779,10 @@ table.grid{width:100%;border-collapse:collapse;font-size:13.5px;min-width:620px}
 .cover--graphite .cover__moon{background:radial-gradient(circle at 36% 34%,#eef2ef 0%,#bcc8c2 55%,#7f948c 100%);box-shadow:0 0 70px 10px rgba(188,200,194,.18)}
 .cover--electrolyte{background:radial-gradient(120% 100% at 78% 8%,#1f6f8c 0%,#12455c 46%,#07202b 100%)}
 .cover--electrolyte .cover__moon{background:radial-gradient(circle at 36% 34%,#e0f4fb 0%,#a2d5e8 55%,#5f9cb6 100%);box-shadow:0 0 70px 10px rgba(162,213,232,.22)}
+.cover--nickel{background:radial-gradient(120% 100% at 78% 8%,#9c5228 0%,#4d2416 46%,#1c0d07 100%)}
+.cover--nickel .cover__moon{background:radial-gradient(circle at 36% 34%,#ffe3c4 0%,#e3a273 55%,#a4603a 100%);box-shadow:0 0 70px 10px rgba(227,162,115,.22)}
+.cover--separator{background:radial-gradient(120% 100% at 78% 8%,#3e5d66 0%,#20363d 46%,#0a1519 100%)}
+.cover--separator .cover__moon{background:radial-gradient(circle at 36% 34%,#eaf3f7 0%,#bfd2da 55%,#7f9aa4 100%);box-shadow:0 0 70px 10px rgba(191,210,218,.20)}
 .cover__title--word-sm{font-size:13px;letter-spacing:.06em}
 
 /* 4컷 연구실 — 2·3화 카드 */
