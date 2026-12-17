@@ -2,9 +2,16 @@
 
 그린바이오소재과학의 취미 작품 다섯 갈래, 여섯 편을 한곳에서 보고 듣는 **무료 정적 웹진**입니다.
 
-- 최종 업데이트: **2026-12-16 (KST)**
+- 최종 업데이트: **2026-12-17 (KST)**
 - 구성: `index.html` + `assets/` (CSS · JS · 웹폰트 · 미디어 · 이미지)
-- 미리보기: `preview_desktop.png` (1440px) · `preview_mobile.png` (390px)
+- 미리보기: `live_salon.png` (라이브 1920px) · `live_salon_radio.png` · `live_salon_shorts.png` · `live_salon_lightbox.png` · `preview_desktop.png` · `preview_mobile.png`
+
+## 배포
+
+- 저장소: <https://github.com/greenbioms/greenbioms-salon> (Public) — 회사 본체 사이트 `greenbioms/greenbioms-web`와 분리했습니다.
+- 열람 주소(GitHub Pages): <https://greenbioms.github.io/greenbioms-salon/>
+- Cloudflare Pages(`*.pages.dev`) 연결은 Cloudflare 로그인(2단계 인증) 후에 추가할 수 있습니다. 정적 파일이라 Build command 없이 루트 `/`를 그대로 배포하면 됩니다.
+- `preview_*.png`·`live_*.png` 미리보기 스크린샷은 저장소에 올리지 않습니다(`.gitignore`).
 
 ## 여는 방법
 
