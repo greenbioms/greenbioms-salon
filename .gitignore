@@ -1,0 +1,4 @@
+# 저장소에 올리지 않는 파일 (미리보기·임시 스크린샷)
+preview_*.png
+tmp_*.png
+live_*.png
