@@ -1,4 +1,4 @@
-/* 그린바이오 과학 살롱 — interactions */
+/* 그린바이오 과학 살롱 — interactions (VOL.01 · 14편) */
 (function () {
   'use strict';
 
@@ -10,10 +10,15 @@
     return m + ':' + (r < 10 ? '0' + r : String(r));
   };
 
+  var videos = Array.prototype.slice.call(document.querySelectorAll('video'));
+
+  var pauseVideos = function (except) {
+    videos.forEach(function (v) { if (v !== except) v.pause(); });
+  };
+
   /* ---------- audio players ---------- */
   var players = Array.prototype.slice.call(document.querySelectorAll('[data-player]'));
   var audios = [];
-  var musicCard = document.getElementById('musicCard');
 
   players.forEach(function (p) {
     var audio = p.querySelector('audio');
@@ -51,8 +56,7 @@
     btn.addEventListener('click', function () {
       if (audio.paused) {
         audios.forEach(function (a) { if (a !== audio) a.pause(); });
-        var v = document.getElementById('shortVideo');
-        if (v) v.pause();
+        pauseVideos(null);
         var playing = audio.play();
         if (playing && playing.catch) playing.catch(function () {});
       } else {
@@ -63,14 +67,17 @@
     audio.addEventListener('play', function () {
       p.classList.add('is-playing');
       btn.setAttribute('aria-label', baseLabel.replace('재생', '일시정지'));
-      if (musicCard && p.closest('#musicCard')) musicCard.classList.add('is-playing');
+      var card = p.closest('.music');
+      if (card) card.classList.add('is-playing');
       audios.forEach(function (a) { if (a !== audio) a.pause(); });
+      pauseVideos(null);
     });
 
     audio.addEventListener('pause', function () {
       p.classList.remove('is-playing');
       btn.setAttribute('aria-label', baseLabel);
-      if (musicCard && p.closest('#musicCard')) musicCard.classList.remove('is-playing');
+      var card = p.closest('.music');
+      if (card) card.classList.remove('is-playing');
     });
 
     audio.addEventListener('ended', function () {
@@ -95,11 +102,14 @@
     sync();
   });
 
-  /* ---------- video chapters ---------- */
-  var video = document.getElementById('shortVideo');
-  if (video) {
+  /* ---------- video chapters (편마다 독립) ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-short]'), function (card) {
+    var video = card.querySelector('video');
+    if (!video) return;
+
     video.addEventListener('play', function () {
       audios.forEach(function (a) { a.pause(); });
+      pauseVideos(video);
     });
 
     var blobFallback = false;
@@ -113,8 +123,7 @@
     var jumpTo = function (t) {
       var end = video.seekable.length ? video.seekable.end(video.seekable.length - 1) : 0;
       if (end >= t || blobFallback) { playFrom(t); return; }
-      /* Some simple static servers do not answer HTTP Range requests, so the
-         browser cannot seek. Fetch the clip once as a blob and seek inside it. */
+      /* Range 요청을 지원하지 않는 정적 서버를 위한 폴백: 한 번 blob으로 받아 그 안에서 이동 */
       blobFallback = true;
       fetch(video.currentSrc || video.src)
         .then(function (r) {
@@ -133,31 +142,43 @@
         });
     };
 
-    Array.prototype.forEach.call(document.querySelectorAll('.chapters button[data-time]'), function (b) {
+    Array.prototype.forEach.call(card.querySelectorAll('.chapters button[data-time]'), function (b) {
       b.addEventListener('click', function () {
         var t = parseFloat(b.getAttribute('data-time'));
         if (!isFinite(t)) return;
         audios.forEach(function (a) { a.pause(); });
+        pauseVideos(video);
         jumpTo(t);
         video.focus({ preventScroll: true });
       });
     });
-  }
+  });
 
-  /* ---------- lightbox ---------- */
+  /* ---------- lightbox (작품마다) ---------- */
   var lb = document.getElementById('lightbox');
-  var frame = document.querySelector('[data-lightbox="toon"]');
+  var lbImg = lb ? lb.querySelector('img') : null;
+  var lbCap = lb ? lb.querySelector('figcaption') : null;
   var lastFocus = null;
 
   var openLb = function (e) {
     if (!lb) return;
-    if (e) e.preventDefault();
+    e.preventDefault();
+    var link = e.currentTarget;
+    var src = link.getAttribute('href') || link.getAttribute('data-src');
+    var inner = link.querySelector('img');
+    var caption = link.getAttribute('data-caption');
+    if (lbImg && src) lbImg.src = src;
+    if (lbImg) {
+      lbImg.alt = (inner && inner.alt) ? inner.alt : '4컷 만화 크게 보기';
+    }
+    if (lbCap && caption) lbCap.textContent = caption;
     lastFocus = document.activeElement;
     lb.hidden = false;
     document.body.classList.add('is-locked');
     var close = lb.querySelector('.lightbox__close');
     if (close) close.focus();
   };
+
   var closeLb = function () {
     if (!lb || lb.hidden) return;
     lb.hidden = true;
@@ -165,7 +186,9 @@
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   };
 
-  if (frame) frame.addEventListener('click', openLb);
+  Array.prototype.forEach.call(document.querySelectorAll('[data-lightbox]'), function (frame) {
+    frame.addEventListener('click', openLb);
+  });
   if (lb) {
     lb.addEventListener('click', function (e) {
       if (e.target === lb || (e.target.closest && e.target.closest('.lightbox__close'))) closeLb();
