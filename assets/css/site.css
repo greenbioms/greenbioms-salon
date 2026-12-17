@@ -769,3 +769,89 @@ table.grid{width:100%;border-collapse:collapse;font-size:13.5px;min-width:620px}
   *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
   .reveal{opacity:1;transform:none}
 }
+
+/* ============================================================
+   VOL.01 · 14편 확장 (2026-12-17)
+   ============================================================ */
+
+/* radio 3·4화 커버 변형 */
+.cover--graphite{background:radial-gradient(120% 100% at 78% 8%,#3d4b45 0%,#1e2c27 46%,#0a1511 100%)}
+.cover--graphite .cover__moon{background:radial-gradient(circle at 36% 34%,#eef2ef 0%,#bcc8c2 55%,#7f948c 100%);box-shadow:0 0 70px 10px rgba(188,200,194,.18)}
+.cover--electrolyte{background:radial-gradient(120% 100% at 78% 8%,#1f6f8c 0%,#12455c 46%,#07202b 100%)}
+.cover--electrolyte .cover__moon{background:radial-gradient(circle at 36% 34%,#e0f4fb 0%,#a2d5e8 55%,#5f9cb6 100%);box-shadow:0 0 70px 10px rgba(162,213,232,.22)}
+.cover__title--word-sm{font-size:13px;letter-spacing:.06em}
+
+/* 4컷 연구실 — 2·3화 카드 */
+.toon-gallery{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,28px);margin-top:28px}
+.toon-card{
+  display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
+  border-radius:24px;padding:clamp(12px,1.8vw,18px);box-shadow:var(--shadow);
+}
+.toon-card .toon__frame{border-radius:12px}
+.toon-card__body{padding:16px 6px 4px;display:flex;flex-direction:column;flex:1}
+.toon-card h3{font-size:clamp(1.15rem,1.9vw,1.4rem);font-weight:800;letter-spacing:-.03em;line-height:1.32;color:var(--ink);margin:6px 0 4px;text-wrap:balance}
+.toon-card .sub{font-family:var(--serif);font-style:italic;font-size:13px;color:var(--muted)}
+.toon-card__desc{margin-top:10px;font-size:14px;line-height:1.75;color:#3c5749}
+.panels--sm{grid-template-columns:1fr 1fr;gap:12px 14px;margin-top:18px}
+.panels--sm li{padding-top:9px}
+.panels--sm span{font-size:12px;line-height:1.6}
+.panels--sm q{font-size:11.5px;margin-top:4px}
+.toon-card__foot{margin-top:16px;padding-top:13px;border-top:1px solid var(--line);font-size:12px;line-height:1.72;color:#3f5a4b}
+.toon-card__foot b{color:var(--ink)}
+.toon-card__ep{margin-top:9px;font-size:11px;letter-spacing:.04em;color:var(--muted)}
+
+/* 1분 쇼츠 — 3편 리스트 */
+.shorts-list{display:grid;gap:clamp(18px,2.6vw,26px)}
+.short-card{
+  display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);
+  gap:clamp(24px,4vw,52px);align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:26px;
+  padding:clamp(16px,2.4vw,26px);box-shadow:var(--shadow);
+}
+.short-card .phone{max-width:258px}
+.short-card .shorts__body{padding:2px}
+.short-card .shorts__body h3{font-size:clamp(1.3rem,2.1vw,1.65rem)}
+.short-card .chapters{margin-top:18px}
+.short-card .chapters button{padding:10px 4px}
+.short-card .chapters b{font-size:13.5px}
+.short-card .chapters span{font-size:12px}
+.short-card__note{
+  margin-top:16px;padding:11px 14px;background:var(--mint-2);border:1px solid var(--line);
+  border-radius:12px;font-size:12.5px;line-height:1.7;color:#3c5749;
+}
+.short-card__note b{color:var(--ink)}
+
+/* 작업실 사운드 — 3곡 */
+.music-list{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,24px)}
+.music-list > .music:first-child{grid-column:1/-1}
+.music--sm{
+  grid-template-columns:minmax(0,1fr);gap:0;padding:clamp(22px,3vw,32px);
+  border-radius:26px;align-items:start;
+}
+.music--sm::before{background:radial-gradient(70% 60% at 50% 0%,rgba(201,162,74,.2),transparent 66%)}
+.music--sm .disc-wrap{margin-bottom:20px}
+.music--sm .disc{width:min(148px,40vw)}
+.music--sm .disc__txt{font-size:7px}
+.music--sm h3{font-size:clamp(1.25rem,1.9vw,1.5rem)}
+.music--sm .music__desc{font-size:13.5px}
+.music--sm .track-info{margin-top:16px}
+.music--sm .track-info div{padding-right:14px;margin-right:14px}
+.music--sm .track-info dd{font-size:12px}
+.music--sm .player{margin-top:18px}
+.music--sm .fold{margin-top:14px}
+
+@media (max-width:1040px){
+  .short-card{grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:30px}
+  .short-card .phone{max-width:230px}
+}
+@media (max-width:860px){
+  .toon-gallery{grid-template-columns:1fr}
+  .short-card{grid-template-columns:minmax(0,1fr);gap:24px;padding:18px}
+  .short-card .phone{max-width:244px;margin-inline:auto}
+  .music-list{grid-template-columns:minmax(0,1fr)}
+  .music--sm .disc-wrap{margin-bottom:16px}
+}
+@media (max-width:620px){
+  .panels--sm{grid-template-columns:1fr}
+  .short-card .shorts__body h3{font-size:1.25rem}
+}
