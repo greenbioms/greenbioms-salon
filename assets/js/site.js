@@ -1,4 +1,4 @@
-/* 그린바이오 과학 살롱 — interactions (VOL.01 · 14편) */
+/* 그린바이오 과학 살롱 — interactions (VOL.01 · 21편) */
 (function () {
   'use strict';
 
