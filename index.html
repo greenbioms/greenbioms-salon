@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>그린바이오 과학 살롱 · VOL.01 — 다섯 가지 취미로 여는 작은 과학 살롱</title>
+<meta name="description" content="밤 10시 과학 라디오, 4컷 연구실, 1분 과학 쇼츠, 작업실 사운드, 주말 호기심 노트. 그린바이오소재과학의 취미 작품을 한곳에서 보고 듣는 무료 웹진 아카이브.">
+<meta name="theme-color" content="#0e3a24">
+<meta name="author" content="그린바이오소재과학">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="그린바이오 과학 살롱">
+<meta property="og:title" content="그린바이오 과학 살롱 · VOL.01">
+<meta property="og:description" content="밤 10시 과학 라디오에서 주말 호기심 노트까지. 다섯 갈래, 여섯 작품을 한곳에 모은 작은 과학 살롱.">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로 가기</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="그린바이오 과학 살롱, 맨 위로">
+      <svg class="brand__mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <rect width="40" height="40" rx="12" fill="#0e3a24"/>
+        <path d="M11 27.5c0-8.6 6.2-14 16-14 0 9.6-5.4 16-14 16" stroke="#e6cd93" stroke-width="1.7" stroke-linejoin="round"/>
+        <path d="M12.5 28.5c2.8-6.4 6.4-10.3 12-13.2" stroke="#e6cd93" stroke-width="1.7" stroke-linecap="round"/>
+        <circle cx="28.6" cy="11.6" r="1.9" fill="#e6cd93"/>
+      </svg>
+      <span class="brand__txt"><b>그린바이오 과학 살롱</b><span>SCIENCE SALON · VOL.01</span></span>
+    </a>
+    <nav class="nav" aria-label="작품 목차">
+      <a href="#radio">라디오</a>
+      <a href="#toon">4컷 만화</a>
+      <a href="#shorts">쇼츠</a>
+      <a href="#music">사운드</a>
+      <a href="#note">주말 노트</a>
+    </nav>
+    <div class="header-meta">
+      <b>ARCHIVE</b>
+      <span>최종 업데이트 2026-12-16 (KST)</span>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <span class="hero__word" aria-hidden="true">Salon</span>
+    <div class="wrap hero__grid">
+      <div>
+        <p class="hero__kicker">Green Bio Materials Science · Hobby Archive</p>
+        <h1>다섯 가지 취미로 여는,<br><em>작은 과학 살롱</em></h1>
+        <p class="hero__sub">밤 열 시의 라디오에서 주말의 호기심 노트까지. 일 밖에서 만든 과학 이야기를 한곳에 모았습니다. 보고, 듣고, 천천히 읽어 주세요.</p>
+        <p class="hero__en">— a quiet salon of science &amp; making, vol. 01</p>
+        <div class="hero__actions">
+          <a class="btn btn--gold" href="#radio">
+            작품 둘러보기
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#note">이번 주말 노트</a>
+        </div>
+        <div class="hero__stats">
+          <div><b>5</b><span>갈래의 취미</span></div>
+          <div><b>6</b><span>수록 작품</span></div>
+          <div><b>4:56</b><span>라디오 재생 시간</span></div>
+          <div><b>2026.12</b><span>VOL.01</span></div>
+        </div>
+      </div>
+
+      <div class="collage" aria-label="작품 미리보기">
+        <a class="tile tile--wide tile--radio" href="#radio">
+          <span class="tile__bg" aria-hidden="true"></span>
+          <span class="wave" aria-hidden="true">
+            <i style="--h:30%"></i><i style="--h:52%"></i><i style="--h:38%"></i><i style="--h:76%"></i><i style="--h:58%"></i><i style="--h:92%"></i><i style="--h:44%"></i><i style="--h:66%"></i><i style="--h:34%"></i><i style="--h:80%"></i><i style="--h:50%"></i><i style="--h:62%"></i><i style="--h:28%"></i><i style="--h:70%"></i><i style="--h:42%"></i><i style="--h:56%"></i>
+          </span>
+          <span class="tile__label">
+            <span><b>밤 10시 과학 라디오</b><span>제1화 리튬 · 제2화 코발트</span></span>
+            <span class="tile__tag">AUDIO</span>
+          </span>
+        </a>
+        <a class="tile tile--toon" href="#toon">
+          <span class="tile__bg" aria-hidden="true"></span>
+          <span class="tile__label">
+            <span><b>4컷 연구실</b><span>실험실 막내 리튬</span></span>
+            <span class="tile__tag">TOON</span>
+          </span>
+        </a>
+        <a class="tile tile--shorts" href="#shorts">
+          <span class="tile__bg" aria-hidden="true"></span>
+          <span class="tile__label">
+            <span><b>1분 과학 쇼츠</b><span>양극재, NCM vs LFP</span></span>
+            <span class="tile__tag">VIDEO</span>
+          </span>
+        </a>
+        <a class="tile tile--music" href="#music">
+          <span class="tile__bg" aria-hidden="true"></span>
+          <span class="mini-disc" aria-hidden="true"></span>
+          <span class="tile__label">
+            <span><b>작업실 사운드</b><span>밤 10시 로파이</span></span>
+            <span class="tile__tag">MUSIC</span>
+          </span>
+        </a>
+        <a class="tile tile--weekend" href="#note">
+          <span class="tile__bg" aria-hidden="true"></span>
+          <span class="tile__label">
+            <span><b>주말 호기심 노트</b><span>12.19–20 서울</span></span>
+            <span class="tile__tag">NOTE</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="toc-section" aria-labelledby="toc-title">
+    <div class="wrap">
+      <div class="toc-head">
+        <div>
+          <p>CONTENTS</p>
+          <h2 id="toc-title">이번 호의 여섯 작품</h2>
+        </div>
+        <span>2026년 12월호 · 무료 열람</span>
+      </div>
+      <nav class="toc" aria-label="이번 호 목차">
+        <a href="#radio">
+          <span class="toc__no">01</span>
+          <span class="toc__title">밤 10시 과학 라디오<small>리튬의 기원 · 코발트, 피의 광물</small></span>
+          <span class="toc__fmt">오디오 에세이 2화</span>
+          <span class="toc__time">2:24 + 2:32</span>
+          <span class="toc__arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="#toon">
+          <span class="toc__no">02</span>
+          <span class="toc__title">4컷 연구실<small>실험실 막내 리튬의 이중생활</small></span>
+          <span class="toc__fmt">네 컷 만화</span>
+          <span class="toc__time">1화</span>
+          <span class="toc__arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="#shorts">
+          <span class="toc__no">03</span>
+          <span class="toc__title">1분 과학 모션 쇼츠<small>양극재가 뭐길래 — NCM vs LFP</small></span>
+          <span class="toc__fmt">세로 영상</span>
+          <span class="toc__time">0:42</span>
+          <span class="toc__arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="#music">
+          <span class="toc__no">04</span>
+          <span class="toc__title">작업실 사운드·징글<small>밤 10시 작업실 로파이</small></span>
+          <span class="toc__fmt">음악 1곡</span>
+          <span class="toc__time">1:00</span>
+          <span class="toc__arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="#note">
+          <span class="toc__no">05</span>
+          <span class="toc__title">주말 호기심 노트<small>2026-12-19~20, 서울에서 문 여는 네 곳</small></span>
+          <span class="toc__fmt">큐레이션 노트</span>
+          <span class="toc__time">1호</span>
+          <span class="toc__arrow" aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- 01 RADIO ==================================================== -->
+  <section class="section section--tint" id="radio" aria-labelledby="radio-title">
+    <div class="wrap">
+      <div class="chapter reveal">
+        <span class="chapter__num" aria-hidden="true">01</span>
+        <div>
+          <p class="kicker">🎙️ Audio Essay</p>
+          <h2 id="radio-title">밤 10시 과학 라디오</h2>
+          <p class="chapter__lede">하루를 마무리하는 시간, 목소리로 듣는 과학 이야기. 제1화 리튬의 기원과 제2화 코발트, 두 편을 에세이와 낭독 음성으로 함께 담았습니다.</p>
+        </div>
+        <div class="chapter__meta"><b>2화 · 4분 56초</b><span>낭독 음성 + 원고</span></div>
+      </div>
+
+      <article class="feature reveal">
+        <div class="cover" aria-hidden="true">
+          <span class="cover__moon"></span>
+          <span class="cover__orbit"></span>
+          <span class="cover__label">Original Audio · Night Science</span>
+          <div class="cover__body">
+            <p class="cover__ep">EP.01 / 2026</p>
+            <p class="cover__title">리튬은 원래<br>어디서 왔을까</p>
+          </div>
+          <div class="cover__foot"><span>밤 10시 과학 라디오</span><b>2:24</b></div>
+        </div>
+
+        <div class="feature__body">
+          <p class="eyebrow">제1화 <span class="dot"></span> 에세이 + 낭독</p>
+          <h3>리튬은 원래 어디서 왔을까</h3>
+          <p class="sub">빅뱅 3분 뒤에서 내 손안의 배터리까지</p>
+          <p class="feature__desc">업으로 이야기하는 사람에게 리튬은 숫자이고 규격이고 계약입니다. 그런데 그 리튬은 애초에 어디서 온 걸까요. 장부가 아니라 우주 쪽에서 한번 따져 봅니다. 138억 년 전 첫 3분, 별이 지워 온 원소, 안데스의 소금 사막, 그리고 오늘 밤 충전기에 꽂힌 배터리까지 이어지는 이야기.</p>
+          <div class="chips">
+            <span class="chip chip--gold">낭독 2분 24초</span>
+            <span class="chip">에세이 전문</span>
+            <span class="chip">사실 확인 13항목</span>
+          </div>
+
+          <div class="player" data-player data-duration="144.01">
+            <audio preload="metadata" controls src="assets/media/radio_ep01_lithium.mp3"></audio>
+            <div class="player__custom">
+              <button class="player__btn" type="button" aria-label="제1화 리튬은 원래 어디서 왔을까 재생">
+                <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6L19 12z"/></svg>
+                <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg>
+              </button>
+              <div class="player__body">
+                <div class="player__top">
+                  <span class="player__title">제1화 · 리튬은 원래 어디서 왔을까</span>
+                  <span class="player__time"><b class="player__cur">0:00</b> / <span class="player__dur">2:24</span></span>
+                </div>
+                <input class="player__seek" type="range" min="0" max="144" step="0.1" value="0" aria-label="제1화 재생 위치">
+                <div class="player__note">차분한 여성 스토리텔러의 낭독</div>
+              </div>
+            </div>
+          </div>
+
+          <details class="fold">
+            <summary><span class="plus" aria-hidden="true">+</span> 에세이 전문 읽기 <span class="hint">사실 확인 메모 포함</span></summary>
+            <div class="fold__body">
+              <div class="prose prose--essay">
+                <p>밤 열 시, 창가에 앉아 오늘 하루를 천천히 되감아 봅니다. 오늘도 리튬이라는 단어를 여러 번 입에 올렸겠지요. 탄산리튬 값이 어땠는지, 수산화리튬 사양이 맞는지, 어느 정제소의 납기가 밀렸는지. 업으로 삼아 이야기하는 사람에게 리튬은 숫자이고 규격이고 계약입니다. 그런데 잠깐, 그 리튬은 애초에 어디서 온 걸까요. 장부가 아니라 우주 쪽에서 한번 따져 보고 싶어집니다.</p>
+                <p class="pull">답은 138억 년 전, 첫 3분에 있습니다.</p>
+                <p>우주가 지금의 태양보다도 훨씬 뜨겁고 빽빽했던 그 짧은 시간, 우주 전체가 하나의 핵융합로였습니다. 양성자와 중성자가 부딪히고 뭉치며 수소가 되고, 헬륨이 되었습니다. 그리고 온도가 내려가기 직전, 마지막으로 아주 조금의 리튬이 남았습니다. 오늘 우주에 있는 수소와 헬륨, 그리고 리튬 — 이 셋은 그 3분의 유산입니다. 탄소도 산소도 철도, 그 뒤에 별이 오랜 세월을 들여 만든 것입니다.</p>
+                <p>흥미로운 건 그 조리법이 리튬에서 멈췄다는 점입니다. 질량 5와 질량 8의 원자핵이 너무 불안정해서, 그 두 숫자를 건너뛰어 더 무거운 원소로 가는 다리가 놓이지 않았습니다. 그래서 우주는 질량 7, 리튬까지만 갈 수 있었습니다. 우주가 아직 돌과 흙도 없이, 수소와 헬륨과 한 줌의 리튬으로만 이루어져 있던 시절입니다.</p>
+                <p>그런데 이 이야기에는 조금 슬픈 대목이 있습니다. 별은 리튬을 만들어 주지 않습니다. 오히려 태워 없앱니다. 리튬은 섭씨 250만 도 남짓에서 이미 타 버리는, 아주 여린 원소입니다. 별의 표면이 대류로 조금만 안쪽으로 말려 들어가도 리튬은 사라집니다. 그래서 우주의 리튬은 빅뱅이 남긴 양에서 크게 늘지 못했습니다. 리튬은 별이 만든 원소가 아니라, 별이 지워 온 원소입니다.</p>
+                <p>그래서 천문학자들은 수십억 년 된 별의 리튬을 셉니다. 별의 표면에 남은 리튬은 그 별이 얼마나 오래되었고, 속이 얼마나 깊이 휘저어졌는지를 말해 주는 지문 같은 것이니까요. 그런데 여기에 아직 풀리지 않은 수수께끼가 하나 있습니다. 우리 계산으로는 늙은 별에 지금 보이는 것보다 세 배쯤 많은 리튬이 있어야 하는데, 실제로 세어 보면 세 배쯤 적습니다. 이론은 맞는데 관측이 어긋나는 겁니다. 별이 몰래 리튬을 태웠는지, 아니면 우리가 아직 모르는 무언가가 있는지 — 2026년인 지금도 이 '리튬 문제'는 결론이 나지 않았습니다. 우주의 첫 장이 아직 다 읽히지 않은 셈입니다.</p>
+                <p>그 리튬이 어떻게 우리 손에 닿았을까요. 바닷물에도 리튬이 있습니다. 아주 고르게, 리터에 0.17밀리그램쯤. 전체로 따지면 2,300억 톤이 넘는 어마어마한 양이지만, 너무 묽어서 건져 올리기가 어렵습니다. 대신 지질의 시간이 대신 일해 준 곳이 있습니다. 안데스의 소금 사막입니다. 오랜 지질의 시간 동안 물이 조금씩 증발하고 염분과 함께 리튬이 남으면서, 칠레 아타카마의 염수는 바닷물보다 수 천 배 진해졌습니다. 리터에 1.5그램이 넘습니다. 증발 연못에 염수를 가두고 몇 달, 해를 기다리면 탄산리튬이 됩니다. 호주의 그린부시스처럼 단단한 광석을 캐서 1,100도로 굽고 산으로 녹여 내는 길도 있습니다. 세계의 리튬 자원은 대략 3분의 2가 염수, 4분의 1이 광석, 나머지가 점토에서 옵니다.</p>
+                <p>1817년, 스웨덴의 한 화학자가 우토 섬에서 나온 광물 페탈라이트를 분석하다가 설명되지 않는 10퍼센트를 발견하고는, 그리스어로 돌을 뜻하는 '리토스'에서 이름을 가져왔습니다. 리튬. 정말 이름값을 하는 금속입니다. 밀도가 0.534로, 물보다도 가볍습니다. 세상에서 가장 가벼운 금속입니다.</p>
+                <p>그리고 지금, 그 리튬 이온이 흑연 층 사이와 산화물 격자 사이를 오가고 있습니다. 충전하면 리튬이온이 양극 산화물을 떠나 흑연 층에 잠기고, 방전하면 다시 흑연을 떠나 산화물로 돌아갑니다. 뼈대는 그대로 두고 손님만 드나드는 셈이라 수천 번을 반복할 수 있습니다. 리튬이온 배터리는 1991년 소니가 처음 상품으로 내놓았고, 그 원리를 세운 세 사람은 2019년 노벨 화학상을 받았습니다.</p>
+                <p>오늘 밤 충전기에 꽂아 둔 배터리를 한번 보세요. 그 안에는 138억 년 전 3분 동안, 우주가 마지막으로 짜낸 한 줌의 리튬이 들어 있습니다. 별에게 한 번도 만들어지지 못하고, 별의 배 속에서 태워지고, 안데스의 소금물에 갇혔다가, 200년 전 어느 화학자의 손에 이름을 얻고, 이제 조용히 당신의 하루를 돌려놓고 있습니다.</p>
+                <p>긴 시간이 우리 손안까지 이어져 왔다는 생각이 들면, 오늘 하루도 조금 다정하게 마무리될 것 같습니다.</p>
+                <p class="sign">밤 10시 과학 라디오 · 제1화 「리튬은 원래 어디서 왔을까」</p>
+              </div>
+
+              <h4 style="font-size:13px;letter-spacing:.1em;color:var(--muted);margin:26px 0 8px;font-weight:700">사실 확인 메모</h4>
+              <div class="fact-table-wrap">
+                <table class="fact-table">
+                  <thead><tr><th>이야기 속 사실</th><th>확인 내용</th><th>출처</th></tr></thead>
+                  <tbody>
+                    <tr><td>빅뱅 핵합성과 세 원소</td><td>빅뱅 첫 1초~3분에 D·³He·⁴He·⁷Li 생성. 수소·헬륨·리튬이 빅뱅이 만든 세 원소. 질량비 약 75% 수소 / 25% 헬륨-4</td><td>RSC 원소 정보(리튬), PDG 2025 "Big Bang Nucleosynthesis" 리뷰</td></tr>
+                    <tr><td>리튬-7과 베릴륨-7</td><td>⁷Be는 ⁷Li로 전자포획(반감기 53.22일)되어 원시 리튬의 일부가 됨. ⁶Li 생성량은 ⁷Li의 10⁻⁴ 이하</td><td>Fields, "The Primordial Lithium Problem" (2012)</td></tr>
+                    <tr><td>질량 5·8의 골짜기에서 멈춤</td><td>질량수 5와 8의 핵이 불안정해 빅뱅 핵합성은 A=7에서 정지</td><td>arXiv astro-ph/9902073 (LiBeB 리뷰)</td></tr>
+                    <tr><td>별은 리튬을 태운다</td><td>⁷Li은 약 250만 K에서 파괴(⁶Li 200만 K). 별 내부로의 혼합·확산만으로도 표면 리튬이 줄어듦</td><td>Boesgaard (2004) arXiv astro-ph/0412198</td></tr>
+                    <tr><td>'리튬 문제'</td><td>이론(BBN+CMB) 예측이 저금속 헤일로 별의 스파이트 평탄부보다 약 3배 높음(2.4~4.3배, 4~5σ). 여전히 미해결</td><td>Fields (2012), PDG 2025 리뷰</td></tr>
+                    <tr><td>지구의 리튬: 바닷물·염호·광석</td><td>지각 32~65 ppm, 해수 0.17~0.2 ppm, 염호 200~1,700 ppm. 해수 리튬 자원량 약 230,000 Mt. 자원 비중 염수 66% / 페그마타이트 26% / 점토 8%</td><td>Nature 2024 "Lithium extraction from low-quality brines" 보충자료, Cochilco/EY 리튬 가이드</td></tr>
+                    <tr><td>아타카마 염수 농도</td><td>Salar de Atacama 1.57 g/L, Salar de Uyuni 0.84 g/L(Mg/Li 약 20)</td><td>Nature 2024 보충자료 Table S1, EY 리튬 가이드</td></tr>
+                    <tr><td>그린부시스·스포듀민</td><td>스포듀민 정광(SC6, Li₂O 약 6%), 1,100°C 배소로 α→β 상전이 후 산 침출</td><td>EY 리튬 가이드, 국내 추출기술 비교평가</td></tr>
+                    <tr><td>1817년 발견</td><td>요한 아우구스트 아르프베드손이 우토 섬 페탈라이트에서 발견, 그리스어 lithos(돌)에서 이름. 1821 브랜드, 1855 분젠·매티슨이 염화리튬 용융 전기분해로 금속 분리</td><td>Royal Society of Chemistry, Encyclopedia.com</td></tr>
+                    <tr><td>가장 가벼운 금속</td><td>밀도 0.534 g/cm³, 녹는점 180.5°C, 물(1.0)보다 가벼움</td><td>RSC, Jefferson Lab</td></tr>
+                    <tr><td>리튬이온전지 원리</td><td>충전 시 Li⁺가 LiCoO₂ 층에서 빠져나와 흑연 층간삽입, 방전 시 반대. LiCoO₂/흑연 셀 평균 3.7 V</td><td>Nishi, "The Dawn of Lithium-Ion Batteries" (2016)</td></tr>
+                    <tr><td>상용화와 노벨상</td><td>구디너프 1979/80 LiCoO₂ 양극, 요시노 1985 탄소 음극, 소니 1991년 첫 상용 리튬이온전지. 2019 노벨 화학상(휘팅엄·구디너프·요시노)</td><td>Nobel 2019 Scientific Background, DOE</td></tr>
+                    <tr><td>리튬-6 / 리튬-7 비율</td><td>자연 존재비 ⁷Li 92.41%, ⁶Li 7.59%</td><td>NIST Atomic Weights, IUPAC</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <article class="episode reveal">
+        <div class="cover cover--sm cover--cobalt episode__cover" aria-hidden="true">
+          <span class="cover__moon"></span>
+          <span class="cover__label">EP.02</span>
+          <div class="cover__body">
+            <p class="cover__ep">Night Science</p>
+            <p class="cover__title cover__title--word">COBALT</p>
+          </div>
+          <div class="cover__foot"><b>2:32</b></div>
+        </div>
+        <div class="episode__body">
+          <p class="eyebrow">제2화 <span class="dot"></span> 낭독 대본</p>
+          <h3>코발트는 왜 '피의 광물'이 되었나</h3>
+          <p class="sub">콩고의 손으로 캔 돌, 배터리 양극재, 그리고 투명성 규제까지</p>
+          <p class="episode__desc">오백 년 전 독일 광부들이 '고블린의 돌'이라 부르던 광석은 중세 성당의 파란 빛이 되었고, 오늘은 배터리 양극재의 뼈대가 되었습니다. 그 금속의 이름이 왜 무거운 별명을 얻었는지 따라갑니다.</p>
+          <div class="chips">
+            <span class="chip chip--gold">낭독 2분 32초</span>
+            <span class="chip">원고 전문 수록</span>
+          </div>
+
+          <div class="player" data-player data-duration="151.86">
+            <audio preload="metadata" controls src="assets/media/radio_ep02_cobalt.mp3"></audio>
+            <div class="player__custom">
+              <button class="player__btn" type="button" aria-label="제2화 코발트는 왜 피의 광물이 되었나 재생">
+                <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6L19 12z"/></svg>
+                <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg>
+              </button>
+              <div class="player__body">
+                <div class="player__top">
+                  <span class="player__title">제2화 · 코발트는 왜 '피의 광물'이 되었나</span>
+                  <span class="player__time"><b class="player__cur">0:00</b> / <span class="player__dur">2:32</span></span>
+                </div>
+                <input class="player__seek" type="range" min="0" max="152" step="0.1" value="0" aria-label="제2화 재생 위치">
+                <div class="player__note">차분한 여성 스토리텔러의 낭독</div>
+              </div>
+            </div>
+          </div>
+
+          <details class="fold">
+            <summary><span class="plus" aria-hidden="true">+</span> 낭독 대본 읽기 <span class="hint">약 2분 30초 분량</span></summary>
+            <div class="fold__body">
+              <div class="prose prose--script">
+                <p>안녕하세요. 밤 열 시, 과학 라디오입니다. 오늘은 코발트 이야기를 해 볼까 합니다. 편안한 마음으로 들어 주세요.</p>
+                <p>당신의 휴대폰에도, 길 위를 달리는 전기차에도 코발트라는 금속이 들어 있습니다. 그런데 이 금속의 이름은 저주에서 시작되었습니다.</p>
+                <p>오백 년 전, 독일의 광부들은 이상한 돌을 캤습니다. 은빛 광석처럼 보이는데, 녹여 봐도 은이 나오지 않았습니다. 그 돌을 녹이면 독한 연기가 올라와 사람을 병들게 했습니다. 광부들은 땅속의 요정 코볼트가 은을 훔쳐 가고 남겨 둔 돌이라고 믿었습니다. 그래서 이름이 '고블린의 돌', 코발트가 되었습니다.</p>
+                <p>그런데 그 돌에는 숨은 재능이 있었습니다. 유리에 섞으면 아주 깊고 맑은 파란색이 되었습니다. 중세 성당의 창문을 밝히던 파란 빛, 흰 도자기 위의 푸른 그림도 이 돌에서 나왔습니다. 조선의 왕은 이 안료를 구해 오는 사람에게 벼슬과 베 쉰 필을 주겠다고까지 했습니다.</p>
+                <p>이백구십 년 전, 스웨덴의 화학자 브란트가 그 돌에서 마침내 새 금속을 분리해 냅니다. 발견한 사람의 이름이 남은, 인류 최초의 금속이었습니다.</p>
+                <p>그리고 코발트는 다시 주인공이 되었습니다. 리튬이온 배터리 양극재에서 코발트는 층상 구조를 붙잡는 뼈대입니다. 이것이 없으면 배터리는 열에 약해지고, 몇 번 충전하지 않아 금이 갑니다.</p>
+                <p>그런데 이 코발트의 대부분은 한 나라에서 나옵니다. 아프리카 콩고민주공화국, 세계 코발트의 약 사분의 삼. 그 땅에서 맨손으로 캐는 사람들 곁에는 아이들도 있습니다. 그래서 코발트는 '피의 광물'이라는 이름까지 얻었습니다.</p>
+                <p>오늘 밤, 충전기에 꽂힌 배터리를 보세요. 그 안의 푸른 금속은 누군가에게는 저주였고, 누군가에게는 빛이었고, 누군가에게는 하루의 노동이었습니다.</p>
+                <p>오늘 하루도 수고 많으셨습니다. 편안히 쉬세요. 밤 열 시, 과학 라디오였습니다.</p>
+              </div>
+            </div>
+          </details>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 02 WEBTOON ================================================== -->
+  <section class="section" id="toon" aria-labelledby="toon-title">
+    <div class="wrap">
+      <div class="chapter reveal">
+        <span class="chapter__num" aria-hidden="true">02</span>
+        <div>
+          <p class="kicker">🎨 Four-cut Lab</p>
+          <h2 id="toon-title">4컷 연구실</h2>
+          <p class="chapter__lede">실험실 막내 리튬이 물을 무서워하면서도 배터리 속에서 제 몫을 해내는 이야기. 네 컷 안에 리튬이온 배터리의 원리를 담았습니다.</p>
+        </div>
+        <div class="chapter__meta"><b>1화 · 네 컷</b><span>1080 × 1080</span></div>
+      </div>
+
+      <div class="toon reveal">
+        <div class="toon__card">
+          <a class="toon__frame" href="assets/img/webtoon_ep01.png" target="_blank" rel="noopener" data-lightbox="toon" aria-label="4컷 만화 크게 보기">
+            <img src="assets/img/webtoon_ep01.png" width="1080" height="1080" alt="4컷 연구실 1화 — 실험실 막내 리튬의 이중생활. 물을 무서워하는 리튬이 배터리 속에서 전자를 흘려보내 휴대폰을 켜는 네 컷 만화.">
+            <span class="toon__zoom">
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.6" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L14 14M7 5v4M5 7h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              크게 보기
+            </span>
+          </a>
+        </div>
+        <ul class="panels">
+          <li><b>SCENE 01</b><span>실험실 막내, 리튬 금속.</span><q>히익! 물이야!!</q></li>
+          <li><b>SCENE 02</b><span>물이 무서운 리튬, 오늘의 임무는?</span><q>걱정 마! 오늘은 물 없는 배터리 속으로 출근!</q></li>
+          <li><b>SCENE 03</b><span>배터리 안, 리튬의 진짜 모습!</span><q>전자야, 가라~! 폰아, 켜져라!</q></li>
+          <li><b>SCENE 04</b><span>우리 폰을 살리는 리튬의 이중생활</span><q>물만 피하면… 난 최고야!</q></li>
+        </ul>
+        <div class="toon__foot">
+          <div><b>과학 한 컷</b> · 리튬은 물과 만나면 수소(H₂)를 내며 격하게 반응해요! 실제 리튬이온 배터리에서는 Li⁺ 이온이 양극과 음극을 오가며 전기를 만들어요.</div>
+          <span>4컷 연구실 · EP.01 · 2026.12.16</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 SHORTS =================================================== -->
+  <section class="section section--tint" id="shorts" aria-labelledby="shorts-title">
+    <div class="wrap">
+      <div class="chapter reveal">
+        <span class="chapter__num" aria-hidden="true">03</span>
+        <div>
+          <p class="kicker">🎬 One-minute Shorts</p>
+          <h2 id="shorts-title">1분 과학 모션 쇼츠</h2>
+          <p class="chapter__lede">세로 화면에 담은 42초 과학. 양극재가 무엇이고, NCM과 LFP가 어떻게 다른지 한 편으로 정리했습니다.</p>
+        </div>
+        <div class="chapter__meta"><b>1편 · 42초</b><span>9:16 세로 영상</span></div>
+      </div>
+
+      <div class="shorts reveal">
+        <div class="phone-wrap">
+          <div class="phone">
+            <video id="shortVideo" controls playsinline preload="metadata" poster="assets/img/shorts_poster.jpg" src="assets/media/shorts_ep01_cathode.mp4">
+              브라우저가 동영상을 지원하지 않습니다. <a href="assets/media/shorts_ep01_cathode.mp4">영상 파일 열기</a>
+            </video>
+          </div>
+          <p class="phone-note">9:16 · 0:42 · 소리 포함</p>
+        </div>
+
+        <div class="shorts__body">
+          <p class="eyebrow">제1화 <span class="dot"></span> 양극재 입문</p>
+          <h3>양극재가 뭐길래 — NCM vs LFP</h3>
+          <p class="shorts__desc">배터리의 성능과 가격을 결정하는 핵심 재료, 양극재. 니켈·코발트·망간을 쓰는 NCM과 철을 쓰는 LFP는 무엇이 다르고, 시장은 어디로 기울었을까요. 30초 만에 이해하는 양극재 이야기.</p>
+
+          <ul class="chapters" aria-label="영상 구간">
+            <li><button type="button" data-time="0">
+              <time>0:00</time>
+              <span><b>인트로</b><span>30초 만에 이해하는 양극재</span></span>
+              <span class="go" aria-hidden="true">▶</span>
+            </button></li>
+            <li><button type="button" data-time="6.14">
+              <time>0:06</time>
+              <span><b>NCM</b><span>니켈·코발트·망간 — 높은 에너지 밀도, 비싼 가격</span></span>
+              <span class="go" aria-hidden="true">▶</span>
+            </button></li>
+            <li><button type="button" data-time="17.31">
+              <time>0:17</time>
+              <span><b>LFP</b><span>리튬인산철 — 저렴하고 안전하고 오래가는 대신, 낮은 에너지 밀도</span></span>
+              <span class="go" aria-hidden="true">▶</span>
+            </button></li>
+            <li><button type="button" data-time="29.08">
+              <time>0:29</time>
+              <span><b>비교</b><span>프리미엄엔 NCM, 알뜰함엔 LFP. 2024년엔 LFP가 앞섰습니다</span></span>
+              <span class="go" aria-hidden="true">▶</span>
+            </button></li>
+          </ul>
+          <p style="font-size:11.5px;color:var(--muted-2);margin-top:10px">구간을 누르면 그 장면부터 재생됩니다.</p>
+
+          <div class="duo">
+            <div><b>NCM</b><p>니켈·코발트·망간. 에너지 밀도가 높아 장거리 전기차에 제격이지만, 코발트와 니켈 탓에 가격이 비쌉니다.</p></div>
+            <div><b>LFP</b><p>리튬인산철. 값비싼 코발트 대신 철을 써서 저렴하고, 불에 강하고 수명도 길어요. 대신 에너지 밀도는 낮습니다.</p></div>
+          </div>
+
+          <div class="stat">
+            <b>53.8%</b>
+            <span>2024년 글로벌 전기차 배터리에서 LFP가 차지한 비중 — NCM을 앞질렀습니다.</span>
+          </div>
+
+          <details class="fold">
+            <summary><span class="plus" aria-hidden="true">+</span> 전체 내레이션 <span class="hint">42초 분량</span></summary>
+            <div class="fold__body">
+              <div class="prose" style="font-size:14.5px;line-height:1.85">
+                <p>30초 만에 이해하는 양극재! 배터리 성능과 가격을 결정하는 핵심 재료죠. 첫 주인공은 NCM! 니켈, 코발트, 망간 양극재는 에너지 밀도가 높아 장거리 전기차에 제격이지만, 코발트와 니켈 탓에 가격이 비싸죠. 두 번째는 LFP, 리튬인산철! 값비싼 코발트 대신 철을 써서 저렴하고, 불에 강하고 수명도 길어요. 대신 에너지 밀도는 낮죠. 그래서 프리미엄 차엔 NCM, 안전하고 알뜰한 차엔 LFP! 2024년 글로벌 전기차 배터리에서 LFP가 53.8퍼센트로 NCM을 앞질렀어요.</p>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 MUSIC ==================================================== -->
+  <section class="section" id="music" aria-labelledby="music-title">
+    <div class="wrap">
+      <div class="chapter reveal">
+        <span class="chapter__num" aria-hidden="true">04</span>
+        <div>
+          <p class="kicker">🎵 Studio Sound</p>
+          <h2 id="music-title">작업실 사운드·징글</h2>
+          <p class="chapter__lede">밤 열 시 작업실의 공기를 1분으로 옮긴 로파이. 글을 쓰거나, 자료를 정리하거나, 그냥 쉬고 싶은 밤에.</p>
+        </div>
+        <div class="chapter__meta"><b>1호 · 1분</b><span>인스트루멘탈</span></div>
+      </div>
+
+      <div class="music reveal" id="musicCard">
+        <div class="disc-wrap">
+          <div class="disc" aria-hidden="true"><span class="disc__txt">NIGHT<br>STUDIO<br>LO-FI</span></div>
+        </div>
+        <div class="music__body">
+          <p class="eyebrow">Track 01 <span class="dot"></span> Lo-fi</p>
+          <h3>밤 10시 작업실 로파이</h3>
+          <p class="sub">warm electric piano · soft beat · vinyl noise</p>
+          <p class="music__desc">따뜻한 일렉트릭 피아노와 부드러운 비트, 비닐 노이즈. 늦은 밤의 작업실을 그대로 옮겨 놓은 60초짜리 트랙입니다.</p>
+
+          <div class="player player--onDark" data-player data-duration="60">
+            <audio preload="metadata" controls src="assets/media/music_ep01_lofi.mp3"></audio>
+            <div class="player__custom">
+              <button class="player__btn" type="button" aria-label="밤 10시 작업실 로파이 재생">
+                <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6L19 12z"/></svg>
+                <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg>
+              </button>
+              <div class="player__body">
+                <div class="player__top">
+                  <span class="player__title">밤 10시 작업실 로파이</span>
+                  <span class="player__time"><b class="player__cur">0:00</b> / <span class="player__dur">1:00</span></span>
+                </div>
+                <input class="player__seek" type="range" min="0" max="60" step="0.1" value="0" aria-label="로파이 재생 위치">
+                <div class="player__note">이어폰보다 작은 스피커에 잘 어울립니다</div>
+              </div>
+            </div>
+          </div>
+
+          <dl class="track-info">
+            <div><dt>Length</dt><dd>1:00</dd></div>
+            <div><dt>Format</dt><dd>44.1 kHz · Stereo</dd></div>
+            <div><dt>Loudness</dt><dd>−15.9 LUFS</dd></div>
+            <div><dt>Mood</dt><dd>밤 · 집중 · 휴식</dd></div>
+          </dl>
+
+          <details class="fold">
+            <summary><span class="plus" aria-hidden="true">+</span> 제작 노트 <span class="hint">사운드 1호</span></summary>
+            <div class="fold__body">
+              <ol>
+                <li>인스트루멘탈로 생성한 원본(61.6초)에서 앞 11초 패드 인트로가 본체보다 17 dB 낮아, 인트로만 13.3 dB 올려 본체와 4 dB 차이로 맞췄습니다.</li>
+                <li>60초로 정리하고 0.4초 페이드인, 2.5초 페이드아웃을 걸었습니다.</li>
+                <li>+3 dB 게인 후 트루피크 리미터(−1.5 dBFS)로 통합 음량 −15.9 LUFS, MP3 320 kbps로 인코딩했습니다.</li>
+              </ol>
+              <p>전 구간 디코드 오류 없음 · 이상음(클릭·디지털 무음) 없음 · 11.8초의 30 ms 무음은 드럼 인 직전 브레이크로 의도된 구성입니다.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 WEEKEND NOTE ============================================= -->
+  <section class="section section--note" id="note" aria-labelledby="note-title">
+    <div class="wrap">
+      <div class="chapter reveal">
+        <span class="chapter__num" aria-hidden="true">05</span>
+        <div>
+          <p class="kicker">🔭 Weekend Curiosity Note</p>
+          <h2 id="note-title">주말 호기심 노트 · 1호</h2>
+          <p class="chapter__lede">2026년 12월 19일 토요일과 20일 일요일, 서울에서 실제로 문을 여는 네 곳만 골랐습니다. 큰 전시 하나, 음악회 하나, 겨울밤 빛 하나, 그리고 조용한 온실 산책 하나.</p>
+        </div>
+        <div class="chapter__meta"><b>2026.12.19–20</b><span>서울 · 4곳</span></div>
+      </div>
+
+      <div class="note-head reveal">
+        <div class="date-badge">
+          <span class="d">19</span>
+          <span class="m">DEC 2026<b>SAT — SUN</b></span>
+        </div>
+        <p>네 곳 중 <b>박물관과 식물원은 만 65세 이상 무료</b>, <b>DDP는 애초에 무료</b>, 음악회만 유료(20,000~40,000원)입니다. 각 기관 공식 누리집과 보도자료를 2026-12-16에 직접 확인했습니다.</p>
+      </div>
+
+      <div class="weather reveal">
+        <div>
+          <span class="ico" aria-hidden="true">☁️</span>
+          <div class="w"><b>12/19 (토)</b><span>흐림 · 강수 0%</span></div>
+          <em>1<small>℃</small> / −5<small>℃</small></em>
+        </div>
+        <div>
+          <span class="ico" aria-hidden="true">🌨️</span>
+          <div class="w"><b>12/20 (일)</b><span>눈발 · 저녁 6~9시 눈, 48~49%</span></div>
+          <em>4<small>℃</small> / −4<small>℃</small></em>
+        </div>
+      </div>
+      <p class="reveal" style="font-size:13.5px;line-height:1.75;color:var(--muted);margin:-10px 0 26px">토요일 밤 동대문 야외는 영하권입니다. 목도리·핫팩·긴 외투를 챙기세요. DDP는 행사장에 ‘한파쉼터’를 운영합니다. 일요일 저녁에는 눈이 올 수 있어 실내 위주 동선(박물관 → 온실)이 마음 편합니다.</p>
+
+      <div class="table-scroll reveal">
+        <table class="grid">
+          <thead><tr><th>#</th><th>이름</th><th>종류</th><th>이번 주말 시간</th><th>요금</th><th>예약</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td><b>국립중앙박물관 《마리 앙투아네트 스타일》</b></td><td data-label="종류">특별전 (개막 2일째)</td><td data-label="시간">토 09:30~21:00 / 일 09:30~17:30</td><td data-label="요금">성인 8,000원 · <b>65세 이상 무료</b></td><td data-label="예약">30분 회차 예약(티켓링크)</td></tr>
+            <tr><td>2</td><td><b>예술의전당 토요콘서트 「장엄 미사」</b></td><td data-label="종류">음악회</td><td data-label="시간">12/19(토) 17:00 (90분)</td><td data-label="요금">일반석 40,000원 · 3층석 20,000원</td><td data-label="예약">예매 필요</td></tr>
+            <tr><td>3</td><td><b>서울라이트 DDP 2026 겨울</b></td><td data-label="종류">야외 미디어아트</td><td data-label="시간">매일 18:00~22:00, 금·토 23:00까지</td><td data-label="요금" class="free">무료</td><td data-label="예약">없음</td></tr>
+            <tr><td>4</td><td><b>서울식물원 겨울전시 《겨울과 식물사이》</b></td><td data-label="종류">온실 산책</td><td data-label="시간">토·일 09:30~17:00 (매표·입장 16:00 마감)</td><td data-label="요금">성인 5,000원 · <b>65세 이상 무료</b></td><td data-label="예약">없음(현장 발권)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="venues" id="venues">
+        <article class="venue reveal">
+          <div class="venue__head">
+            <span class="venue__no">1</span>
+            <div>
+              <h3>국립중앙박물관 《마리 앙투아네트 스타일》</h3>
+              <p class="venue__sub">개막 이틀째, 18세기 파리 왕비의 옷장이 서울에</p>
+            </div>
+          </div>
+          <dl class="facts">
+            <div><dt>기간</dt><dd>2026.12.18 – 2027.3.31 · 이번 주말이 개막 첫 주말</dd></div>
+            <div><dt>장소</dt><dd>국립중앙박물관 특별전시실 2 (이촌역)</dd></div>
+            <div><dt>시간</dt><dd>수·토 09:30–21:00 (입장 마감 20:20)<br>월·화·목·금·일 09:30–17:30 (16:50)</dd></div>
+            <div><dt>요금</dt><dd>성인 8,000원 · 청소년 6,000원 · 어린이 4,000원 · 만 65세 이상 무료</dd></div>
+            <div><dt>예약</dt><dd>30분 단위 회차, 관람 90분. 티켓링크·네이버 예약(1인 최대 4매)</dd></div>
+            <div><dt>통합권</dt><dd>《모던 아트의 탄생》과 함께 보는 통합권 성인 22,000원</dd></div>
+          </dl>
+          <p class="venue__point"><b>놓치지 말 것</b> — 65세 이상 무료 관람도 회차 예약이 필요합니다. 무료권은 티켓링크에서만 예약되고, 관람 당일 매표소에서 신분증을 제시해 종이 입장권으로 교환해야 합니다(증빙이 없으면 차액을 내야 합니다). 영국 V&amp;A와 공동 기획으로 왕비의 유품·초상화·복식·보석·가구부터 현대 패션·영화 의상까지 190여 점을 보여줍니다.</p>
+          <div class="venue__links">
+            <a class="official" href="https://www.museum.go.kr/MUSEUM/contents/M0202010000.do?exhiSpThemId=3763677&amp;schM=view" target="_blank" rel="noopener">공식 안내</a>
+            <a href="https://www.ticketlink.co.kr/product/67417" target="_blank" rel="noopener">티켓링크(무료권)</a>
+            <a href="https://www.ticketlink.co.kr/product/67421" target="_blank" rel="noopener">통합권</a>
+            <a href="https://booking.naver.com/booking/12/bizes/1792272" target="_blank" rel="noopener">네이버 예약</a>
+            <a href="https://map.naver.com/p/search/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80" target="_blank" rel="noopener">지도</a>
+          </div>
+        </article>
+
+        <article class="venue reveal">
+          <div class="venue__head">
+            <span class="venue__no">2</span>
+            <div>
+              <h3>예술의전당 토요콘서트 — 프리뷰 베토벤 「장엄 미사」</h3>
+              <p class="venue__sub">한 해를 닫는 90분, 베토벤이 평생을 걸어 도착한 마지막 미사</p>
+            </div>
+          </div>
+          <dl class="facts">
+            <div><dt>일시</dt><dd>2026.12.19(토) 17:00 · 공연 90분</dd></div>
+            <div><dt>장소</dt><dd>예술의전당 콘서트홀 (3호선 남부터미널역 도보 14분)</dd></div>
+            <div><dt>출연</dt><dd>지휘·해설 장윤성, 소프라노 박재은, 메조소프라노 신성희, 테너 김정훈, 베이스 송일도, 노이오페라코러스, 경기필하모닉오케스트라</dd></div>
+            <div><dt>프로그램</dt><dd>베토벤 / 장엄 미사 D장조 Op.123</dd></div>
+            <div><dt>요금</dt><dd>일반석 40,000원 · 3층석 20,000원 (만 7세 이상)</dd></div>
+            <div><dt>예매</dt><dd>예술의전당 공식 페이지 · 콜센터 1668-1352 · NOL 티켓</dd></div>
+          </dl>
+          <p class="venue__point"><b>알아둘 것</b> — 토요콘서트는 2026년부터 오전 11시에서 오후 5시로 시간이 바뀌었습니다. 2027년 베토벤 서거 200주년을 앞두고 2월부터 이어온 ‘2026 프리뷰 베토벤’의 마지막 무대이며, 지휘자가 해설을 곁들이는 형식이라 클래식이 낯설어도 따라가기 좋습니다. 주차장이 매우 혼잡하니 대중교통을 권합니다.</p>
+          <div class="venue__links">
+            <a class="official" href="https://www.sac.or.kr/site/main/show/show_view?SN=80174" target="_blank" rel="noopener">공식 공연 페이지</a>
+            <a href="https://map.naver.com/p/search/%EC%98%88%EC%88%A0%EC%9D%98%EC%A0%84%EB%8B%B9%20%EC%BD%98%EC%84%9C%ED%8A%B8%ED%99%80" target="_blank" rel="noopener">지도</a>
+          </div>
+        </article>
+
+        <article class="venue reveal">
+          <div class="venue__head">
+            <span class="venue__no">3</span>
+            <div>
+              <h3>서울라이트 DDP 2026 겨울</h3>
+              <p class="venue__sub">222미터 은빛 외벽이 거대한 선물 상자로 열리는 밤</p>
+            </div>
+          </div>
+          <dl class="facts">
+            <div><dt>기간</dt><dd>2026.12.17 – 12.31, 15일간</dd></div>
+            <div><dt>시간</dt><dd>매일 18:00–22:00 / 금·토·12.24–25는 23:00까지 → 이번 토요일은 밤 11시까지</dd></div>
+            <div><dt>장소</dt><dd>동대문디자인플라자(DDP) 전면 및 일대 (동대문역사문화공원역 앞)</dd></div>
+            <div><dt>요금</dt><dd>무료 · 예약 없음</dd></div>
+            <div><dt>상영</dt><dd>운영 시간 중 30분 간격 반복</dd></div>
+            <div><dt>부대</dt><dd>카카오프렌즈·해치 포토존, 포토부스, 한파쉼터</dd></div>
+          </dl>
+          <p class="venue__point"><b>무엇이 흥미로운가</b> — Open the Box(모스그래픽, 3분), FRIENDS UNIVERSE: Finding Stars(카카오프렌즈, 5분), 빛나는 모든 계절(오요우, 3분), Between the Lines(성립, 3분), Seoulful Winter(해치&amp;소울프렌즈, 3분)가 30분 간격으로 반복됩니다. 디자인·미디어아트·캐릭터 IP·AI 음원이 한 화면에서 만나는 야외 전시라, 공연 끝나고 30분만 들러도 얻어 가는 게 있습니다. 게다가 무료입니다.</p>
+          <div class="venue__links">
+            <a class="official" href="https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452" target="_blank" rel="noopener">공식 축제 페이지</a>
+            <a href="https://english.seoul.go.kr/ddps-222-meter-facade-to-become-a-giant-christmas-gift-box-as-seoul-light-ddp-2026-winter-opens-december-17/" target="_blank" rel="noopener">서울시 보도자료</a>
+            <a href="https://map.naver.com/p/search/%EB%8F%99%EB%8C%80%EB%AC%B8%EB%94%94%EC%9E%90%EC%9D%B8%ED%94%8C%EB%9D%BC%EC%9E%90" target="_blank" rel="noopener">지도</a>
+          </div>
+        </article>
+
+        <article class="venue reveal">
+          <div class="venue__head">
+            <span class="venue__no">4</span>
+            <div>
+              <h3>서울식물원 겨울전시 《겨울과 식물사이》</h3>
+              <p class="venue__sub">영하 5도인 날, 따뜻한 유리온실에서 겨울 꽃을 보는 방법</p>
+            </div>
+          </div>
+          <dl class="facts">
+            <div><dt>기간</dt><dd>2026.11.13 – 2027.1.31</dd></div>
+            <div><dt>장소</dt><dd>서울식물원 전시온실 — 열대관 〈오늘, 난〉 · 지중해관 〈겨울의 축복, 포인세티아〉 (마곡나루역 연결)</dd></div>
+            <div><dt>시간</dt><dd>09:30–17:00 · 매표·입장 마감 16:00 · 월요일 휴관</dd></div>
+            <div><dt>요금</dt><dd>성인 5,000원 · 청소년 3,000원 · 어린이 2,000원 · 만 65세 이상 무료(신분증)</dd></div>
+            <div><dt>예약</dt><dd>일반 관람은 예약 없이 현장 발권 (야간개장은 12/24–27, 이번 주말 아님)</dd></div>
+            <div><dt>야외</dt><dd>열린숲·호수원·습지원은 연중무휴 무료</dd></div>
+          </dl>
+          <p class="venue__point"><b>무엇이 흥미로운가</b> — 겨울 온실은 실내가 따뜻해 외투를 벗고 한 시간 넘게 걸을 수 있습니다. 국산 포인세티아 20품종과 국산 호접란 ‘아리아’·‘비바체’ 등 40여 종을 한자리에서 보여줍니다. 품종을 직접 개량하고 재배해 시장에 내는 일이라는 점에서 소재 사업과 결이 같습니다. 함께 볼거리(모두 무료): 기획전 《다정한 균형: 서로를 비추는》, 《초록, 속》 12월 주제 「베란다 캠핑」, 2층 복도 표본전시 〈그리닝 데이즈〉 12월 주제 특산식물 15종 18점.</p>
+          <div class="venue__links">
+            <a class="official" href="https://botanicpark.seoul.go.kr/" target="_blank" rel="noopener">서울식물원</a>
+            <a href="https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=20986" target="_blank" rel="noopener">겨울전시 안내</a>
+            <a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EC%8B%9D%EB%AC%BC%EC%9B%90" target="_blank" rel="noopener">지도</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="routes reveal">
+        <article class="route">
+          <h3>Route A · 토요일 밤</h3>
+          <p class="lead">음악, 그리고 빛 (12/19)</p>
+          <ol>
+            <li><time>16:20</time><span><b>예술의전당 도착</b>매표소에서 티켓 수령 (공연 30분 전 권장)</span></li>
+            <li><time>17:00</time><span><b>토요콘서트 「장엄 미사」</b>18:30까지, 90분</span></li>
+            <li><time>18:40</time><span><b>남부터미널역 → DDP</b>3호선 충무로역 경유, 약 43분 (19:22 도착 기준)</span></li>
+            <li><time>19:30</time><span><b>서울라이트 DDP</b>미디어파사드 2~3편 + 포토존, 20:30까지</span></li>
+            <li><time>20:30</time><span><b>동대문에서 저녁</b></span></li>
+          </ol>
+        </article>
+        <article class="route">
+          <h3>Route B · 일요일 낮</h3>
+          <p class="lead">실내 산책 두 곳 (12/20)</p>
+          <ol>
+            <li><time>10:00</time><span><b>국립중앙박물관</b>《마리 앙투아네트 스타일》 회차 예약분 입장 + 상설관, 12:20까지</span></li>
+            <li><time>12:30</time><span><b>점심</b>이촌동·용산 쪽</span></li>
+            <li><time>13:30</time><span><b>이촌역 → 마곡나루역</b>홍대입구·공항철도 경유, 약 55분</span></li>
+            <li><time>14:30</time><span><b>서울식물원 전시온실</b>입장 마감 16:00, 관람 17:00까지</span></li>
+            <li><time>17:00</time><span><b>귀가</b>일요일 저녁 눈 예보 — 우산</span></li>
+          </ol>
+        </article>
+        <p class="route__note"><b>하루에 다 하지 않아도 괜찮습니다.</b> 1·2번은 미리 예약이 필요하고, 3·4번은 예약 없이 갈 수 있으니 날씨를 보고 3·4번을 다른 날로 미루는 게 가장 편합니다.</p>
+      </div>
+
+      <div class="callout reveal">
+        <h3>확인하지 못한 것 · 방문 전 다시 볼 것</h3>
+        <ul>
+          <li>《마리 앙투아네트 스타일》 12/19~20 각 회차의 잔여석은 직접 조회하지 않았습니다(티켓링크 상품 페이지에 잔여좌석 표시 자체가 없는 상품입니다). 개막 첫 주말이라 인기 회차는 일찍 마감될 수 있으니 예매창에서 원하는 회차가 열리는지 먼저 확인하세요.</li>
+          <li>토요콘서트 잔여석도 확인하지 않았습니다(공식 페이지 기준 예매 진행 중).</li>
+          <li>운영 시간·요금·프로그램은 기관 사정으로 바뀔 수 있습니다. 위 시간은 2026-12-16 확인 기준입니다.</li>
+        </ul>
+      </div>
+
+      <details class="sources reveal">
+        <summary><span class="plus" aria-hidden="true">+</span> 출처 · 모두 2026-12-16 확인</summary>
+        <ol>
+          <li>국립중앙박물관 특별전 《마리 앙투아네트 스타일》 — <a href="https://www.museum.go.kr/MUSEUM/contents/M0202010000.do?exhiSpThemId=3763677&amp;schM=view" target="_blank" rel="noopener">museum.go.kr</a></li>
+          <li>국립중앙박물관 보도자료(2026-12-03) — <a href="https://www.museum.go.kr/MUSEUM/contents/M0701040000.do?arcId=24139&amp;catCustomType=post&amp;catId=93&amp;cp=1&amp;schM=view" target="_blank" rel="noopener">museum.go.kr</a></li>
+          <li>예술의전당 공연 상세(12월 토요콘서트) — <a href="https://www.sac.or.kr/site/main/show/show_view?SN=80174" target="_blank" rel="noopener">sac.or.kr</a></li>
+          <li>예술의전당 보도자료(2026-11-11) — <a href="https://www.sac.or.kr/site/main/board/pressrelease/319465" target="_blank" rel="noopener">sac.or.kr</a></li>
+          <li>펀서울 · 서울라이트 DDP 2026 겨울 — <a href="https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452" target="_blank" rel="noopener">festival.seoul.go.kr</a></li>
+          <li>서울시 영문 보도자료(2026-12-09) — <a href="https://english.seoul.go.kr/ddps-222-meter-facade-to-become-a-giant-christmas-gift-box-as-seoul-light-ddp-2026-winter-opens-december-17/" target="_blank" rel="noopener">english.seoul.go.kr</a></li>
+          <li>서울식물원 겨울전시 〈겨울과 식물사이〉 — <a href="https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=20986" target="_blank" rel="noopener">botanicpark.seoul.go.kr</a></li>
+          <li>서울식물원 동절기 운영안내 — <a href="https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=20761" target="_blank" rel="noopener">botanicpark.seoul.go.kr</a></li>
+          <li>장소 좌표·주소: Google Maps (2026-12-16 조회)</li>
+          <li>날씨: Apple Weather (2026-12-16 조회, 12/19~20 예보)</li>
+        </ol>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <div class="brand" style="gap:12px">
+        <svg class="brand__mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="12" fill="#14532d"/>
+          <path d="M11 27.5c0-8.6 6.2-14 16-14 0 9.6-5.4 16-14 16" stroke="#e6cd93" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M12.5 28.5c2.8-6.4 6.4-10.3 12-13.2" stroke="#e6cd93" stroke-width="1.7" stroke-linecap="round"/>
+          <circle cx="28.6" cy="11.6" r="1.9" fill="#e6cd93"/>
+        </svg>
+        <span class="brand__txt"><b>그린바이오 과학 살롱</b><span>SCIENCE SALON · VOL.01</span></span>
+      </div>
+      <p>일 밖에서 만든 과학 이야기를 모아 두는 <b>취미 작품 아카이브</b>입니다. 라디오 두 편, 네 컷 만화 한 편, 세로 영상 한 편, 로파이 한 곡, 주말 노트 한 호.</p>
+    </div>
+    <div class="footer-meta">
+      <span class="updated"><i aria-hidden="true"></i> 최종 업데이트: 2026-12-16 (KST)</span>
+      <span class="vol">VOL.01 — December 2026</span>
+      <a href="https://www.greenbioms.com" target="_blank" rel="noopener">회사 홈페이지 · www.greenbioms.com →</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 그린바이오소재과학 · 취미 작품 아카이브</span>
+    <span>무료 열람 · ARCHIVE VOL.01</span>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="4컷 만화 크게 보기">
+  <button class="lightbox__close" type="button" aria-label="닫기">×</button>
+  <figure>
+    <img src="assets/img/webtoon_ep01.png" alt="4컷 연구실 1화 — 실험실 막내 리튬의 이중생활 전체 보기">
+    <figcaption>4컷 연구실 · EP.01 「실험실 막내 리튬의 이중생활」 — 클릭 또는 ESC로 닫기</figcaption>
+  </figure>
+</div>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
