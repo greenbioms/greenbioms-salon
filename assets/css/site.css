@@ -871,3 +871,33 @@ table.grid{width:100%;border-collapse:collapse;font-size:13.5px;min-width:620px}
   .panels--sm{grid-template-columns:1fr}
   .short-card .shorts__body h3{font-size:1.25rem}
 }
+
+/* 84편 추가 라디오 커버 테마 ------------------------------------ */
+.cover--solid{background:radial-gradient(120% 100% at 78% 8%,#1f7a66 0%,#0f4b41 46%,#06211d 100%)}
+.cover--solid .cover__moon{background:radial-gradient(circle at 36% 34%,#dff7ee 0%,#9cd9c5 55%,#4f9382 100%);box-shadow:0 0 70px 10px rgba(156,217,197,.22)}
+.cover--cleanroom{background:radial-gradient(120% 100% at 78% 8%,#4f7fa6 0%,#2a4a66 46%,#0b1b2a 100%)}
+.cover--cleanroom .cover__moon{background:radial-gradient(circle at 36% 34%,#eef6ff 0%,#b9d2ea 55%,#7a9fbe 100%);box-shadow:0 0 70px 10px rgba(185,210,234,.22)}
+.cover--water{background:radial-gradient(120% 100% at 78% 8%,#237aa6 0%,#124a6b 46%,#05202f 100%)}
+.cover--water .cover__moon{background:radial-gradient(circle at 36% 34%,#e2f6ff 0%,#a5d8ef 55%,#5d9cbd 100%);box-shadow:0 0 70px 10px rgba(165,216,239,.24)}
+.cover--thermal{background:radial-gradient(120% 100% at 78% 8%,#a6462a 0%,#5e2315 46%,#200b06 100%)}
+.cover--thermal .cover__moon{background:radial-gradient(circle at 36% 34%,#ffe2c8 0%,#f0a678 55%,#b3633f 100%);box-shadow:0 0 70px 10px rgba(240,166,120,.24)}
+.cover--blackmass{background:radial-gradient(120% 100% at 78% 8%,#4a5058 0%,#262b31 46%,#0b0d10 100%)}
+.cover--blackmass .cover__moon{background:radial-gradient(circle at 36% 34%,#e6e9ed 0%,#a5adb7 55%,#666e78 100%);box-shadow:0 0 70px 10px rgba(165,173,183,.20)}
+.cover--sodium{background:radial-gradient(120% 100% at 78% 8%,#7a5a9e 0%,#3e2d5c 46%,#170f26 100%)}
+.cover--sodium .cover__moon{background:radial-gradient(circle at 36% 34%,#f2e8ff 0%,#c9b2e6 55%,#8870ad 100%);box-shadow:0 0 70px 10px rgba(201,178,230,.22)}
+.cover--vanadium{background:radial-gradient(120% 100% at 78% 8%,#4e4fa6 0%,#282a63 46%,#0b0c22 100%)}
+.cover--vanadium .cover__moon{background:radial-gradient(circle at 36% 34%,#e8e9ff 0%,#b6b8ec 55%,#787bb5 100%);box-shadow:0 0 70px 10px rgba(182,184,236,.22)}
+.cover--lmfp2{background:radial-gradient(120% 100% at 78% 8%,#5e7a3a 0%,#32451f 46%,#10170a 100%)}
+.cover--lmfp2 .cover__moon{background:radial-gradient(circle at 36% 34%,#f2f8dc 0%,#ccdc9c 55%,#869b5d 100%);box-shadow:0 0 70px 10px rgba(204,220,156,.20)}
+.cover--lmr{background:radial-gradient(120% 100% at 78% 8%,#8a6a2a 0%,#4b3916 46%,#1a1306 100%)}
+.cover--lmr .cover__moon{background:radial-gradient(circle at 36% 34%,#fff2cf 0%,#e3c58a 55%,#a38551 100%);box-shadow:0 0 70px 10px rgba(227,197,138,.22)}
+.cover--ctp{background:radial-gradient(120% 100% at 78% 8%,#3c5a70 0%,#1f3345 46%,#08131b 100%)}
+.cover--ctp .cover__moon{background:radial-gradient(circle at 36% 34%,#eaf3fa 0%,#b5cadb 55%,#728da2 100%);box-shadow:0 0 70px 10px rgba(181,202,219,.20)}
+.cover--round{background:radial-gradient(120% 100% at 78% 8%,#5b6470 0%,#2e3742 46%,#0c1016 100%)}
+.cover--round .cover__moon{background:radial-gradient(circle at 36% 34%,#f0f3f7 0%,#c2cad5 55%,#7f8b99 100%);box-shadow:0 0 70px 10px rgba(194,202,213,.20)}
+.cover--aseptic{background:radial-gradient(120% 100% at 78% 8%,#2c7a5a 0%,#154431 46%,#06180f 100%)}
+.cover--aseptic .cover__moon{background:radial-gradient(circle at 36% 34%,#e2f9ee 0%,#a2dec3 55%,#5b947a 100%);box-shadow:0 0 70px 10px rgba(162,222,195,.22)}
+.cover--sterile{background:radial-gradient(120% 100% at 78% 8%,#33466b 0%,#1b2741 46%,#070c16 100%)}
+.cover--sterile .cover__moon{background:radial-gradient(circle at 36% 34%,#e8eefc 0%,#aebbdc 55%,#6b7ca3 100%);box-shadow:0 0 70px 10px rgba(174,187,220,.20)}
+.cover--endotoxin{background:radial-gradient(120% 100% at 78% 8%,#2d6e82 0%,#163f4e 46%,#06141b 100%)}
+.cover--endotoxin .cover__moon{background:radial-gradient(circle at 36% 34%,#e3f6fa 0%,#9fd3e0 55%,#5a8e9d 100%);box-shadow:0 0 70px 10px rgba(159,211,224,.22)}
