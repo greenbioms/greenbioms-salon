@@ -788,6 +788,10 @@ table.grid{width:100%;border-collapse:collapse;font-size:13.5px;min-width:620px}
 .cover--copper{background:radial-gradient(120% 100% at 78% 8%,#a8552f 0%,#5b2a19 46%,#1b0c06 100%)}
 .cover--copper .cover__moon{background:radial-gradient(circle at 36% 34%,#ffe0cc 0%,#e8a886 55%,#b5705a 100%);box-shadow:0 0 70px 10px rgba(232,168,134,.22)}
 .cover__title--word-sm{font-size:13px;letter-spacing:.06em}
+.cover--binder{background:radial-gradient(120% 100% at 78% 8%,#6a4ea8 0%,#33265e 46%,#120c26 100%)}
+.cover--binder .cover__moon{background:radial-gradient(circle at 36% 34%,#efe6ff 0%,#c3b0ed 55%,#7e67b8 100%);box-shadow:0 0 70px 10px rgba(195,176,237,.22)}
+.cover--conduct{background:radial-gradient(120% 100% at 78% 8%,#2d3a44 0%,#1a252d 46%,#080f14 100%)}
+.cover--conduct .cover__moon{background:radial-gradient(circle at 36% 34%,#e3edf3 0%,#a7bcc9 55%,#6c8494 100%);box-shadow:0 0 70px 10px rgba(167,188,201,.20)}
 
 /* 4컷 연구실 — 2·3화 카드 */
 .toon-gallery{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,28px);margin-top:28px}
@@ -828,6 +832,10 @@ table.grid{width:100%;border-collapse:collapse;font-size:13.5px;min-width:620px}
   border-radius:12px;font-size:12.5px;line-height:1.7;color:#3c5749;
 }
 .short-card__note b{color:var(--ink)}
+.short-card__yt{margin-top:10px}
+.short-card__yt a{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border:1px solid #e6c9cc;border-radius:999px;background:#fff6f6;color:#9b1c1c;font-size:12px;font-weight:700;letter-spacing:-.01em;transition:background .18s,transform .18s}
+.short-card__yt a:hover{background:#ffecec;transform:translateY(-1px)}
+.short-card__yt svg{width:15px;height:15px;flex:none}
 
 /* 작업실 사운드 — 3곡 */
 .music-list{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,24px)}
