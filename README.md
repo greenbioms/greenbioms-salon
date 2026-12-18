@@ -3,14 +3,15 @@
 그린바이오소재과학의 취미 작품 다섯 갈래, **스물여덟 편**을 한곳에서 보고 듣는 **무료 정적 웹진**입니다.
 
 - 최종 업데이트: **2026-12-18 (KST)**
-- 구성: `index.html` + `assets/` (CSS · JS · 웹폰트 · 미디어 · 이미지)
+- 구성: `index.html` + `assets/` (CSS · JS · 웹폰트 · 미디어 · 이미지) + `robots.txt` · `404.html`
 - 미리보기: `preview_desktop.png` · `preview_mobile.png` · `live_cf_salon*.png`
 
 ## 배포
 
 - 저장소: <https://github.com/greenbioms/greenbioms-salon> (Public) — 회사 본체 사이트 `greenbioms/greenbioms-web`와 분리했습니다.
-- 열람 주소(Cloudflare Pages): <https://greenbioms-salon.pages.dev> — Framework preset None, Build command 없음, Build output `/`, Production branch `main`, `main` 푸시 시 자동 배포.
-- 열람 주소(GitHub Pages): <https://greenbioms.github.io/greenbioms-salon/> — 그대로 유지합니다.
+- 열람 주소(정본, Cloudflare Pages): <https://greenbioms-salon.pages.dev> — Framework preset None, Build command 없음, Build output `/`, Production branch `main`, `main` 푸시 시 자동 배포. **단일 정본 주소입니다.**
+- GitHub Pages는 2026-12-18에 비활성화(Unpublish)했습니다. 예전 주소 `https://greenbioms.github.io/greenbioms-salon/`는 내려갔습니다.
+- SEO: `index.html`의 `<link rel="canonical">`·`og:url`이 `https://greenbioms-salon.pages.dev/`를 가리키고, `robots.txt`(전체 허용)와 `404.html`(없는 경로에 HTTP 404로 응답)을 둡니다.
 - 회사 본체 사이트 `greenbioms-web`(greenbioms.com 도메인·DNS)와는 분리되어 있습니다.
 - `preview_*.png`·`live_*.png` 미리보기 스크린샷은 저장소에 올리지 않습니다(`.gitignore`).
 

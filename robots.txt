@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# 그린바이오 과학 살롱 — 정본 주소: https://greenbioms-salon.pages.dev/
