@@ -1,8 +1,8 @@
 # 그린바이오 과학 살롱 · VOL.01
 
-그린바이오소재과학의 취미 작품 다섯 갈래, **서른다섯 편**을 한곳에서 보고 듣는 **무료 정적 웹진**입니다.
+그린바이오소재과학의 취미 작품 다섯 갈래, **여든네 편**을 한곳에서 보고 듣는 **무료 정적 웹진**입니다.
 
-- 최종 업데이트: **2026-12-18 (KST)**
+- 최종 업데이트: **2026-12-19 (KST)**
 - 구성: `index.html` + `assets/` (CSS · JS · 웹폰트 · 미디어 · 이미지) + `robots.txt` · `404.html`
 - 미리보기: `preview_desktop.png` · `preview_mobile.png` · `live_cf_salon*.png`
 
@@ -27,120 +27,75 @@ python3 -m http.server 8000
 
 `index.html`을 직접 열어도 화면은 나오지만, 브라우저에 따라 웹폰트·미디어 로딩이 제한될 수 있어 로컬 서버 사용을 권합니다.
 
-## 수록 작품 (35편)
+## 수록 작품 (84편)
 
-| # | 작품 | 형식 | 분량 |
+| 갈래 | 편수 | 범위 |
+|---|---|---|
+| 🎙️ 밤 10시 과학 라디오 | 24화 | 제1화 리튬의 기원 ~ 제24화 엔도톡신과 LAL. 오디오 + 에세이 + 사실 확인 표 24개(총 58분 26초) |
+| 🎨 4컷 연구실 | 23화 | 제1화 실험실 막내 리튬의 이중생활 ~ 제23화 투구게가 지켜온 비밀, 엔도톡신 시험 (1080×1080) |
+| 🎬 1분 과학 모션 쇼츠 | 23편 | 제1화 양극재가 뭐길래 ~ 제23화 엔도톡신(LAL) 시험 (1080×1920 · 0:45~0:54) |
+| 🎵 작업실 사운드·징글 | 12곡 | 1호 밤 10시 작업실 ~ 12호 자정 무렵 고요한 실험실 복도 (각 60초) |
+| 🔭 주말 호기심 노트 | 2호 | 1호 2026-12-19~20 서울 · 2호 2026-12-26~27 서울 (각 4곳 + 동선) |
+
+### 라디오 24화
+1. 리튬은 원래 어디서 왔을까 · 2. 코발트는 왜 '피의 광물'이 되었나 · 3. 흑연에서 실리콘까지 · 4. 전해질이라는 다리 · 5. 니켈, 인도네시아의 붉은 흙 · 6. 스무 마이크로미터의 방패 · 7. 망간과 LFP — 철과 인산이 만든 반전 · 8. 여섯 마이크로미터의 붉은 길 · 9. 활물질을 붙잡는 보이지 않는 손 · 10. 전자가 달리는 고속도로 · 11. 고체 전해질의 선택 · 12. 클린룸의 보이지 않는 방패 · 13. 물이 약이 되려면 · 14. 배터리 열폭주와 BMS · 15. 다 쓴 배터리의 두 번째 인생 · 16. 리튬 없이 달리는 배터리 · 17. 오래도록 천천히 · 18. LFP에 망간 한 스푼 · 19. 망간의 또 다른 길 · 20. 배터리 팩이 얇아지는 마법 · 21. 굵은 원통의 귀환 · 22. 보이지 않는 문턱 · 23. 열네 날의 침묵 · 24. 죽어도 남는 흔적
+
+### 4컷 연구실 23화
+1. 실험실 막내 리튬의 이중생활 · 2. 선배 코발트의 은퇴 선언 · 3. 신입 실리콘의 팽창 다이어트 · 4. 니켈 선배의 체력 훈련 · 5. 분리막의 문지기 생활 · 6. 철수와 인산의 가성비 조합 · 7. 전자의 고속도로 · 8. 바인더 선배의 접착 비결 · 9. 도전재의 릴레이 달리기 · 10. 전고체 배터리의 이사 준비 · 11. 클린룸의 보이지 않는 문지기, 양압 · 12. 제약용수 두 형제, 정제수·주사용수 · 13. 배터리 열폭주, BMS가 막는 법 · 14. 블랙매스, 폐배터리의 두 번째 인생 · 15. 나트륨이온, 리튬 동생의 등장 · 16. 탱크로 저장하는 전기, 바나듐 흐름 배터리 · 17. LFP에 망간 한 스푼, LMFP · 18. 모듈을 건너뛴 셀투팩(CTP) · 19. 양극재의 틈새 승부, LMR · 20. 탭리스의 비밀, 4680 원통형 배터리 · 21. 무균실 안의 작은 우주, 아이솔레이터 · 22. 14일을 기다리는 이유, GMP 무균시험 · 23. 투구게가 지켜온 비밀, 엔도톡신 시험
+
+### 1분 과학 모션 쇼츠 23편
+1. 양극재가 뭐길래 — NCM vs LFP · 2. 전고체 배터리, 왜 '꿈의 배터리'라 부를까? · 3. 배터리 전구체·양극재 공정이 뭐길래 · 4. 폐배터리 리사이클링 · 5. 나트륨이온 배터리 · 6. LFP vs NCM — 내 차엔 어떤 배터리가? · 7. GMP와 무균 — 제약 공장의 보이지 않는 기준 · 8. 건식전극 공정 · 9. 4680 원통형 배터리 · 10. 실리콘 음극재 · 11. 전해질 첨가제 · 12. 제약용수 WFI · 13. 배터리 열폭주 3단계 — BMS · 14. GMP 멸균법 3총사 · 15. 헤파필터 H13 vs H14 · 16. 바나듐 흐름 배터리(VRFB) · 17. LMFP 배터리 · 18. 셀투팩(CTP) · 19. LMR 양극재 · 20. 탭리스 공정 — 4680 · 21. 아이솔레이터 · 22. GMP 무균시험 — 왜 14일일까 · 23. 엔도톡신(LAL) 시험
+
+### 작업실 사운드 12곡
+1호 밤 10시 작업실 로파이 · 2호 겨울밤 연구실 로파이 · 3호 새벽 1시 분석실 로파이 · 4호 오후 커피브레이크 로파이 · 5호 일요일 아침의 유리온실 · 6호 연말 눈 오는 밤의 연구실 로파이 · 7호 새벽 창가 유리잔의 따뜻한 로파이 · 8호 한겨울 연구실 책상 위 시계초침과 따뜻한 커피 로파이 · 9호 겨울비 내리는 금요일 밤 분석실 로파이 · 10호 깊은 밤 실험실 난로 앞 따뜻한 로파이 · 11호 눈 그친 밤 옥상 정원의 잔잔한 로파이 · 12호 자정 무렵 고요한 실험실 복도의 로파이
+
+### 주말 호기심 노트 2호
+- 1호 (2026-12-19~20): 국립중앙박물관 《마리 앙투아네트 스타일》 · 예술의전당 토요콘서트 「장엄 미사」 · 서울라이트 DDP 2026 겨울 · 서울식물원 겨울전시 《겨울과 식물사이》
+- 2호 (2026-12-26~27): 국립현대미술관 서울 《서도호》·《읽기의 기술》 · 2026 송년음악회 「One Voice, One Dream」 · 서울빛초롱축제+서울라이트 광화문+광화문 마켓 · 서울광장 스케이트장 「서울 온 아이스」
+
+## 유튜브 게시 메모
+
+YouTube `GreenBioMaterials` 채널(`@GreenBioMaterials-uq3sw`)에서 현재 공개된 것은 **쇼츠 8~11화**입니다. 웹진 쇼츠 8~11화 카드에만 **「YouTube에서 보기」** 링크(`target=_blank`, `rel=noopener noreferrer`)를 연결했습니다. 구 1~7화는 오류 수정 후 수정본 재업로드 대기 중이라 비공개 상태이므로, 웹진 쇼츠 1~7화 카드에는 옛 YouTube 링크를 빼고 웹진 내장 MP4 플레이어만 두었습니다.
+
+| 화 | 제목 | YouTube 공개 URL | 상태 |
 |---|---|---|---|
-| 01 | 밤 10시 과학 라디오 — 제1화 「리튬은 원래 어디서 왔을까」 | 오디오 + 에세이 + 사실 확인 13항목 | 2:24 |
-| 01 | 밤 10시 과학 라디오 — 제2화 「코발트는 왜 '피의 광물'이 되었나」 | 오디오 + 낭독 대본 | 2:28 |
-| 01 | 밤 10시 과학 라디오 — 제3화 「흑연에서 실리콘까지」 | 오디오 + 에세이 + 사실 확인 28항목 | 2:26 |
-| 01 | 밤 10시 과학 라디오 — 제4화 「전해질이라는 다리」 | 오디오 + 에세이 + 사실 확인 19항목 | 2:30 |
-| 01 | 밤 10시 과학 라디오 — 제5화 「니켈, 인도네시아의 붉은 흙」 | 오디오 + 에세이 + 사실 확인 23항목 | 2:23 |
-| 01 | 밤 10시 과학 라디오 — 제6화 「스무 마이크로미터의 방패」 | 오디오 + 에세이 + 사실 확인 16항목 | 2:30 |
-| 01 | 밤 10시 과학 라디오 — 제7화 「망간과 LFP — 철과 인산이 만든 반전」 | 오디오 + 에세이 + 사실 확인 20항목 | 2:31 |
-| 01 | 밤 10시 과학 라디오 — 제8화 「여섯 마이크로미터의 붉은 길」 | 오디오 + 에세이 + 사실 확인 18항목 | 2:24 |
-| 01 | 밤 10시 과학 라디오 — 제9화 「활물질을 붙잡는 보이지 않는 손」 | 오디오 + 에세이 + 사실 확인 21항목 | 2:28 |
-| 01 | 밤 10시 과학 라디오 — 제10화 「전자가 달리는 고속도로」 | 오디오 + 에세이 + 사실 확인 21항목 | 2:29 |
-| 02 | 4컷 연구실 — 제1화 「실험실 막내 리튬의 이중생활」 | 네 컷 만화 + 라이트박스 | 1080×1080 |
-| 02 | 4컷 연구실 — 제2화 「선배 코발트의 은퇴 선언」 | 네 컷 만화 + 라이트박스 | 1080×1080 |
-| 02 | 4컷 연구실 — 제3화 「신입 실리콘의 팽창 다이어트」 | 네 컷 만화 + 라이트박스 | 1080×1080 |
-| 02 | 4컷 연구실 — 제4화 「니켈 선배의 체력 훈련」 | 네 컷 만화 + 라이트박스 | 1080×1080 |
-| 02 | 4컷 연구실 — 제5화 「분리막의 문지기 생활」 | 네 컷 만화 + 라이트박스 | 1080×1080 |
-| 02 | 4컷 연구실 — 제6화 「철수와 인산의 가성비 조합」 | 네 컷 만화 + 라이트박스 | 1080×1080 |
-| 02 | 4컷 연구실 — 제7화 「전자의 고속도로」 | 네 컷 만화 + 라이트박스 | 1080×1080 |
-| 02 | 4컷 연구실 — 제8화 「바인더 선배의 접착 비결」 | 네 컷 만화 + 라이트박스 | 1080×1080 |
-| 02 | 4컷 연구실 — 제9화 「도전재의 릴레이 달리기」 | 네 컷 만화 + 라이트박스 | 1080×1080 |
-| 03 | 1분 과학 모션 쇼츠 — 제1화 「양극재가 뭐길래 — NCM vs LFP」 | 세로 영상 + 구간 이동 + YouTube | 0:42 |
-| 03 | 1분 과학 모션 쇼츠 — 제2화 「전고체 배터리, 왜 '꿈의 배터리'라 부를까?」 | 세로 영상 + 구간 이동 + YouTube | 0:48 |
-| 03 | 1분 과학 모션 쇼츠 — 제3화 「배터리 전구체·양극재 공정이 뭐길래」 | 세로 영상 + 구간 이동 + YouTube | 0:46 |
-| 03 | 1분 과학 모션 쇼츠 — 제4화 「폐배터리 리사이클링」 | 세로 영상 + 구간 이동 + YouTube | 0:48 |
-| 03 | 1분 과학 모션 쇼츠 — 제5화 「나트륨이온 배터리」 | 세로 영상 + 구간 이동 + YouTube | 0:48 |
-| 03 | 1분 과학 모션 쇼츠 — 제6화 「LFP vs NCM — 내 차엔 어떤 배터리가?」 | 세로 영상 + 구간 이동 + YouTube | 0:43 |
-| 03 | 1분 과학 모션 쇼츠 — 제7화 「GMP와 무균 — 제약 공장의 보이지 않는 기준」 | 세로 영상 + 구간 이동 + YouTube | 0:46 |
-| 03 | 1분 과학 모션 쇼츠 — 제8화 「건식전극 공정 — 용매 없이 전극을 만드는 차세대 기술」 | 세로 영상 + 구간 이동 | 0:51 |
-| 03 | 1분 과학 모션 쇼츠 — 제9화 「4680 원통형 배터리 — 왜 지름 46mm·높이 80mm일까」 | 세로 영상 + 구간 이동 | 0:52 |
-| 04 | 작업실 사운드 1호 — 「밤 10시 작업실 로파이」 | 음악 | 1:00 |
-| 04 | 작업실 사운드 2호 — 「겨울밤 연구실 로파이」 | 음악 | 1:00 |
-| 04 | 작업실 사운드 3호 — 「새벽 1시 분석실 로파이」 | 음악 | 1:00 |
-| 04 | 작업실 사운드 4호 — 「오후 커피브레이크 로파이」 | 음악 | 1:00 |
-| 04 | 작업실 사운드 5호 — 「일요일 아침의 유리온실」 | 음악 | 1:00 |
-| 04 | 작업실 사운드 6호 — 「연말 눈 오는 밤의 연구실 로파이」 | 음악 | 1:00 |
-| 05 | 주말 호기심 노트 1호 — 2026-12-19~20 서울 | 큐레이션 노트 | 4곳 |
-
-## 유튜브 게시 메모 (쇼츠 1~7화 카드에 연결)
-
-1분 과학 쇼츠 1~7화는 YouTube `GreenBioMaterials` 채널(`@GreenBioMaterials-uq3sw`)에 전체 공개로도 게시되어 있습니다. 웹진 `index.html`의 각 쇼츠 카드(1~7화)에 **「YouTube에서 보기」** 링크(`target=_blank`, `rel=noopener noreferrer`)를 연결했습니다(2026-12-18). 8·9화는 아직 유튜브에 올리지 않아 링크 없이 웹진 영상만 연결되어 있습니다.
-
-| 화 | 제목 | YouTube 공개 URL | 게시일 |
-|---|---|---|---|
-| 1 | 양극재가 뭐길래 — NCM vs LFP 1분 정리 | <https://youtube.com/shorts/xB6VBXit4Nk> | 2026-12-17 |
-| 2 | 전고체 배터리, 왜 '꿈의 배터리'라 부를까? | <https://youtube.com/shorts/lJiTZzfqhpw> | 2026-12-18 |
-| 3 | 배터리 전구체·양극재 공정이 뭐길래 | <https://youtube.com/shorts/pA0VyNffz4k> | 2026-12-18 |
-| 4 | 폐배터리 리사이클링 — 블랙 매스가 다시 배터리가 되기까지 | <https://youtube.com/shorts/xwCrpkur10A> | 2026-12-18 |
-| 5 | 나트륨이온 배터리 — 리튬 없이 달리는 배터리가 온다? | <https://youtube.com/shorts/YTeIVK-BP6Q> | 2026-12-18 |
-| 6 | LFP vs NCM — 내 차엔 어떤 배터리가? | <https://youtube.com/shorts/Xv2bT0k8rs0> | 2026-12-18 |
-| 7 | GMP와 무균 — 제약 공장의 보이지 않는 기준 | <https://youtube.com/shorts/2f4LOf4y_jg> | 2026-12-18 |
+| 8 | 건식전극 공정 | <https://youtube.com/shorts/awYFw1Q18CE> | 공개 |
+| 9 | 4680 원통형 배터리 | <https://youtube.com/shorts/ekpk7Q_CQ7U> | 공개 |
+| 10 | 실리콘 음극재 | <https://youtube.com/shorts/6R7UdrIfxBc> | 공개 |
+| 11 | 전해질 첨가제 | <https://youtube.com/shorts/625V6E64bZc> | 공개 |
+| 1~7 | 구버전 | (비공개 전환) | 수정본 재업로드 후 새 URL로 갱신 필요 |
 
 ## 기능
 
-- **오디오 플레이어 16개**(라디오 10 + 사운드 6): 재생·일시정지, 구간 이동, 현재/전체 시간. 한 번에 한 트랙만 재생되고, 영상이 재생되면 오디오는 멈춥니다.
-- **비디오 9편**: 세로 화면 그대로 재생. 편마다 타임라인 버튼(0:00 / … )을 누르면 해당 장면부터 재생됩니다. 한 번에 한 편만 재생됩니다. 1~7화 카드에는 YouTube 「GreenBioMaterials」 공개 URL 링크가 있습니다.
-- **4컷 만화 9화**: 이미지를 누르면 라이트박스로 크게 봅니다(작품별 이미지·설명 전환). `ESC` 또는 바깥을 눌러 닫습니다.
-- **에세이·대본·제작 노트**: 접기/펼치기. 라디오 1·3·4·5·6·7·8·9·10화 에세이에는 사실 확인 표가 포함되어 있습니다.
+- **오디오 플레이어 36개**(라디오 24 + 사운드 12): 재생·일시정지, 구간 이동, 현재/전체 시간. 한 번에 한 트랙만 재생되고, 영상이 재생되면 오디오는 멈춥니다.
+- **비디오 23편**: 세로 화면 그대로 재생. 편마다 타임라인 버튼을 누르면 해당 장면부터 재생됩니다. 한 번에 한 편만 재생됩니다. 8~11화 카드에는 YouTube 「GreenBioMaterials」 공개 URL 링크가 있습니다.
+- **4컷 만화 23화**: 이미지를 누르면 라이트박스로 크게 봅니다. `ESC` 또는 바깥을 눌러 닫습니다.
+- **에세이·대본·제작 노트**: 접기/펼치기. 라디오 24화 전부에 사실 확인 표가 포함되어 있습니다.
+- **주말 호기심 노트 2호**: 각 회차마다 날씨·한눈에 보기 표·장소 4곳·동선·확인하지 못한 것·출처.
 - 모바일·태블릿 반응형, 스크롤 진행바, 현재 목차 표시.
 
 ## 원본과 수정
 
-미디어 원본은 `work/hobby/`에 있습니다. 원본을 고치면 아래처럼 다시 복사한 뒤 새로고침하세요.
+미디어 원본은 `work/hobby/`에 있습니다. 2026-12-19 정비된 최신 원본으로 자산을 다시 복사하고 쇼츠 포스터를 새로 뽑습니다.
 
 ```bash
-cp work/hobby/radio/ep01_밤10시_과학라디오_리튬의기원.mp3 work/hobby-webzine/assets/media/radio_ep01_lithium.mp3
-cp work/hobby/radio/ep02_밤10시_과학라디오_코발트.mp3    work/hobby-webzine/assets/media/radio_ep02_cobalt.mp3
-cp work/hobby/radio/ep03_밤10시_과학라디오_음극재.mp3    work/hobby-webzine/assets/media/radio_ep03_graphite.mp3
-cp work/hobby/radio/ep04_밤10시_과학라디오_전해질.mp3    work/hobby-webzine/assets/media/radio_ep04_electrolyte.mp3
-cp work/hobby/radio/ep05_밤10시_과학라디오_니켈.mp3      work/hobby-webzine/assets/media/radio_ep05_nickel.mp3
-cp work/hobby/radio/ep06_밤10시_과학라디오_분리막.mp3    work/hobby-webzine/assets/media/radio_ep06_separator.mp3
-cp work/hobby/radio/ep07_밤10시_과학라디오_LFP.mp3       work/hobby-webzine/assets/media/radio_ep07_lfp.mp3
-cp work/hobby/radio/ep08_밤10시_과학라디오_집전체.mp3    work/hobby-webzine/assets/media/radio_ep08_collector.mp3
-cp work/hobby/radio/ep09_밤10시_과학라디오_바인더.mp3    work/hobby-webzine/assets/media/radio_ep09_binder.mp3
-cp work/hobby/radio/ep10_밤10시_과학라디오_도전재.mp3    work/hobby-webzine/assets/media/radio_ep10_conduct.mp3
-cp work/hobby/shorts/ep01_양극재가_뭐길래.mp4            work/hobby-webzine/assets/media/shorts_ep01_cathode.mp4
-cp work/hobby/shorts/ep02_전고체배터리_뭐길래.mp4        work/hobby-webzine/assets/media/shorts_ep02_solid.mp4
-cp work/hobby/shorts/ep03_전구체_양극재공정.mp4          work/hobby-webzine/assets/media/shorts_ep03_precursor.mp4
-cp work/hobby/shorts/ep04_폐배터리_리사이클링.mp4        work/hobby-webzine/assets/media/shorts_ep04_recycle.mp4
-cp work/hobby/shorts/ep05_나트륨이온_배터리.mp4          work/hobby-webzine/assets/media/shorts_ep05_sodium.mp4
-cp work/hobby/shorts/ep06_LFP_vs_NCM.mp4                 work/hobby-webzine/assets/media/shorts_ep06_lfp.mp4
-cp work/hobby/shorts/ep07_GMP_무균실_정리.mp4            work/hobby-webzine/assets/media/shorts_ep07_gmp.mp4
-cp work/hobby/shorts/ep08_건식전극_공정.mp4               work/hobby-webzine/assets/media/shorts_ep08_dry.mp4
-cp work/hobby/shorts/ep09_4680_원통형배터리.mp4          work/hobby-webzine/assets/media/shorts_ep09_4680.mp4
-cp work/hobby/music/ep01_밤10시_작업실_로파이.mp3        work/hobby-webzine/assets/media/music_ep01_lofi.mp3
-cp work/hobby/music/ep02_겨울밤_연구실_로파이.mp3        work/hobby-webzine/assets/media/music_ep02_winter.mp3
-cp work/hobby/music/ep03_새벽1시_분석실_로파이.mp3      work/hobby-webzine/assets/media/music_ep03_dawn.mp3
-cp work/hobby/music/ep04_오후_커피브레이크_로파이.mp3    work/hobby-webzine/assets/media/music_ep04_coffee.mp3
-cp work/hobby/music/ep05_일요일아침_유리온실_로파이.mp3  work/hobby-webzine/assets/media/music_ep05_greenhouse.mp3
-cp work/hobby/music/ep06_연말_눈오는밤_로파이.mp3       work/hobby-webzine/assets/media/music_ep06_yearend.mp3
-cp work/hobby/webtoon/ep01_4컷연구실.png                 work/hobby-webzine/assets/img/webtoon_ep01.png
-cp work/hobby/webtoon/ep02_4컷연구실.png                 work/hobby-webzine/assets/img/webtoon_ep02.png
-cp work/hobby/webtoon/ep03_4컷연구실.png                 work/hobby-webzine/assets/img/webtoon_ep03.png
-cp work/hobby/webtoon/ep04_4컷연구실.png                 work/hobby-webzine/assets/img/webtoon_ep04.png
-cp work/hobby/webtoon/ep05_4컷연구실.png                 work/hobby-webzine/assets/img/webtoon_ep05.png
-cp work/hobby/webtoon/ep06_4컷연구실.png                 work/hobby-webzine/assets/img/webtoon_ep06.png
-cp work/hobby/webtoon/ep07_4컷연구실.png                 work/hobby-webzine/assets/img/webtoon_ep07.png
-cp work/hobby/webtoon/ep08_4컷연구실.png                 work/hobby-webzine/assets/img/webtoon_ep08.png
-cp work/hobby/webtoon/ep09_4컷연구실.png                 work/hobby-webzine/assets/img/webtoon_ep09.png
+cd work/hobby-webzine
+python3 sync_assets_v84.py   # work/hobby → assets/media·img 복사 + 포스터 23장 생성
+python3 build_v84.py         # index.html 전체 재구성(84편)
+python3 make_fonts.py        # Pretendard 서브셋 5종 재생성
 ```
 
-- 라디오 7·8화 에세이 HTML 조각은 `build_v28.py`가, 9·10화 에세이 HTML 조각은 `build_v35.py`가 원고 마크다운에서 다시 만듭니다(`_ep07_essay.html` · `_ep08_essay.html` · `_ep09_essay.html` · `_ep10_essay.html`). 5·6화는 `build_essays.py`입니다.
-- 21편까지의 작품 블록은 `build_v21.py`가, 22~28편 블록은 `build_v28.py`가, 29~35편 블록과 쇼츠 1~7화 YouTube 링크·통계 갱신은 `build_v35.py`가 같은 규격으로 만들어 `index.html`에 끼워 넣습니다(`_radio_more35.html` · `_toon_more35.html` · `_shorts_more35.html` · `_music_more35.html`).
-- 웹폰트는 Pretendard 5종(400·500·600·700·800)을 이 페이지에 쓰인 글자만 골라 WOFF로 줄여 넣었습니다(`make_fonts.py`, 각 약 91KB, 2026-12-18 35편 기준 재생성). 새 문구에 글자가 빠져 보이면 전체 폰트로 바꾸거나 서브셋을 다시 만들면 됩니다.
-- 쇼츠의 구간 이동은 Range 요청을 지원하는 서버(Cloudflare Pages·GitHub Pages·`npx serve` 등)에서는 바로 이동합니다. Python 기본 `http.server`처럼 Range를 지원하지 않는 환경에서는 영상을 한 번 내려받은 뒤 이동하므로 첫 구간 이동이 조금 늦을 수 있습니다.
+- `sync_assets_v84.py` — 라디오 1~24화 MP3, 사운드 1~12호 MP3, 쇼츠 1~23편 MP4, 4컷 1~23화 PNG를 최신 원본에서 복사하고, 쇼츠 23편 포스터(720×1280)를 최신 영상에서 다시 뽑습니다.
+- `build_v84.py` — 최신 마크다운에서 라디오 에세이·사실 확인 표를 다시 만들고, 최신 `render_webtoon_epXX.py`의 제목·패널·말풍선·과학 한 컷, 최신 `timeline_epXX.json`의 구간·내레이션, 정비된 쇼츠 문구를 반영해 `index.html`을 84편으로 재구성합니다. 이전 35편 `index.html`은 `_index_v35_backup.html`에 백업됩니다.
+- `_radio_more35.html`·`_toon_more35.html`·`_shorts_more35.html`·`_music_more35.html`·`_ep05~10_essay.html`은 이전 빌드의 산출물입니다(현재 `index.html`은 `build_v84.py`가 만듭니다).
+- 웹폰트는 Pretendard 5종(400·500·600·700·800)을 이 페이지에 쓰인 글자만 골라 WOFF로 줄여 넣었습니다(`make_fonts.py`, 2026-12-19 84편 기준 재생성). 새 문구에 글자가 빠져 보이면 서브셋을 다시 만들면 됩니다.
+- 쇼츠의 구간 이동은 Range 요청을 지원하는 서버(Cloudflare Pages·GitHub Pages·`npx serve` 등)에서는 바로 이동합니다.
 
 ## 검증
 
-- `verify_local35.py` — Range를 지원하는 로컬 서버를 띄우고 실제 브라우저(Playwright Chromium)로 미디어 로딩·재생 전환·구간 이동·라이트박스·YouTube 링크·가로 넘침(1440/1024/834/768/390/360px)·콘솔 오류를 확인합니다. 35편 기준 64개 항목 전부 통과. (28편 기준은 `verify_local28.py`, 50개 항목)
-- `verify_live35.py` — Cloudflare Pages 라이브(`https://greenbioms-salon.pages.dev`)에서 35편·유튜브 링크·미디어 재생·라이트박스를 확인하고 `live_cf_salon_35.png` · `live_cf_salon_35_mobile.png`를 저장합니다.
+- `verify_local84.py` — Range를 지원하는 로컬 서버를 띄우고 실제 브라우저(Playwright Chromium)로 미디어 59종 로딩·재생 전환·구간 이동·라이트박스·YouTube 링크·사실 확인 표·가로 넘침(1440/1024/834/768/390/360px)·콘솔 오류를 확인합니다. 84편 기준 37/37 통과.
+- `verify_live84.py` — Cloudflare Pages 라이브(`https://greenbioms-salon.pages.dev`)에서 84편·유튜브 링크·미디어 재생·라이트박스를 확인하고 `live_cf_salon_84.png` · `live_cf_salon_84_mobile.png`를 저장합니다.
 - `check_cf.sh` — 라이브(Cloudflare Pages) 자산 상태·Content-Type·Range 재확인용 스크립트.
-- `shot_new_cards.py` — 새로 붙인 카드(라디오 7·8화, 4컷 6·7화, 쇼츠 6·7화, 사운드 5호)만 개별 캡처해 눈으로 확인하는 스크립트(35편 카드는 `_shot35_*.png`로 확인).
 
 ## 개인정보
 
