@@ -836,6 +836,8 @@ table.grid{width:100%;border-collapse:collapse;font-size:13.5px;min-width:620px}
 .short-card__yt a{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border:1px solid #e6c9cc;border-radius:999px;background:#fff6f6;color:#9b1c1c;font-size:12px;font-weight:700;letter-spacing:-.01em;transition:background .18s,transform .18s}
 .short-card__yt a:hover{background:#ffecec;transform:translateY(-1px)}
 .short-card__yt svg{width:15px;height:15px;flex:none}
+.short-card__yt--scheduled a{border-color:#e3d3a8;background:#fdf8ea;color:#7a5a12}
+.short-card__yt--scheduled a:hover{background:#f7eed4}
 
 /* 작업실 사운드 — 3곡 */
 .music-list{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,24px)}
