@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>그린바이오 과학 살롱 · 주간 소재·GMP 브리프 Vol.01 (<span class="nw">2026-12-20</span>)</title>
+<meta name="description" content="2026-12-14~20 주간 2차전지 소재·공급망과 제약·GMP 규제 5대 브리프 — 그린바이오 과학 살롱 주간 과학·소재 3분 뉴스레터 창간호">
+<style>
+@font-face { font-family: 'Pretendard'; src: url('../fonts/Pretendard-Regular.woff') format('woff'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Pretendard'; src: url('../fonts/Pretendard-Medium.woff') format('woff'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Pretendard'; src: url('../fonts/Pretendard-SemiBold.woff') format('woff'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Pretendard'; src: url('../fonts/Pretendard-Bold.woff') format('woff'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Pretendard'; src: url('../fonts/Pretendard-ExtraBold.woff') format('woff'); font-weight: 800; font-style: normal; font-display: swap; }
+
+:root {
+  --green-900: #0e3a24;
+  --green-800: #14532d;
+  --green-700: #1b6b3a;
+  --green-100: #eef6f1;
+  --green-50: #f7faf8;
+  --gold: #b8873b;
+  --gold-soft: #f6efe2;
+  --ink: #1b2621;
+  --muted: #5b6b62;
+  --line: #d9e6dd;
+  --card: #ffffff;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: #e6f0ea;
+  color: var(--ink);
+  font-family: 'Pretendard', 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans CJK KR', 'Malgun Gothic', 'Segoe UI', sans-serif;
+  font-size: 16px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.page { padding: 28px 14px 40px; }
+.sheet {
+  max-width: 780px;
+  margin: 0 auto;
+  background: var(--card);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 18px 50px rgba(14, 58, 36, 0.16);
+  border: 1px solid rgba(14, 58, 36, 0.08);
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  position: relative;
+  padding: 40px 46px 34px;
+  color: #fff;
+  background:
+    radial-gradient(560px 240px at 92% -10%, rgba(184, 135, 59, 0.38), transparent 62%),
+    radial-gradient(420px 260px at -8% 110%, rgba(84, 170, 122, 0.30), transparent 60%),
+    linear-gradient(135deg, #0b3320 0%, var(--green-900) 46%, var(--green-800) 100%);
+}
+.hero-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.kicker {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 12.5px; font-weight: 600; letter-spacing: 0.14em;
+  color: #cfe8d8; text-transform: uppercase;
+}
+.kicker .dot { width: 7px; height: 7px; border-radius: 50%; background: #e2b86b; box-shadow: 0 0 0 4px rgba(226, 184, 107, 0.22); }
+.vol {
+  display: inline-flex; align-items: baseline; gap: 6px;
+  padding: 7px 14px 6px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  font-weight: 800; font-size: 13px; letter-spacing: 0.04em;
+  color: #f5e6c8;
+}
+.vol b { font-size: 17px; color: #fff; letter-spacing: 0; }
+.hero h1 {
+  margin: 20px 0 10px;
+  font-size: 34px;
+  line-height: 1.28;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.hero h1 span { display: block; font-size: 20px; font-weight: 600; color: #bfe3cf; margin-top: 8px; letter-spacing: 0; }
+.hero .meta {
+  display: flex; flex-wrap: wrap; gap: 8px 10px; margin-top: 20px;
+}
+.pill {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 12px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 13px; font-weight: 500; color: #e6f2ea;
+}
+.hero .intro {
+  margin: 22px 0 0; padding: 15px 18px;
+  border-left: 3px solid #e2b86b;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 0 12px 12px 0;
+  font-size: 14.5px; line-height: 1.7; color: #eef7f1;
+}
+
+/* ---------- BODY ---------- */
+.body { padding: 8px 46px 34px; }
+
+/* summary */
+.summary {
+  margin: 30px 0 8px;
+  padding: 24px 26px 22px;
+  background: linear-gradient(180deg, #f1f8f3 0%, var(--green-50) 100%);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.sec-title {
+  display: flex; align-items: center; gap: 10px;
+  margin: 0 0 14px;
+  font-size: 19px; font-weight: 800; letter-spacing: -0.01em; color: var(--green-900);
+}
+.sec-title::before {
+  content: ''; width: 5px; height: 19px; border-radius: 3px;
+  background: linear-gradient(180deg, var(--green-700), var(--gold));
+}
+.summary ol { list-style: none; margin: 0; padding: 0; counter-reset: sum; }
+.summary li {
+  position: relative; counter-increment: sum;
+  margin: 0 0 12px; padding: 0 0 0 40px;
+  font-size: 15.5px; line-height: 1.68;
+}
+.summary li:last-child { margin-bottom: 0; }
+.summary li::before {
+  content: counter(sum);
+  position: absolute; left: 0; top: 2px;
+  width: 26px; height: 26px; border-radius: 50%;
+  background: var(--green-800); color: #fff;
+  font-size: 13px; font-weight: 800; line-height: 26px; text-align: center;
+}
+.summary b { color: var(--green-900); font-weight: 700; }
+
+/* brief card */
+.brief {
+  margin-top: 30px;
+  padding: 30px 30px 24px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(14, 58, 36, 0.04);
+}
+.brief-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.num {
+  flex: 0 0 auto;
+  width: 42px; height: 42px; border-radius: 12px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--green-900); color: #fff;
+  font-weight: 800; font-size: 16px; letter-spacing: 0.02em;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.18);
+}
+.chip {
+  display: inline-flex; align-items: center;
+  padding: 4px 11px; border-radius: 999px;
+  background: var(--gold-soft); color: #7c5a20;
+  border: 1px solid #ead9bb;
+  font-size: 12.5px; font-weight: 700; letter-spacing: 0.02em;
+}
+.chip.battery { background: #eaf4ee; color: var(--green-800); border-color: #cfe3d6; }
+.chip.eu { background: #edf1fa; color: #2c437a; border-color: #d5def2; }
+.chip.kr { background: #f4eefb; color: #5a3a86; border-color: #e1d4f3; }
+.chip.gmp { background: #eaf4ee; color: var(--green-800); border-color: #cfe3d6; }
+.chip.fda { background: #fbeeee; color: #8a3030; border-color: #f0d4d4; }
+.brief h2 {
+  margin: 0;
+  font-size: 21px; line-height: 1.42; font-weight: 800; letter-spacing: -0.015em; color: var(--ink);
+  flex: 1 1 100%;
+}
+.lead {
+  margin: 4px 0 20px; padding: 13px 16px;
+  background: var(--green-50);
+  border-left: 4px solid var(--gold);
+  border-radius: 0 10px 10px 0;
+  font-size: 15px; font-weight: 600; color: #24402f; line-height: 1.6;
+}
+.part { margin-top: 18px; }
+.part-label {
+  display: inline-flex; align-items: center; gap: 7px;
+  margin: 0 0 8px;
+  font-size: 13px; font-weight: 800; letter-spacing: 0.06em;
+  color: var(--green-800);
+}
+.part-label i { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--green-700); }
+.part.why .part-label { color: #7c5a20; }
+.part.why .part-label i { background: var(--gold); }
+.part ul { margin: 0; padding: 0; list-style: none; }
+.part li {
+  position: relative;
+  margin: 0 0 8px; padding-left: 16px;
+  font-size: 15px; line-height: 1.72; color: #26332c;
+}
+.part li:last-child { margin-bottom: 0; }
+.part li::before {
+  content: ''; position: absolute; left: 2px; top: 11px;
+  width: 5px; height: 5px; border-radius: 50%; background: #8fb39d;
+}
+.part.why li::before { background: var(--gold); }
+.part b, .lead b { color: var(--green-900); font-weight: 700; }
+.src {
+  margin-top: 20px; padding-top: 14px;
+  border-top: 1px dashed var(--line);
+}
+.src-label { font-size: 12px; font-weight: 800; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 6px; }
+.src ul { margin: 0; padding: 0; list-style: none; }
+.src li { margin: 0 0 4px; font-size: 12.5px; line-height: 1.55; color: var(--muted); }
+.src a { color: var(--green-700); text-decoration: none; border-bottom: 1px solid rgba(27, 107, 58, 0.28); }
+.src a:hover { border-bottom-color: var(--green-700); }
+
+/* checkpoint */
+.checkpoint {
+  margin-top: 34px;
+  padding: 28px 28px 22px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, #ffffff 0%, #f6fbf8 100%);
+}
+.table-wrap { margin-top: 14px; overflow-x: auto; border-radius: 12px; border: 1px solid var(--line); }
+table { width: 100%; border-collapse: collapse; background: #fff; min-width: 540px; }
+thead th {
+  background: var(--green-900); color: #fff;
+  font-size: 12.5px; font-weight: 700; letter-spacing: 0.04em; text-align: left;
+  padding: 10px 12px; white-space: nowrap;
+}
+tbody td { padding: 11px 12px; border-top: 1px solid var(--line); font-size: 13.5px; line-height: 1.56; vertical-align: top; }
+tbody tr:nth-child(even) td { background: #fbfdfc; }
+td.date { white-space: nowrap; font-weight: 700; color: var(--green-800); }
+td.date small { display: block; font-size: 11.5px; font-weight: 600; color: var(--muted); }
+.tip { margin: 10px 2px 0; font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+.tip a { color: var(--green-700); word-break: break-all; }
+
+/* appendix */
+.appendix {
+  margin-top: 34px;
+  padding: 26px 26px 24px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #0e3a24 0%, #14532d 100%);
+  color: #eaf5ee;
+}
+.appendix .sec-title { color: #fff; }
+.appendix .sec-title::before { background: linear-gradient(180deg, #e2b86b, #8fd0a9); }
+.appendix .hint { font-size: 12.5px; color: #a9cfb8; margin: -6px 0 14px; }
+.appendix ol { margin: 0; padding: 0; list-style: none; counter-reset: share; }
+.appendix li {
+  position: relative; counter-increment: share;
+  margin: 0 0 9px; padding: 10px 14px 10px 46px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  font-size: 14px; line-height: 1.62; color: #f2faf5;
+}
+.appendix li:last-child { margin-bottom: 0; }
+.appendix li::before {
+  content: counter(share);
+  position: absolute; left: 14px; top: 12px;
+  width: 22px; height: 22px; border-radius: 50%;
+  background: #e2b86b; color: #33230a;
+  font-size: 12px; font-weight: 800; line-height: 22px; text-align: center;
+}
+
+/* footer */
+.footer {
+  margin-top: 34px;
+  padding: 26px 46px 30px;
+  background: var(--green-100);
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+.footer .company { font-size: 15px; font-weight: 800; color: var(--green-900); letter-spacing: 0.01em; }
+.footer .company span { color: #b8c9be; margin: 0 6px; font-weight: 500; }
+.footer .company a { color: var(--green-800); text-decoration: none; border-bottom: 1px solid rgba(20, 83, 45, 0.3); }
+.footer .notes { margin: 12px auto 0; max-width: 560px; font-size: 12px; line-height: 1.65; color: var(--muted); }
+.footer .stamp { margin-top: 12px; font-size: 11.5px; letter-spacing: 0.06em; color: #8aa094; }
+
+.only-m { display: none; }
+.nw { white-space: nowrap; }
+@media (max-width: 640px) {
+  body { font-size: 15px; }
+  .only-m { display: inline; }
+  .hero-top { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .kicker { align-items: flex-start; line-height: 1.55; letter-spacing: 0.08em; }
+  .kicker .dot { margin-top: 7px; }
+  .table-wrap { border: 0; overflow: visible; border-radius: 0; }
+  table { min-width: 0; display: block; background: transparent; }
+  thead { display: none; }
+  tbody { display: block; }
+  tbody tr { display: block; margin: 0 0 10px; border: 1px solid var(--line); border-radius: 12px; background: #fff; overflow: hidden; }
+  tbody tr:last-child { margin-bottom: 0; }
+  tbody tr:nth-child(even) td { background: transparent; }
+  tbody td { display: block; border-top: 0; padding: 8px 13px; }
+  tbody td.date { display: flex; align-items: baseline; gap: 8px; background: #f1f8f3 !important; border-bottom: 1px solid var(--line); padding: 9px 13px; }
+  tbody td.date small { display: inline; }
+  tbody td[data-label]::before { content: attr(data-label) " · "; font-size: 11px; font-weight: 800; color: var(--muted); letter-spacing: 0.02em; }
+  tbody td.lbl-skip::before { content: none; }
+  .page { padding: 10px 8px 24px; }
+  .sheet { border-radius: 14px; }
+  .hero { padding: 28px 22px 24px; }
+  .hero h1 { font-size: 26px; }
+  .hero h1 span { font-size: 16.5px; }
+  .body { padding: 4px 20px 26px; }
+  .summary { padding: 20px 18px 18px; }
+  .brief { padding: 22px 18px 18px; margin-top: 22px; }
+  .brief h2 { font-size: 18.5px; }
+  .checkpoint { padding: 22px 16px 18px; }
+  .appendix { padding: 22px 16px 18px; }
+  .footer { padding: 22px 20px 26px; }
+}
+@media print {
+  body { background: #fff; }
+  .page { padding: 0; }
+  .sheet { box-shadow: none; border: 0; max-width: none; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<article class="sheet">
+
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <div class="hero-top">
+      <span class="kicker"><span class="dot"></span><span>그린바이오 과학 살롱<br class="only-m"> · 주간 소재·GMP 브리프 Vol.01</span></span>
+      <span class="vol">창간호 <b>VOL 01</b></span>
+    </div>
+    <h1>주간 과학·소재 3분 뉴스레터<span>2026년 12월 14일 ~ 20일 주간 · 창간호</span></h1>
+    <div class="meta">
+      <span class="pill">발행일: <span class="nw">2026-12-20</span> (KST)</span>
+      <span class="pill">주간 <span class="nw">2026-12-14</span> ~ 12-20</span>
+      <span class="pill">읽는 시간 약 3분</span>
+    </div>
+    <p class="intro">대표와 연구자의 시선으로, 이번 주 2차전지 소재·공급망과 제약·GMP 규제에서 놓치면 아쉬운 다섯 가지를 골랐습니다. 숫자와 날짜는 공시·고시·관보·보도자료 원문에서 확인했습니다.</p>
+  </header>
+
+  <div class="body">
+
+    <!-- ================= SUMMARY ================= -->
+    <section class="summary">
+      <h2 class="sec-title">이번 주 한 줄 요약</h2>
+      <ol>
+        <li><b>미국이 '블랙매스'의 정의를 폐배터리 통째로까지 넓혔습니다.</b> <span class="nw">12/18</span> 연방관보 사전공개 → <span class="nw">12/22</span> 정식 게재 → <span class="nw">2027-01-05</span> 발효 예정.</li>
+        <li><b>EU 배터리 여권(<span class="nw">2027-02-18</span> 의무화)은 예정대로 가되, 유럽 9개 단체가 아직 확정되지 않은 제도에 18개월 전환기를 요청했습니다.</b> 도입 연기가 아니라 시스템 정비 시간 요청입니다.</li>
+        <li><b>포스코퓨처엠이 1조8,454억 양극재 계약을 4,209억 흑연 음극재로 정정</b>했고, <b>식약처는 임상시험용 의약품 GMP·표시 규정을 정비</b>, <b>美 FDA는 약 40년 만의 임상시험 규제 개편안</b>을 내놨습니다.</li>
+      </ol>
+    </section>
+
+    <!-- ================= 01 ================= -->
+    <section class="brief">
+      <div class="brief-head">
+        <span class="num">01</span>
+        <span class="chip battery">배터리 공급망</span>
+        <h2>美 BIS, 블랙매스 반출 규제를 '미분쇄 폐배터리'에서 '폐배터리 팩·모듈·셀'까지 확대</h2>
+      </div>
+      <p class="lead"><b>한 줄:</b> "파쇄 스크랩"만 잡던 규제의 구멍을 막았다 — <span class="nw">12/22</span> 연방관보 게재, <span class="nw">2027-01-05</span> 발효 예정.</p>
+
+      <div class="part">
+        <div class="part-label"><i></i>무슨 일인가요</div>
+        <ul>
+          <li>미 상무부 산업안보국(BIS)이 <span class="nw">12/18</span>(현지) 「DPAS 지시적 할당명령 및 회수 가능 핵심광물·소재 추가 요건; 정정」(FR Doc. 2026-26073, 15 CFR 700)을 연방관보 사전검열(public inspection)에 올렸습니다. <b><span class="nw">12/22</span> 정식 게재 예정</b>입니다.</li>
+          <li>8월 시행된 블랙매스 규제가 <b>"미분쇄(shredded) 리튬이온 배터리 스크랩"</b>만 정의한 탓에, 폐배터리를 그대로 수출해 해외에서 파쇄하는 우회 경로가 비어 있었습니다. BIS는 이를 부주의(inadvertently)로 그렇게 됐다고 밝히고 정의를 넓혔습니다.</li>
+          <li>'블랙매스'는 이제 폐수명 리튬이온 배터리 전체와 <b>압축·파쇄·처리된</b> 스크랩을 모두 포함합니다. 대상은 원 제품에서 분리되어 폐기·재활용·소재 회수를 위해 수출되는 <b>팩·모듈·셀</b>(불량·반려품 포함)이며, <b>재사용(second-life) 목적 배터리는 제외</b>됩니다.</li>
+          <li>품목분류(Schedule B) 코드는 3개에서 18개로 늘었습니다(리튬이온 배터리 8507.60 등 15개 추가). 허가 신청 때는 코드, 수량·가액, 구매자·최종수령인·최종사용자 정보를 제출해야 합니다.</li>
+          <li>효력은 <b>게재 14일 뒤(<span class="nw">2027-01-05</span>)부터 2027-08-27까지</b>입니다.</li>
+        </ul>
+      </div>
+
+      <div class="part why">
+        <div class="part-label"><i></i>왜 중요한가요</div>
+        <ul>
+          <li>미국 안의 폐배터리를 해외로 빼서 파쇄·재활용하는 경로가 좁아지면서 <b>폐배터리 원료가 미국 안에 머무는</b> 쪽으로 유인이 바뀝니다. 국내 재활용 기업이 미국 현지에 전처리 거점을 두고 있어야 순환이 이어집니다.</li>
+          <li>소싱·공급망 관점에서는 <b>재생원료의 원산지와 처리 단계를 문서로 증명하라는 요구</b>가 국가 단위 규제로 굳어졌다는 신호입니다. 미국향 거래처라면 폐배터리·블랙매스의 분리·파쇄·정련 경로를 계약 전에 확인할 항목이 하나 늘었습니다.</li>
+        </ul>
+      </div>
+
+      <div class="src">
+        <div class="src-label">출처</div>
+        <ul>
+          <li>연방관보 사전공개(FR Doc. 2026-26073) — <a href="https://www.federalregister.gov/public-inspection/2026-26073/defense-priorities-and-allocations-system-directive-allocation-order-and-additional-requirements-for">federalregister.gov</a></li>
+          <li>규정 요약(KPMG, <span class="nw">2026-12-18</span>) — <a href="https://kpmg.com/us/en/taxnewsflash/news/2026/12/us-bis-black-mass-lithium-ion-battery-export-restrictions.html">kpmg.com</a></li>
+          <li>전문 분석(469 Franklin, <span class="nw">2026-12-18</span>) — <a href="https://469franklin.com/observation.php?id=403">469franklin.com</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= 02 ================= -->
+    <section class="brief">
+      <div class="brief-head">
+        <span class="num">02</span>
+        <span class="chip eu">EU 규제</span>
+        <h2>EU 배터리 여권, <span class="nw">2027-02-18</span> 그대로 — 유럽 9개 단체 "미완성 제도엔 18개월 전환기를"</h2>
+      </div>
+      <p class="lead"><b>한 줄:</b> 도입 연기가 아니다. 핵심 의무는 지키되, 아직 법과 시스템이 없는 요소에만 시간을 달라는 요청.</p>
+
+      <div class="part">
+        <div class="part-label"><i></i>무슨 일인가요</div>
+        <ul>
+          <li>EU 배터리 규정 (EU) 2023/1542 제77조에 따라 <b>2027-02-18부터</b> 디지털 배터리 여권이 의무화됩니다(경량운송수단·EV·2kWh 초과 산업용 배터리).</li>
+          <li><span class="nw">12/2</span> EUROBAT·ACEA 등 유럽 배터리 가치사슬 협회 9곳이 집행위원회에 공동 서한을 보냈습니다. <b>핵심 의무의 <span class="nw">2027-02-18</span> 적용은 유지</b>하되, ① 이차입법과 기술 인프라에 의존하는 요소(DPP 레지스트리 등록·자동화, 접근제어, 의미 데이터 모델 정렬, 유해물질 정보 등)에 <b>최소 18개월</b>, ② 접근권한 이행법이 채택되고 레지스트리가 구축된 뒤 접근권한 기능에 <b>최소 18개월</b>의 전환기, ③ 준비한 기업이 제도 미비로 처벌받지 않도록 비례적 집행을 요청했습니다.</li>
+          <li>배경은 일정입니다. 데이터 포인트 목록이 세 차례 개정(가장 최근 <span class="nw">11/19</span>)됐고 연말 한 차례 더 예정이며, 접근권한 이행법은 11/16에야 의견수렴을 마쳤습니다. <span class="nw">10/30</span> 나온 DPP 기술지침 6종은 새 의미 데이터 구조를 요구합니다.</li>
+          <li><span class="nw">12/18</span> 유럽 현지 매체가 이 서한을 다시 다루며 재조명됐습니다.</li>
+        </ul>
+      </div>
+
+      <div class="part why">
+        <div class="part-label"><i></i>왜 중요한가요</div>
+        <ul>
+          <li><b>요청은 승인이 아닙니다.</b> 2027-02-18은 여전히 유효한 날짜로 계획해야 합니다.</li>
+          <li>소재 기업이 받는 첫 요구는 여권 자체가 아니라 <b>셀메이커·완성차의 데이터 요청</b>입니다. 탄소발자국, 재생원료 비율, 원산지·추적성, 유해물질 정보가 대표적입니다. 유예가 이뤄져도 데이터 수집과 산정 자체는 미뤄지지 않습니다.</li>
+          <li>지금 해 둘 일은 셋입니다. (1) 제품별 탄소발자국 산정 근거(에너지·원료·공정 데이터) 정리, (2) 원료 원산지·제련·배치 추적 문서 확보, (3) 유해물질·화학조성 표시 정보를 데이터로 갖고 있는지 점검.</li>
+        </ul>
+      </div>
+
+      <div class="src">
+        <div class="src-label">출처</div>
+        <ul>
+          <li>EUROBAT 공동서한 페이지(<span class="nw">2026-12-02</span>) — <a href="https://eurobat.org/resource/4217/">eurobat.org</a> · <a href="https://eurobat.org/wp-content/uploads/2026/12/Urgent-Joint-industry-letter-Battery-passport-transition-period.pdf">공동서한 PDF</a></li>
+          <li>EV-ROUTE 보도(<span class="nw">2026-12-18</span>) — <a href="https://www.ev-route.com/en/articles/battery-passport-auto-makers-request-more-time-to-comply-with-eu-rules">ev-route.com</a></li>
+          <li>yellow3 Lab 분석(<span class="nw">2026-12-10</span>) — <a href="https://www.yellow3.io/research/battery-passport-europe-readiness-2027">yellow3.io</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= 03 ================= -->
+    <section class="brief">
+      <div class="brief-head">
+        <span class="num">03</span>
+        <span class="chip kr">국내 소재</span>
+        <h2>포스코퓨처엠, 1조8,454억 양극재 계약 → 4,209억 흑연 음극재로 정정 공시</h2>
+      </div>
+      <p class="lead"><b>한 줄:</b> 금액은 77% 줄었지만, 계약이 '비중국 흑연 음극재'로 옮겨간 것이 핵심이다.</p>
+
+      <div class="part">
+        <div class="part-label"><i></i>무슨 일인가요</div>
+        <ul>
+          <li>포스코퓨처엠이 <span class="nw">12/18</span> 17:26 DART 정정공시(접수번호 20261218800916)로 <span class="nw">2024-09-11</span> 체결한 'EV용 하이니켈 양극재 공급' 계약을 'EV용 흑연 음극재 공급'으로 바꿨습니다.</li>
+          <li>계약금액은 <b>1조8,453억7,040만 원(매출 대비 38.8%) → 4,208억9,882만 원(8.8%)</b>. 환율은 1,349.9원/USD(<span class="nw">2026-12-18</span> 서울외국환중개 매매기준율)를 적용했습니다.</li>
+          <li>회사가 밝힌 사유는 <b>"고객사의 조달전략 순위 변경"</b>과 <b>"음극재 판매단가가 양극재보다 낮아 계약금액 감소"</b>입니다. 계약상대·공급지역·계약기간은 경영상 비밀 유지로 유보했고, 유보기한은 2026-12-31에서 2032-12-31로 늘었습니다.</li>
+          <li>언론(코리아스탠다드 등)은 이를 미국 금지외국기관(PFE) 규제에 따른 탈중국 조달 전환으로 해석했습니다.</li>
+        </ul>
+      </div>
+
+      <div class="part why">
+        <div class="part-label"><i></i>왜 중요한가요</div>
+        <ul>
+          <li><b>수주 금액과 수주 의미는 다릅니다.</b> 같은 고객의 같은 물량이 양극재에서 음극재로 바뀐 것이어서, 단가 차이가 금액을 77% 줄였습니다. 금액만 보면 '수주 감소'로 오독하기 쉽습니다.</li>
+          <li>음극재는 중국 점유율이 94~96%(SNE리서치, 2026년 분기, 매체 인용)에 달해 탈중국이 가장 어려운 소재입니다. 미국은 배터리 부품(45X)의 비PFE 조달 비중 요건을 2026년 60%에서 2030년 85%까지 매년 올립니다(회사 투자설명서 기준). 비중국 흑연 음극재를 국내에서 생산하는 곳이 드물수록 이 계약의 값은 단가가 아니라 공급망 프리미엄에 있습니다.</li>
+          <li>소재·장비 소싱 관점에서 추적할 수요는 흑연계 소재(구형흑연·인조흑연·코팅재·바인더·도전재)와 그 설비입니다. 새만금 구형흑연 공장은 2027년 완공, 베트남 인조흑연 공장도 건설 중입니다(동아일보).</li>
+        </ul>
+      </div>
+
+      <div class="src">
+        <div class="src-label">출처</div>
+        <ul>
+          <li>DART 정정공시(<span class="nw">2026-12-18</span>) — <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800916">dart.fss.or.kr</a></li>
+          <li>파이낸셜뉴스(뉴시스, <span class="nw">2026-12-18</span>) — <a href="https://www.fnnews.com/news/202612181806077535">fnnews.com</a></li>
+          <li>코리아스탠다드(<span class="nw">2026-12-19</span>) — <a href="https://www.koreastandard.news/article/%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0-1%EC%A1%B08454%EC%96%B5-%EC%96%91%EA%B7%B9%EC%9E%AC-%EA%B3%84%EC%95%BD%EC%9D%84-4209%EC%96%B5-mxtpfcw3">koreastandard.news</a></li>
+          <li>동아일보(<span class="nw">2026-12-18</span>) — <a href="https://www.donga.com/news/Economy/article/all/20261218/135228434/1">donga.com</a></li>
+          <li>포스코퓨처엠 투자설명서(<span class="nw">2026-11-12</span>) — <a href="https://samara.kr/disclosure/20261112000009">samara.kr</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= 04 ================= -->
+    <section class="brief">
+      <div class="brief-head">
+        <span class="num">04</span>
+        <span class="chip gmp">제약·GMP</span>
+        <h2>식약처, 임상시험용 의약품 GMP 개정(고시 제2026-89호) &amp; 표시 규정 제정(제2026-88호)</h2>
+      </div>
+      <p class="lead"><b>한 줄:</b> PIC/S 기준을 국내에 반영하고, 임상용 의약품 표시·기재를 별도 고시로 떼어냈다.</p>
+
+      <div class="part">
+        <div class="part-label"><i></i>무슨 일인가요</div>
+        <ul>
+          <li>식약처가 <span class="nw">12/18</span> 「의약품 제조 및 품질관리에 관한 규정」 일부개정고시(제2026-89호)와 「임상시험용의약품 표시 등에 관한 규정」 제정고시(제2026-88호)를 발령했습니다. 89호는 <span class="nw">12/18</span> 시행, 88호는 <b>고시일부터 6개월이 지난 날(<span class="nw">2027-06-18</span>)</b> 시행이며, 시행 뒤 임상시험계획 승인을 신청해 승인받은 시험부터 적용됩니다.</li>
+          <li>89호는 PIC/S(의약품실사상호협력기구, 53개국)의 임상시험용의약품 GMP 개정사항을 별표 11에 반영했습니다. 의약품품질시스템에 따른 관리, 제조시설·설비 교차오염 관리, 문서화, 품질관리, 위탁제조, 제조 과정에서 생긴 일탈의 기록·조사, 개발 단계를 고려한 공정 밸리데이션, 참조검체 보관 장소 합리화(양국 관리방안을 마련한 상대국 허용)가 담겼습니다.</li>
+          <li>88호는 기존 GMP 규정에 섞여 있던 표시·기재 사항을 별도 고시로 분리했습니다. <b>제형·투여경로·수량·주성분 함량</b>을 의무 기재로 바꾸고, 기허가 의약품을 임상시험에 쓸 때는 최종 포장에 '임상시험용'과 '참조코드'만 표시하면 기존 표시를 활용할 수 있게 했습니다. 눈가림 유지를 위한 표시 방법도 담았습니다.</li>
+        </ul>
+      </div>
+
+      <div class="part why">
+        <div class="part-label"><i></i>왜 중요한가요</div>
+        <ul>
+          <li>국내 임상시험용 의약품 제조가 PIC/S 기준에 맞춰지면 <b>국내 생산분의 해외 수용성</b>(다국가 임상, 위탁생산 수출)이 높아집니다.</li>
+          <li>임상시험용 의약품 위탁제조와 시설 개보수 수요가 커질 수 있습니다. 무균충전, 차압·환경모니터링, 교차오염 관리, 일탈·밸리데이션 문서화는 모두 <b>장비와 검증</b>이 함께 필요한 영역입니다.</li>
+          <li>표시 규정은 6개월 뒤 시행됩니다. 임상용 라벨·포장을 다루는 거래처는 올해 안에 표시 항목 설계를 손봐야 합니다.</li>
+        </ul>
+      </div>
+
+      <div class="src">
+        <div class="src-label">출처</div>
+        <ul>
+          <li>식약처 고시 제2026-89호 — <a href="https://www.mfds.go.kr/law/board/boardDetail.do?brdId=data0008&menuKey=28&seq=15221">mfds.go.kr</a> · 제2026-88호 — <a href="https://www.mfds.go.kr/law/board/boardDetail.do?brdId=data0008&menuKey=28&seq=15220">mfds.go.kr</a></li>
+          <li>식약처 보도참고(GMP 국제조화, <span class="nw">2026-12-18</span>) — <a href="https://www.mfds.go.kr/brd/m_99/view.do?seq=50617">mfds.go.kr</a> · (표시 규정 제정) — <a href="https://www.mfds.go.kr/brd/m_99/view.do?seq=50616">mfds.go.kr</a></li>
+          <li>연합뉴스(<span class="nw">2026-12-18</span>) — <a href="https://www.yna.co.kr/view/AKR20261218060700017">yna.co.kr</a></li>
+          <li>조선비즈(<span class="nw">2026-12-18</span>) — <a href="https://biz.chosun.com/science-chosun/medicine-health/2026/12/18/LPTBFNE3VFCSTFRDV6H5A2VICA/">biz.chosun.com</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= 05 ================= -->
+    <section class="brief">
+      <div class="brief-head">
+        <span class="num">05</span>
+        <span class="chip fda">해외 규제</span>
+        <h2>美 FDA, 약 40년 만의 임상시험 규제 대개편안(Operation TrialBlazer) 공개</h2>
+      </div>
+      <p class="lead"><b>한 줄:</b> 1987년의 틀을 '위험 기반 품질관리 + 디지털·탈중앙 임상'으로 바꾸는 제안 — 의견 수렴은 2027-03-21까지.</p>
+
+      <div class="part">
+        <div class="part-label"><i></i>무슨 일인가요</div>
+        <ul>
+          <li>FDA가 <span class="nw">12/18</span>(현지) Operation TrialBlazer의 일환으로 「의약품·생물학적제제 임상시험의 스폰서·시험책임자 책임」 제안규칙(proposed rule)을 공개하고, 신속 IND 시범사업(Expedited IND Pilot)에 참여할 스폰서–연구기관(QRI) 9쌍을 선정했습니다.</li>
+          <li>연방관보에는 <span class="nw">12/21</span> 게재(91 FR 84430, FR Doc. 2026-25972) 예정이며, 의견 수렴은 <b><span class="nw">2027-03-21</span></b>까지입니다(docket FDA-2026-N-14105).</li>
+          <li>핵심은 다섯 가지입니다. ① 스폰서가 위험 비례적 품질관리(위험 평가·완화, 문서화)를 하도록 의무화 ② 신규 임상설계에서 스폰서·시험책임자·수탁기관의 감독 책임 명확화 ③ IND 제출 정보 간소화 ④ <b>Form FDA 1572 서명본 수집 의무 폐지</b> ⑤ 디지털 헬스기술·새 데이터원·탈중앙 임상 등 변화한 데이터 수집·관리 환경 반영.</li>
+          <li>FDA는 "1987년 이후 규제가 실질적으로 개정되지 않았다"며 국제조화(ICH E6(R3) 등)에 맞추겠다고 밝혔습니다.</li>
+        </ul>
+      </div>
+
+      <div class="part why">
+        <div class="part-label"><i></i>왜 중요한가요</div>
+        <ul>
+          <li>세계 최대 임상시장이 <b>'서류 중심'에서 '위험 기반 품질 + 위탁 감독'</b>으로 이동합니다. 국내 CRO·CDMO·임상용 의약품 제조사가 미국 스폰서 임상에 참여할 때 요구받는 문서와 감독 체계가 달라집니다.</li>
+          <li>아직 제안규칙입니다. 3개월 의견 수렴 기간에 국내 기업·학회가 의견을 낼 수 있습니다.</li>
+          <li>GMP 실험실·임상용 의약품 장비 관점에서 키워드는 <b>데이터 신뢰성과 위험 기반 검증</b>입니다. 장비·소프트웨어의 감사 추적(audit trail)과 검증 문서가 더 중요해집니다.</li>
+        </ul>
+      </div>
+
+      <div class="src">
+        <div class="src-label">출처</div>
+        <ul>
+          <li>FDA 보도자료(<span class="nw">2026-12-18</span>) — <a href="https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer">fda.gov</a></li>
+          <li>연방관보 제안규칙(91 FR 84430, <span class="nw">2026-12-21</span>) — <a href="https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological">federalregister.gov</a></li>
+          <li>RAPS(<span class="nw">2026-12-18</span>) — <a href="https://www.raps.org/resource/this-week-at-fda-fda-proposes-clinical-trial-overhaul-names-ind-pilot-participants-and-more.html">raps.org</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= CHECKPOINT ================= -->
+    <section class="checkpoint">
+      <h2 class="sec-title">다음 주 체크포인트 (<span class="nw">2026-12-21</span> ~ 12-27)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>날짜</th><th>일정</th><th>왜 챙기나</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="date"><span class="nw">12/21</span> (월)</td><td data-label="일정">美 FDA 임상시험 개편 제안규칙 연방관보 게재·의견 접수 개시 (~<span class="nw">2027-03-21</span>)</td><td data-label="왜 챙기나">업계 의견 제출 창구가 열림</td></tr>
+            <tr><td class="date"><span class="nw">12/22</span> (화)<small>23:59</small></td><td data-label="일정">KEIT 제884호 「2027년 디스플레이·배터리·스마트전자 분야 신규기획과제 인터넷공시」 마감</td><td data-label="왜 챙기나">총 108개 과제(일반 52·통합 56), 배터리 포함</td></tr>
+            <tr><td class="date"><span class="nw">12/22</span> (화)</td><td data-label="일정">美 BIS 블랙매스 정정규칙 연방관보 정식 게재 예정</td><td data-label="왜 챙기나">게재 14일 뒤(<span class="nw">2027-01-05</span>) 효력 발생</td></tr>
+            <tr><td class="date"><span class="nw">12/23</span> (수)<small>18:00</small></td><td data-label="일정">KEIT 「2027년 미래 판기술 프로젝트 후보 테마」 인터넷공시 마감</td><td data-label="왜 챙기나">차세대 소재·기술 방향 공시</td></tr>
+            <tr><td class="date"><span class="nw">12/24</span> (목)<small>11:00</small></td><td data-label="일정">KEIT 제896호 「2027년 글로벌탄소규제대응 수요연계형기술개발사업」 신규 기획 과제 공시 마감</td><td data-label="왜 챙기나">탄소규제 대응 소재 R&amp;D</td></tr>
+            <tr><td class="date"><span class="nw">12/24</span> (목)<small>18:00</small></td><td data-label="일정">KEIT 제894호 그래핀 전략소재 · 제895호 국산탄소복합재 기반 항공기 대형동체 기획대상과제 공시 마감</td><td data-label="왜 챙기나">AI 인프라 고방열 소재 등</td></tr>
+            <tr><td class="date"><span class="nw">12/25</span> (금)</td><td data-label="일정">성탄절 공휴일</td><td data-label="왜 챙기나">국내 공공 마감 일정 없음</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tip">KEIT 인터넷공시는 과제 신청 접수가 아닌 <b>의견수렴 단계</b>입니다. 출처: <a href="https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveIntrnDsclsLstView.do?prgmId=XPG201020000">KEIT SROME 인터넷공시 목록</a> · <a href="https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveIntrnDsclsDtlView.do?prgmId=XPG201020000&amp;sbjtPlnnAncmId=001034">KEIT 제884호 상세</a></p>
+    </section>
+
+    <!-- ================= APPENDIX ================= -->
+    <section class="appendix">
+      <h2 class="sec-title">부록 · 링크드인 / 사내 공유용 5줄 요약</h2>
+      <p class="hint">아래 다섯 줄을 그대로 복사해 게시하거나 사내 메신저로 공유해 보세요.</p>
+      <ol>
+        <li>美 BIS가 블랙매스 반출 규제를 '미분쇄 스크랩'에서 폐배터리 팩·모듈·셀 전체로 확대 — <span class="nw">12/22</span> 연방관보 게재, <span class="nw">2027-01-05</span> 발효, 재사용 배터리는 제외.</li>
+        <li>EU 배터리 여권(<span class="nw">2027-02-18</span> 의무화)은 예정대로, 유럽 9개 협회는 미완성 이행법·시스템 요소에 18개월 전환기를 요청(도입 연기는 아님).</li>
+        <li>포스코퓨처엠, 1조8,454억 양극재 계약을 4,209억 흑연 음극재로 정정 — 금액은 줄었지만 비중국 흑연 음극재로의 전환이 핵심.</li>
+        <li>식약처, PIC/S 임상시험용 의약품 GMP 반영 개정고시(제2026-89호)와 표시 규정 제정(제2026-88호, 6개월 뒤 시행).</li>
+        <li>美 FDA, 약 40년 만의 임상시험 규제 개편안(Operation TrialBlazer) 공개 — 위험 기반 품질관리·디지털 임상, 의견 수렴 2027-03-21까지.</li>
+      </ol>
+    </section>
+
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="company">그린바이오소재과학 <span>·</span> <a href="https://www.greenbioms.com">www.greenbioms.com</a> <span>·</span> <a href="mailto:greenbioms@gmail.com">greenbioms@gmail.com</a></div>
+    <p class="notes">본 브리프는 공개된 공시·고시·관보·보도자료를 정리한 것으로 투자 권유가 아닙니다. 원문 링크에서 최신 내용을 확인해 주세요.</p>
+    <div class="stamp">그린바이오 과학 살롱 · 주간 과학·소재 3분 뉴스레터 Vol.01 · 발행일 <span class="nw">2026-12-20</span> (KST) · 작성·최종 수정 <span class="nw">2026-12-20</span> 19:00 (KST)</div>
+  </footer>
+
+</article>
+</div>
+</body>
+</html>
