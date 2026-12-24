@@ -40,7 +40,7 @@ python3 -m http.server 8000
 
 ## 유튜브 게시 메모
 
-YouTube `GreenBioMaterials` 채널(`@GreenBioMaterials-uq3sw`)에 쇼츠 **1~11화**와 1차 배치(2026-12-22 업로드) 중 **제12·13·14·21·26·35·40화가 공개**, **제15·22·50화는 예약**(15·22화는 2차 배치, 12-26) 상태입니다(2026-12-25 KST oEmbed 실측). 크리스마스 특별편 쇼츠는 `12-25 09:00` 예약입니다. 웹진의 해당 카드에 **「YouTube에서 보기」** 링크(`target=_blank`, `rel=noopener noreferrer`)를 연결했습니다. 1~7화는 2026-12-19 정비본 재업로드 때의 **새 링크**입니다.
+YouTube `GreenBioMaterials` 채널(`@GreenBioMaterials-uq3sw`)에 쇼츠 **1~11화**와 1차 배치(2026-12-22 업로드) 중 **제12·13·14·21·26·35·40화가 공개**, **제15·22·23·50화는 예약**(15·22·23화는 2차 배치, 12-26~27) 상태입니다(2026-12-25 KST oEmbed 실측). 크리스마스 특별편 쇼츠는 `12-25 09:00` 예약입니다. 웹진의 해당 카드에 **「YouTube에서 보기」** 링크(`target=_blank`, `rel=noopener noreferrer`)를 연결했습니다. 1~7화는 2026-12-19 정비본 재업로드 때의 **새 링크**입니다.
 
 | 화 | 제목 | YouTube 공개 URL | 상태 |
 |---|---|---|---|
@@ -63,6 +63,7 @@ YouTube `GreenBioMaterials` 채널(`@GreenBioMaterials-uq3sw`)에 쇼츠 **1~11�
 | 26 | 배터리 여권과 탄소발자국 | <https://youtube.com/shorts/8rgfMtk8cWI> | 공개 (12-24 18:00) |
 | 21 | 아이솔레이터 | <https://youtube.com/shorts/RypjcuRcW7w> | 공개 (12-25 08:00) |
 | 22 | GMP 무균시험 14일 | <https://youtube.com/shorts/kaainZYzbnA> | 예약 (12-26 08:00) |
+| 23 | 엔도톡신(LAL) 시험 | <https://youtube.com/shorts/gBPeApPvO8s> | 예약 (12-27 08:00) |
 | 15 | 헤파필터 H13 vs H14 | <https://youtube.com/shorts/IYUCRGD-8Gg> | 예약 (12-26 18:00) |
 | 50 | 50편 특집 — 허용오차의 과학 | <https://youtube.com/shorts/n7N3KeqOwwI> | 예약 (12-25 18:00) |
 | 특별편 | 영하 10°C 크리스마스 — 배터리와 약품이 추위를 견디는 법 | <https://youtube.com/shorts/LxQSbaEXxXE> | 예약 (12-25 09:00) |
