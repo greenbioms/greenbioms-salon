@@ -969,3 +969,4 @@ table.grid{width:100%;border-collapse:collapse;font-size:13.5px;min-width:620px}
 @media (max-width:860px){
   .toon-gallery{grid-template-columns:minmax(0,1fr)}
 }
+.info-card h3 .info-num{display:inline-flex;align-items:center;justify-content:center;min-width:1.72em;height:1.72em;padding:0 .22em;margin-right:.12em;border:1.6px solid currentColor;border-radius:999px;font-size:.8em;line-height:1;vertical-align:.06em;font-variant-numeric:tabular-nums}
