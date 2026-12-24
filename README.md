@@ -40,7 +40,7 @@ python3 -m http.server 8000
 
 ## 유튜브 게시 메모
 
-YouTube `GreenBioMaterials` 채널(`@GreenBioMaterials-uq3sw`)에 쇼츠 **1~11화**와 1차 배치(2026-12-22 업로드) 중 **제12·13·14·21·26·35·40화가 공개**, **제50화는 12-25 18:00 예약** 상태입니다(2026-12-25 KST oEmbed 실측). 크리스마스 특별편 쇼츠는 `12-25 09:00` 예약입니다. 웹진의 해당 카드에 **「YouTube에서 보기」** 링크(`target=_blank`, `rel=noopener noreferrer`)를 연결했습니다. 1~7화는 2026-12-19 정비본 재업로드 때의 **새 링크**입니다.
+YouTube `GreenBioMaterials` 채널(`@GreenBioMaterials-uq3sw`)에 쇼츠 **1~11화**와 1차 배치(2026-12-22 업로드) 중 **제12·13·14·21·26·35·40화가 공개**, **제15·22·50화는 예약**(15·22화는 2차 배치, 12-26) 상태입니다(2026-12-25 KST oEmbed 실측). 크리스마스 특별편 쇼츠는 `12-25 09:00` 예약입니다. 웹진의 해당 카드에 **「YouTube에서 보기」** 링크(`target=_blank`, `rel=noopener noreferrer`)를 연결했습니다. 1~7화는 2026-12-19 정비본 재업로드 때의 **새 링크**입니다.
 
 | 화 | 제목 | YouTube 공개 URL | 상태 |
 |---|---|---|---|
@@ -62,6 +62,8 @@ YouTube `GreenBioMaterials` 채널(`@GreenBioMaterials-uq3sw`)에 쇼츠 **1~11�
 | 35 | GMP 데이터 완전성 ALCOA+ | <https://youtube.com/shorts/-C0bm753vZ8> | 공개 (12-24 08:00) |
 | 26 | 배터리 여권과 탄소발자국 | <https://youtube.com/shorts/8rgfMtk8cWI> | 공개 (12-24 18:00) |
 | 21 | 아이솔레이터 | <https://youtube.com/shorts/RypjcuRcW7w> | 공개 (12-25 08:00) |
+| 22 | GMP 무균시험 14일 | <https://youtube.com/shorts/kaainZYzbnA> | 예약 (12-26 08:00) |
+| 15 | 헤파필터 H13 vs H14 | <https://youtube.com/shorts/IYUCRGD-8Gg> | 예약 (12-26 18:00) |
 | 50 | 50편 특집 — 허용오차의 과학 | <https://youtube.com/shorts/n7N3KeqOwwI> | 예약 (12-25 18:00) |
 | 특별편 | 영하 10°C 크리스마스 — 배터리와 약품이 추위를 견디는 법 | <https://youtube.com/shorts/LxQSbaEXxXE> | 예약 (12-25 09:00) |
 
@@ -93,7 +95,7 @@ python3 make_fonts.py         # 새 글자 포함 Pretendard 웹폰트 서브셋
 
 ## 검증
 
-- `verify_local352.py` — Range를 지원하는 로컬 서버에서 Chromium(Playwright)으로 352편·`preload="none"` 209개·미디어 209종 메타데이터 로딩·재생 전환·구간 이동·라이트박스(4컷 83·인포 54·특별 카드 1)·유튜브 링크 20건·사실 확인 표 82개·가로 넘침(1440/1024/834/768/390/360px)·콘솔 오류를 확인합니다. 60/60 통과.
+- `verify_local352.py` — Range를 지원하는 로컬 서버에서 Chromium(Playwright)으로 352편·`preload="none"` 209개·미디어 209종 메타데이터 로딩·재생 전환·구간 이동·라이트박스(4컷 83·인포 54·특별 카드 1)·유튜브 링크 22건·사실 확인 표 82개·가로 넘침(1440/1024/834/768/390/360px)·콘솔 오류를 확인합니다. 60/60 통과.
 - `verify_live352.py` — Cloudflare Pages 라이브(`https://greenbioms-salon.pages.dev`)에서 352편·`preload="none"`·유튜브 링크·미디어를 확인하고 `salon_352_desktop.png` · `salon_352_mobile.png`를 저장합니다.
 - `check_cf.sh` — 라이브(Cloudflare Pages) 자산 상태·Content-Type·Range 재확인용 스크립트.
 
