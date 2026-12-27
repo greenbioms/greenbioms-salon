@@ -1,11 +1,11 @@
-# 그린바이오 과학 살롱 · VOL.01 (396편)
+# 그린바이오 과학 살롱 · VOL.01 (510편)
 
-그린바이오소재과학의 취미 작품 여덟 갈래와 크리스마스 특별편 2종, **삼백아흔여섯 편**을 한곳에서 보고 듣는 **무료 정적 웹진**입니다.
+그린바이오소재과학의 취미 작품 여덟 갈래와 크리스마스 특별편 2종, **오백열 편**을 한곳에서 보고 듣는 **무료 정적 웹진**입니다.
 
-- 최종 업데이트: **2026-12-26 (KST)**
+- 최종 업데이트: **2026-12-28 (KST)**
 - 구성: `index.html` + `assets/` (CSS · JS · 웹폰트 · 미디어 · 이미지 · 뉴스레터 HTML) + `robots.txt` · `404.html`
-- 미리보기: `salon_396_desktop.png` · `salon_396_mobile.png` (라이브), `_local396_*.png` (로컬)
-- 최적화: 모든 `<audio>` · `<video>` 태그를 **`preload="none"`**으로 통일했습니다(229개). 첫 화면에서는 미디어를 내려받지 않고, 재생 버튼을 누를 때 해당 파일만 불러옵니다.
+- 미리보기: `salon_510_desktop.png` · `salon_510_mobile.png` (라이브), `_local510_*.png` (로컬)
+- 최적화: 모든 `<audio>` · `<video>` 태그를 **`preload="none"`**으로 통일했습니다(271개). 첫 화면에서는 미디어를 내려받지 않고, 재생 버튼을 누를 때 해당 파일만 불러옵니다.
 
 ## 배포
 
@@ -24,23 +24,23 @@ python3 -m http.server 8000
 # → http://localhost:8000
 ```
 
-## 수록 작품 (396편)
+## 수록 작품 (510편)
 
 | 갈래 | 편수 | 범위 |
 |---|---|---|
-| 🎙️ 밤 10시 과학 라디오 | 90화 | 제1화 리튬의 기원 ~ 제90화 특집 교정. 오디오 + 에세이 + 사실 확인 표 90개 (총 223분 14초) |
-| 🎨 4컷 연구실 | 95화 | 제1화 실험실 막내 리튬의 이중생활 ~ 제95화 용출시험(Dissolution Test) (1080×1080) |
-| 🎬 1분 과학 모션 쇼츠 | 91편 | 제1화 양극재가 뭐길래 ~ 제91화 셀 밸런싱 — BMS가 셀을 맞추는 법 (1080×1920 · 0:45~0:55) |
-| 🎵 작업실 사운드·징글 | 45곡 | 1호 밤 10시 작업실 ~ 45호 연말의 정밀 저울 (각 60초) |
+| 🎙️ 밤 10시 과학 라디오 | 102화 | 제1화 리튬의 기원 ~ 제102화 리튬-황 전지. 오디오 + 에세이 + 사실 확인 표 102개 (총 254분 14초) |
+| 🎨 4컷 연구실 | 131화 | 제1화 실험실 막내 리튬의 이중생활 ~ 제131화 펩타이드 의약품(GLP-1) (1080×1080) |
+| 🎬 1분 과학 모션 쇼츠 | 115편 | 제1화 양극재가 뭐길래 ~ 제115화 의약품 다형체 (1080×1920 · 0:45~0:55) |
+| 🎵 작업실 사운드·징글 | 51곡 | 1호 밤 10시 작업실 ~ 51호 새해 첫 충방전 (각 60초) |
 | 🔭 주말 호기심 노트 | 3호 | 1호 2026-12-19~20 · 2호 12-26~27 · 3호 2026-12-31~2027-01-03 서울 (각 4곳 + 동선) |
-| 📊 한눈에 비교 인포그래픽 | 66호 | 1호 NCM vs LFP 양극재 ~ 66호 캡슐 3형제 (1080×1350) |
+| 📊 한눈에 비교 인포그래픽 | 102호 | 1호 NCM vs LFP 양극재 ~ 102호 HPLC 검출기 3총사 (1080×1350) |
 | 📮 주간 과학·소재 뉴스레터 | 2권 | Vol.01 (2026-12-20) · Vol.02 (2026-12-27) — 3분 브리프 HTML |
 | 🎞️ 시네마틱 루프 비주얼 | 2호 | 1호 겨울 오후 유리 실험실 · 2호 겨울 밤 연구실 (1280×720 · 60초 루프) |
 | 🎄 크리스마스 특별편 | 2종 | 쇼츠 「영하 10°C 크리스마스 — 배터리와 약품이 추위를 견디는 법」(0:53) · 카드 「영하 10°C 성탄절, 보이지 않는 곳에서 온도를 지키는 과학」(1080×1350) |
 
 ## 유튜브 게시 메모
 
-YouTube `GreenBioMaterials` 채널(`@GreenBioMaterials-uq3sw`)에 쇼츠 **제1–11화**(1–7화는 2026-12-19 정비본 재업로드 새 링크)와 **1차 배치 8편(제12·13·14·21·26·35·40·50화)** 이 공개되어 있고, **2차 배치 8편(제15·22·23·24·25·27·29·32화)** 이 예약 공개로 이어집니다. 크리스마스 특별편 쇼츠도 공개되어 있습니다(2026-12-26 KST oEmbed 실측, build_v396.py가 실측으로 구분). 웹진의 해당 카드에 **「YouTube에서 보기」/「YouTube 예약 공개」** 링크(`target=_blank`, `rel=noopener noreferrer`)를 연결했습니다.
+YouTube `GreenBioMaterials` 채널(`@GreenBioMaterials-uq3sw`)에 쇼츠 **제1–11화**(1–7화는 2026-12-19 정비본 재업로드 새 링크)와 **1차 배치 8편(제12·13·14·21·26·35·40·50화)** 이 공개되어 있고, **2차 배치 8편 중 4편(제15·22·23·24화)** 이 공개·**4편(제25·27·29·32화)** 이 예약 공개로 이어집니다. 크리스마스 특별편 쇼츠도 공개되어 있습니다(2026-12-28 KST oEmbed 실측, build_v510.py가 실측으로 구분). 웹진의 해당 카드에 **「YouTube에서 보기」/「YouTube 예약 공개」** 링크(`target=_blank`, `rel=noopener noreferrer`)를 연결했습니다.
 
 | 화 | 제목 | YouTube URL | 상태 |
 |---|---|---|---|
@@ -53,25 +53,25 @@ YouTube `GreenBioMaterials` 채널(`@GreenBioMaterials-uq3sw`)에 쇼츠 **제1�
 | 35 | GMP 데이터 완전성 ALCOA+ | <https://youtube.com/shorts/-C0bm753vZ8> | 공개 (12-24 08:00) |
 | 40 | 배터리 보관 40%의 과학 | <https://youtube.com/shorts/hSOaxtRAFF0> | 공개 (12-22 18:18) |
 | 50 | 50편 특집 — 허용오차의 과학 | <https://youtube.com/shorts/n7N3KeqOwwI> | 공개 (12-25 18:00) |
-| 15 | 헤파필터 H13 vs H14 | <https://youtube.com/shorts/IYUCRGD-8Gg> | 예약 (12-26 18:00) |
-| 22 | GMP 무균시험 14일 | <https://youtube.com/shorts/kaainZYzbnA> | 예약 (12-26 08:00) |
-| 23 | 엔도톡신(LAL) 시험 | <https://youtube.com/shorts/gBPeApPvO8s> | 예약 (12-27 08:00) |
-| 24 | 단핵구 활성화 시험(MAT) | <https://youtube.com/shorts/WbeQTDlMN5U> | 예약 (12-27 18:00) |
-| 25 | 고체전해질 삼국지 | <https://youtube.com/shorts/aml9G9GISAY> | 예약 (12-29 18:00) |
+| 22 | GMP 무균시험 14일 | <https://youtube.com/shorts/kaainZYzbnA> | 공개 (12-26 08:00) |
+| 15 | 헤파필터 H13 vs H14 | <https://youtube.com/shorts/IYUCRGD-8Gg> | 공개 (12-26 18:00) |
+| 23 | 엔도톡신(LAL) 시험 | <https://youtube.com/shorts/gBPeApPvO8s> | 공개 (12-27 08:00) |
+| 24 | 단핵구 활성화 시험(MAT) | <https://youtube.com/shorts/WbeQTDlMN5U> | 공개 (12-27 18:00) |
 | 27 | 동결건조(Lyophilization) | <https://youtube.com/shorts/yzGFvQNOnks> | 예약 (12-28 08:00) |
-| 29 | 배지충전시험(APS) | <https://youtube.com/shorts/MuCvRKVX5tA> | 예약 (12-29 08:00) |
 | 32 | 전구체 공침 | <https://youtube.com/shorts/7rMKcKA-rEM> | 예약 (12-28 18:00) |
+| 29 | 배지충전시험(APS) | <https://youtube.com/shorts/MuCvRKVX5tA> | 예약 (12-29 08:00) |
+| 25 | 고체전해질 삼국지 | <https://youtube.com/shorts/aml9G9GISAY> | 예약 (12-29 18:00) |
 | 특별편 | 영하 10°C 크리스마스 — 배터리와 약품이 추위를 견디는 법 | <https://youtube.com/shorts/LxQSbaEXxXE> | 공개 (12-25 09:00) |
 
 ## 기능
 
-- **오디오 플레이어 135개**(라디오 90 + 사운드 45): 재생·일시정지, 구간 이동, 현재/전체 시간. 한 번에 한 트랙만 재생되고, 영상이 재생되면 오디오는 멈춥니다.
-- **비디오 94편**(쇼츠 92 + 시네마틱 루프 2): 세로 화면 그대로 재생, 편마다 타임라인 버튼으로 해당 장면부터 재생. 루프는 16:9 · 60초 영상입니다.
-- **4컷 만화 95화 · 인포그래픽 66호 · 크리스마스 특별 카드 1장**: 이미지를 누르면 라이트박스로 크게 봅니다. `ESC` 또는 바깥을 눌러 닫습니다.
-- **에세이·대본·제작 노트**: 접기/펼치기. 라디오 90화 전부에 사실 확인 표가 포함되어 있습니다.
+- **오디오 플레이어 153개**(라디오 102 + 사운드 51): 재생·일시정지, 구간 이동, 현재/전체 시간. 한 번에 한 트랙만 재생되고, 영상이 재생되면 오디오는 멈춥니다.
+- **비디오 118편**(쇼츠 116 + 시네마틱 루프 2): 세로 화면 그대로 재생, 편마다 타임라인 버튼으로 해당 장면부터 재생. 루프는 16:9 · 60초 영상입니다.
+- **4컷 만화 131화 · 인포그래픽 102호 · 크리스마스 특별 카드 1장**: 이미지를 누르면 라이트박스로 크게 봅니다. `ESC` 또는 바깥을 눌러 닫습니다.
+- **에세이·대본·제작 노트**: 접기/펼치기. 라디오 102화 전부에 사실 확인 표가 포함되어 있습니다.
 - **주말 호기심 노트 3호 · 주간 뉴스레터 2권**: 노트 3호는 본문 전체를 HTML로 수록, 뉴스레터는 `assets/newsletter/vol01.html`·`vol02.html`로 연결됩니다.
 - 모바일·태블릿 반응형, 스크롤 진행바, 현재 목차 표시, 상단 내비 9갈래(특별편 포함).
-- **`preload="none"` 최적화**: 모든 오디오·비디오(229개)가 재생 전까지 파일을 내려받지 않습니다.
+- **`preload="none"` 최적화**: 모든 오디오·비디오(271개)가 재생 전까지 파일을 내려받지 않습니다.
 
 ## 원본과 수정
 
@@ -79,20 +79,20 @@ YouTube `GreenBioMaterials` 채널(`@GreenBioMaterials-uq3sw`)에 쇼츠 **제1�
 
 ```bash
 cd work/hobby-webzine
-python3 sync_assets_v396.py   # work/hobby → assets/media·img 복사 + 쇼츠 포스터 8장 생성
-python3 build_v396.py         # _index_v200_backup.html 기반으로 index.html 396편 재구성 + preload=none
+python3 sync_assets_v510.py   # work/hobby → assets/media·img 복사 + 쇼츠 포스터 24장 생성
+python3 build_v510.py         # _index_v200_backup.html 기반으로 index.html 510편 재구성 + preload=none
 python3 make_fonts.py         # 새 글자 포함 Pretendard 웹폰트 서브셋 5종 재생성
 ```
 
-- `sync_assets_v396.py` — 353~396편 신규 자산(라디오 83~90 MP3, 사운드 42~45 MP3, 쇼츠 84~91 MP4+포스터, 4컷 84~95 PNG, 인포그래픽 55~66 PNG) 44개를 복사합니다. 312~352편 자산은 `sync_assets_v352.py`로 이미 반영되어 있습니다.
-- `build_v396.py` — 200편 `index.html`(백업 `_index_v200_backup.html`)을 기반으로 51~90화 라디오, 52~95화 4컷, 46~91화 쇼츠, 26~45호 사운드, 23~66호 인포그래픽, 크리스마스 특별편 섹션 09를 붙이고, 목차·히어로·챕터 문구와 유튜브 1·2차 배치 링크(oEmbed 실측으로 공개/예약 구분)를 붙인 뒤 모든 `<audio>`·`<video>` 태그를 `preload="none"`으로 바꿔 396편 `index.html`을 만듭니다.
+- `sync_assets_v510.py` — 397~510편 신규 자산(라디오 91~102 MP3, 사운드 46~51 MP3, 쇼츠 92~115 MP4+포스터, 4컷 96~131 PNG, 인포그래픽 67~102 PNG) 114개를 복사합니다. 353~396편 자산은 `sync_assets_v396.py`로 이미 반영되어 있습니다.
+- `build_v510.py` — 200편 `index.html`(백업 `_index_v200_backup.html`)을 기반으로 51~102화 라디오, 52~131화 4컷, 46~115화 쇼츠, 26~51호 사운드, 23~102호 인포그래픽, 크리스마스 특별편 섹션 09를 붙이고, 목차·히어로·챕터 문구와 유튜브 1·2차 배치 링크(oEmbed 실측으로 공개/예약 구분)를 붙인 뒤 모든 `<audio>`·`<video>` 태그를 `preload="none"`으로 바꿔 510편 `index.html`을 만듭니다.
 - 웹폰트는 Pretendard 5종(400·500·600·700·800) 서브셋입니다. 새 문구에 글자가 빠져 보이면 `make_fonts.py`로 다시 만들면 됩니다.
 - 쇼츠의 구간 이동은 Range 요청을 지원하는 서버(Cloudflare Pages·`npx serve` 등)에서 바로 이동합니다.
 
 ## 검증
 
-- `verify_local396.py` — Range를 지원하는 로컬 서버에서 Chromium(Playwright)으로 396편·`preload="none"` 229개·미디어 229종 메타데이터 로딩·재생 전환·구간 이동·라이트박스(4컷 95·인포 66·특별 카드 1)·유튜브 링크 28건·사실 확인 표 90개·가로 넘침(1440/1024/834/768/390/360px)·콘솔 오류를 확인합니다. 63/63 통과(`_verify_local396.log`).
-- `verify_live396.py` — Cloudflare Pages 라이브(`https://greenbioms-salon.pages.dev`)에서 396편·`preload="none"`·유튜브 링크·미디어를 확인하고 `salon_396_desktop.png` · `salon_396_mobile.png`를 저장합니다(`_verify_live396.log`).
+- `verify_local510.py` — Range를 지원하는 로컬 서버에서 Chromium(Playwright)으로 510편·`preload="none"` 271개·미디어 271종 메타데이터 로딩·재생 전환·구간 이동·라이트박스(4컷 131·인포 102·특별 카드 1)·유튜브 링크 28건·사실 확인 표 102개·가로 넘침(1440/1024/834/768/390/360px)·콘솔 오류를 확인합니다. 63/63 통과(`_verify_local510.log`).
+- `verify_live510.py` — Cloudflare Pages 라이브(`https://greenbioms-salon.pages.dev`)에서 510편·`preload="none"`·유튜브 링크·미디어를 확인하고 `salon_510_desktop.png` · `salon_510_mobile.png`를 저장합니다(`_verify_live510.log`).
 - `check_cf.sh` — 라이브(Cloudflare Pages) 자산 상태·Content-Type·Range 재확인용 스크립트.
 
 ## 개인정보
