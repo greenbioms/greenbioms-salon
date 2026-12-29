@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>그린바이오 과학 살롱 · 주간 소재·GMP 브리프 Vol.03 (2027-01-03)</title>
+<meta name="description" content="LFP 첫 출하 · NCM 98.3% · LiFSI, CDMO 특별법과 GMP 3중 신호 — EU 배터리 여권 D-46, 美 배터리 232조 의견기한 연장, 무균 GMP·원스트라이크 아웃·FDA 제3자 제조소, 닛폰쇼쿠바이 LiFSI — 그린바이오 과학 살롱 주간 과학·소재 3분 뉴스레터 3호">
+<style>
+@font-face { font-family: 'Pretendard'; src: url('../fonts/Pretendard-Regular.woff') format('woff'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Pretendard'; src: url('../fonts/Pretendard-Medium.woff') format('woff'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Pretendard'; src: url('../fonts/Pretendard-SemiBold.woff') format('woff'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Pretendard'; src: url('../fonts/Pretendard-Bold.woff') format('woff'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Pretendard'; src: url('../fonts/Pretendard-ExtraBold.woff') format('woff'); font-weight: 800; font-style: normal; font-display: swap; }
+
+:root {
+  --green-900: #0e3a24;
+  --green-800: #14532d;
+  --green-700: #1b6b3a;
+  --green-100: #eef6f1;
+  --green-50: #f7faf8;
+  --gold: #b8873b;
+  --gold-soft: #f6efe2;
+  --ink: #1b2621;
+  --muted: #5b6b62;
+  --line: #d9e6dd;
+  --card: #ffffff;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: #e6f0ea;
+  color: var(--ink);
+  font-family: 'Pretendard', 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans CJK KR', 'Malgun Gothic', 'Segoe UI', sans-serif;
+  font-size: 16px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.page { padding: 28px 14px 40px; }
+.sheet {
+  max-width: 780px;
+  margin: 0 auto;
+  background: var(--card);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 18px 50px rgba(14, 58, 36, 0.16);
+  border: 1px solid rgba(14, 58, 36, 0.08);
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  position: relative;
+  padding: 40px 46px 34px;
+  color: #fff;
+  background:
+    radial-gradient(560px 240px at 92% -10%, rgba(184, 135, 59, 0.38), transparent 62%),
+    radial-gradient(420px 260px at -8% 110%, rgba(84, 170, 122, 0.30), transparent 60%),
+    linear-gradient(135deg, #0b3320 0%, var(--green-900) 46%, var(--green-800) 100%);
+}
+.hero-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.kicker {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 12.5px; font-weight: 600; letter-spacing: 0.14em;
+  color: #cfe8d8; text-transform: uppercase;
+}
+.kicker .dot { width: 7px; height: 7px; border-radius: 50%; background: #e2b86b; box-shadow: 0 0 0 4px rgba(226, 184, 107, 0.22); }
+.vol {
+  display: inline-flex; align-items: baseline; gap: 6px;
+  padding: 7px 14px 6px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  font-weight: 800; font-size: 13px; letter-spacing: 0.04em;
+  color: #f5e6c8;
+}
+.vol b { font-size: 17px; color: #fff; letter-spacing: 0; }
+.hero h1 {
+  margin: 20px 0 10px;
+  font-size: 34px;
+  line-height: 1.28;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.hero h1 span { display: block; font-size: 20px; font-weight: 600; color: #bfe3cf; margin-top: 8px; letter-spacing: 0; }
+.hero .meta {
+  display: flex; flex-wrap: wrap; gap: 8px 10px; margin-top: 20px;
+}
+.pill {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 12px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 13px; font-weight: 500; color: #e6f2ea;
+}
+.hero .intro {
+  margin: 22px 0 0; padding: 15px 18px;
+  border-left: 3px solid #e2b86b;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 0 12px 12px 0;
+  font-size: 14.5px; line-height: 1.7; color: #eef7f1;
+}
+
+/* ---------- BODY ---------- */
+.body { padding: 8px 46px 34px; }
+
+/* summary */
+.summary {
+  margin: 30px 0 8px;
+  padding: 24px 26px 22px;
+  background: linear-gradient(180deg, #f1f8f3 0%, var(--green-50) 100%);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.sec-title {
+  display: flex; align-items: center; gap: 10px;
+  margin: 0 0 14px;
+  font-size: 19px; font-weight: 800; letter-spacing: -0.01em; color: var(--green-900);
+}
+.sec-title::before {
+  content: ''; width: 5px; height: 19px; border-radius: 3px;
+  background: linear-gradient(180deg, var(--green-700), var(--gold));
+}
+.summary ol { list-style: none; margin: 0; padding: 0; counter-reset: sum; }
+.summary li {
+  position: relative; counter-increment: sum;
+  margin: 0 0 12px; padding: 0 0 0 40px;
+  font-size: 15.5px; line-height: 1.68;
+}
+.summary li:last-child { margin-bottom: 0; }
+.summary li::before {
+  content: counter(sum);
+  position: absolute; left: 0; top: 2px;
+  width: 26px; height: 26px; border-radius: 50%;
+  background: var(--green-800); color: #fff;
+  font-size: 13px; font-weight: 800; line-height: 26px; text-align: center;
+}
+.summary b { color: var(--green-900); font-weight: 700; }
+
+/* brief card */
+.brief {
+  margin-top: 30px;
+  padding: 30px 30px 24px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(14, 58, 36, 0.04);
+}
+.brief-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.num {
+  flex: 0 0 auto;
+  width: 42px; height: 42px; border-radius: 12px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--green-900); color: #fff;
+  font-weight: 800; font-size: 16px; letter-spacing: 0.02em;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.18);
+}
+.chip {
+  display: inline-flex; align-items: center;
+  padding: 4px 11px; border-radius: 999px;
+  background: var(--gold-soft); color: #7c5a20;
+  border: 1px solid #ead9bb;
+  font-size: 12.5px; font-weight: 700; letter-spacing: 0.02em;
+}
+.chip.battery { background: #eaf4ee; color: var(--green-800); border-color: #cfe3d6; }
+.chip.eu { background: #edf1fa; color: #2c437a; border-color: #d5def2; }
+.chip.kr { background: #f4eefb; color: #5a3a86; border-color: #e1d4f3; }
+.chip.gmp { background: #eaf4ee; color: var(--green-800); border-color: #cfe3d6; }
+.chip.fda { background: #fbeeee; color: #8a3030; border-color: #f0d4d4; }
+.brief h2 {
+  margin: 0;
+  font-size: 21px; line-height: 1.42; font-weight: 800; letter-spacing: -0.015em; color: var(--ink);
+  flex: 1 1 100%;
+}
+.lead {
+  margin: 4px 0 20px; padding: 13px 16px;
+  background: var(--green-50);
+  border-left: 4px solid var(--gold);
+  border-radius: 0 10px 10px 0;
+  font-size: 15px; font-weight: 600; color: #24402f; line-height: 1.6;
+}
+.part { margin-top: 18px; }
+.part-label {
+  display: inline-flex; align-items: center; gap: 7px;
+  margin: 0 0 8px;
+  font-size: 13px; font-weight: 800; letter-spacing: 0.06em;
+  color: var(--green-800);
+}
+.part-label i { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--green-700); }
+.part.why .part-label { color: #7c5a20; }
+.part.why .part-label i { background: var(--gold); }
+.part ul { margin: 0; padding: 0; list-style: none; }
+.part li {
+  position: relative;
+  margin: 0 0 8px; padding-left: 16px;
+  font-size: 15px; line-height: 1.72; color: #26332c;
+}
+.part li:last-child { margin-bottom: 0; }
+.part li::before {
+  content: ''; position: absolute; left: 2px; top: 11px;
+  width: 5px; height: 5px; border-radius: 50%; background: #8fb39d;
+}
+.part.why li::before { background: var(--gold); }
+.part b, .lead b { color: var(--green-900); font-weight: 700; }
+.src {
+  margin-top: 20px; padding-top: 14px;
+  border-top: 1px dashed var(--line);
+}
+.src-label { font-size: 12px; font-weight: 800; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 6px; }
+.src ul { margin: 0; padding: 0; list-style: none; }
+.src li { margin: 0 0 4px; font-size: 12.5px; line-height: 1.55; color: var(--muted); }
+.src a { color: var(--green-700); text-decoration: none; border-bottom: 1px solid rgba(27, 107, 58, 0.28); }
+.src a:hover { border-bottom-color: var(--green-700); }
+
+/* checkpoint */
+.checkpoint {
+  margin-top: 34px;
+  padding: 28px 28px 22px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, #ffffff 0%, #f6fbf8 100%);
+}
+.table-wrap { margin-top: 14px; overflow-x: auto; border-radius: 12px; border: 1px solid var(--line); }
+table { width: 100%; border-collapse: collapse; background: #fff; min-width: 540px; }
+thead th {
+  background: var(--green-900); color: #fff;
+  font-size: 12.5px; font-weight: 700; letter-spacing: 0.04em; text-align: left;
+  padding: 10px 12px; white-space: nowrap;
+}
+tbody td { padding: 11px 12px; border-top: 1px solid var(--line); font-size: 13.5px; line-height: 1.56; vertical-align: top; }
+tbody tr:nth-child(even) td { background: #fbfdfc; }
+td.date { white-space: nowrap; font-weight: 700; color: var(--green-800); }
+td.date small { display: block; font-size: 11.5px; font-weight: 600; color: var(--muted); }
+.tip { margin: 10px 2px 0; font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+.tip a { color: var(--green-700); word-break: break-all; }
+.tip b { color: var(--green-800); }
+
+/* watchpoints */
+.watch {
+  margin-top: 34px;
+  padding: 28px 28px 26px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #0e3a24 0%, #14532d 100%);
+  color: #eaf5ee;
+}
+.watch .sec-title { color: #fff; }
+.watch .sec-title::before { background: linear-gradient(180deg, #e2b86b, #8fd0a9); }
+.watch .wp {
+  margin: 0 0 12px; padding: 16px 18px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+}
+.watch .wp:last-child { margin-bottom: 0; }
+.watch .wp h3 { margin: 0 0 6px; font-size: 16.5px; font-weight: 800; line-height: 1.45; color: #fff; letter-spacing: -0.01em; }
+.watch .wp h3 em { font-style: normal; color: #e2b86b; margin-right: 8px; }
+.watch .wp p { margin: 0; font-size: 14px; line-height: 1.7; color: #e6f2ea; }
+.watch .wp b { color: #fff; font-weight: 700; }
+
+/* appendix */
+.appendix {
+  margin-top: 34px;
+  padding: 26px 26px 24px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #0e3a24 0%, #14532d 100%);
+  color: #eaf5ee;
+}
+.appendix .sec-title { color: #fff; }
+.appendix .sec-title::before { background: linear-gradient(180deg, #e2b86b, #8fd0a9); }
+.appendix .hint { font-size: 12.5px; color: #a9cfb8; margin: -6px 0 14px; }
+.appendix ol { margin: 0; padding: 0; list-style: none; counter-reset: share; }
+.appendix li {
+  position: relative; counter-increment: share;
+  margin: 0 0 9px; padding: 10px 14px 10px 46px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  font-size: 14px; line-height: 1.62; color: #f2faf5;
+}
+.appendix li:last-child { margin-bottom: 0; }
+.appendix li::before {
+  content: counter(share);
+  position: absolute; left: 14px; top: 12px;
+  width: 22px; height: 22px; border-radius: 50%;
+  background: #e2b86b; color: #33230a;
+  font-size: 12px; font-weight: 800; line-height: 22px; text-align: center;
+}
+
+/* footer */
+.footer {
+  margin-top: 34px;
+  padding: 26px 46px 30px;
+  background: var(--green-100);
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+.footer .company { font-size: 15px; font-weight: 800; color: var(--green-900); letter-spacing: 0.01em; }
+.footer .company span { color: #b8c9be; margin: 0 6px; font-weight: 500; }
+.footer .company a { color: var(--green-800); text-decoration: none; border-bottom: 1px solid rgba(20, 83, 45, 0.3); }
+.footer .notes { margin: 12px auto 0; max-width: 560px; font-size: 12px; line-height: 1.65; color: var(--muted); }
+.footer .stamp { margin-top: 12px; font-size: 11.5px; letter-spacing: 0.06em; color: #8aa094; }
+
+.only-m { display: none; }
+.nw { white-space: nowrap; }
+@media (max-width: 640px) {
+  body { font-size: 15px; }
+  .only-m { display: inline; }
+  .hero-top { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .kicker { align-items: flex-start; line-height: 1.55; letter-spacing: 0.08em; }
+  .kicker .dot { margin-top: 7px; }
+  .table-wrap { border: 0; overflow: visible; border-radius: 0; }
+  table { min-width: 0; display: block; background: transparent; }
+  thead { display: none; }
+  tbody { display: block; }
+  tbody tr { display: block; margin: 0 0 10px; border: 1px solid var(--line); border-radius: 12px; background: #fff; overflow: hidden; }
+  tbody tr:last-child { margin-bottom: 0; }
+  tbody tr:nth-child(even) td { background: transparent; }
+  tbody td { display: block; border-top: 0; padding: 8px 13px; }
+  tbody td.date { display: flex; align-items: baseline; gap: 8px; background: #f1f8f3 !important; border-bottom: 1px solid var(--line); padding: 9px 13px; }
+  tbody td.date small { display: inline; }
+  tbody td[data-label]::before { content: attr(data-label) " · "; font-size: 11px; font-weight: 800; color: var(--muted); letter-spacing: 0.02em; }
+  tbody td.lbl-skip::before { content: none; }
+  .page { padding: 10px 8px 24px; }
+  .sheet { border-radius: 14px; }
+  .hero { padding: 28px 22px 24px; }
+  .hero h1 { font-size: 26px; }
+  .hero h1 span { font-size: 16.5px; }
+  .body { padding: 4px 20px 26px; }
+  .summary { padding: 20px 18px 18px; }
+  .brief { padding: 22px 18px 18px; margin-top: 22px; }
+  .brief h2 { font-size: 18.5px; }
+  .checkpoint { padding: 22px 16px 18px; }
+  .watch { padding: 22px 16px 18px; }
+  .watch .wp h3 { font-size: 15.5px; }
+  .appendix { padding: 22px 16px 18px; }
+  .footer { padding: 22px 20px 26px; }
+}
+@media print {
+  body { background: #fff; }
+  .page { padding: 0; }
+  .sheet { box-shadow: none; border: 0; max-width: none; }
+}
+
+/* ---------- salon highlight (Vol.03) ---------- */
+.salon {
+  margin-top: 34px;
+  padding: 28px 28px 24px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, #ffffff 0%, #f6fbf8 100%);
+}
+.salon p { margin: 0 0 14px; font-size: 14.5px; line-height: 1.7; color: #26332c; }
+.salon p:last-child { margin-bottom: 0; }
+.salon p b { color: var(--green-900); font-weight: 700; }
+.salon .ms { list-style: none; margin: 0 0 14px; padding: 0; }
+.salon .ms li {
+  margin: 0 0 8px; padding: 11px 14px;
+  background: #fff; border: 1px solid var(--line); border-radius: 12px;
+  font-size: 14px; line-height: 1.62; color: #26332c;
+}
+.salon .ms li:last-child { margin-bottom: 0; }
+.salon .ms .chip { margin-right: 8px; vertical-align: 1px; }
+.salon .ms b { color: var(--green-900); font-weight: 700; }
+.tip a { word-break: keep-all; }
+@media (max-width: 640px) {
+  .salon { padding: 22px 16px 18px; }
+  .salon .ms .chip { vertical-align: 0; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<article class="sheet">
+
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <div class="hero-top">
+      <span class="kicker"><span class="dot"></span><span>그린바이오 과학 살롱<br class="only-m"> · 주간 소재·GMP 브리프 Vol.03</span></span>
+      <span class="vol">신년 첫 주호 <b>VOL 03</b></span>
+    </div>
+    <h1>주간 과학·소재 3분 뉴스레터<span>2026년 12월 4주차 &amp; 2027년 1월 첫 주 — LFP·NCM·LiFSI, CDMO 특별법과 <span class="nw">GMP 3중 신호</span></span></h1>
+    <div class="meta">
+      <span class="pill">발행일: <span class="nw">2027-01-03</span> (KST)</span>
+      <span class="pill">작성·최종 수정: <span class="nw">2026-12-28</span> 08:40 (KST)</span>
+      <span class="pill">읽는 시간 약 3분</span>
+    </div>
+    <p class="intro">대표와 연구자의 시선으로, 2026년 마지막 주와 2027년 첫 주에 놓치면 아쉬운 여섯 가지를 골랐습니다. 이번 호는 「LFP 첫 출하 · NCM 98.3% · LiFSI, CDMO 특별법과 GMP 3중 신호」 — 포스코퓨처엠의 국내 첫 LFP 양극재 양산 출하, 중국산 NCM 양극재 98.3%와 중국의 배터리 수출 환급 폐지, 닛폰쇼쿠바이의 LiFSI 3,000t/y 증설, 美 배터리 232조 의견기한 연장과 EU 배터리 여권 D-46, 바이오 CDMO 특별법 시행, 무균 GMP·'원스트라이크 아웃'·FDA 제3자 제조소입니다. 숫자와 날짜는 공시·고시·관보·보도자료·공식 안내에서 확인했고, <span class="nw">2026-12-28</span> 기준 공개 자료입니다.</p>
+  </header>
+
+  <div class="body">
+
+    <!-- ================= SUMMARY ================= -->
+    <section class="summary">
+      <h2 class="sec-title">이번 호 한 줄 요약</h2>
+      <ol>
+        <li><b>포스코퓨처엠이 <span class="nw">12월 22일</span> 포항에서 국내 첫 LFP 양극재 양산품을 출하했습니다.</b> 북미 ESS용 고밀도 3세대 제품으로, <span class="nw">2027년 초</span> 국내 배터리 3사 공급이 이어집니다. 반면 1~11월 중국산 NCM 양극재 수입 비중은 98.3%로 뛰었고, 중국은 <span class="nw">1월 1일</span>부터 배터리 수출 부가가치세 환급도 전면 폐지합니다.</li>
+        <li><b><span class="nw">1분기</span> 규제 마감은 <span class="nw">1월 15일</span> 美 232조 의견, <span class="nw">2월 18일</span> EU 배터리 여권(<span class="nw">D-46</span>)입니다.</b> 美 BIS는 배터리 232조 조사 의견기한을 <span class="nw">1월 6일</span>에서 <span class="nw">1월 15일</span>로 연장했습니다. 전해액에서는 닛폰쇼쿠바이가 LiFSI 3,000t/y 설비에 약 430억 엔을 투자합니다.</li>
+        <li><b><span class="nw">12월 31일</span> 바이오 CDMO 특별법이 시행되고, <span class="nw">12월 29일</span> 무균 GMP 별표 1의 마지막 단계가 시행됩니다.</b> <span class="nw">12월 24일</span> 식약처가 적합인증 평가 절차 공무원지침서를 냈고, 'GMP 원스트라이크 아웃'은 대법원에서 첫 확정 판결이 나왔습니다. FDA는 제3자 제조소 cGMP 결함만으로 첫 CRL을 냈습니다.</li>
+        <li><b>그린바이오 과학 살롱은 <span class="nw">12월 28일</span> 515편을 넘어섰습니다.</b> 라디오·4컷·쇼츠·인포그래픽 100화, 사운드 50호 특집과 크리스마스 특별편을 공개했습니다.</li>
+      </ol>
+    </section>
+
+    <!-- ================= 01 ================= -->
+    <section class="brief">
+      <div class="brief-head">
+        <span class="num">01</span>
+        <span class="chip kr">국내 소재</span>
+        <h2>포스코퓨처엠, 국내 첫 LFP 양극재 양산 출하 — ESS·Non-PFE 겨냥, <span class="nw">2027년 초</span> 3사 공급</h2>
+      </div>
+      <p class="lead"><b>한 줄:</b> <span class="nw">12/22</span> 포항에서 국내 첫 LFP 양극재 양산품이 출하됐습니다. 북미 ESS용 고밀도 3세대 제품으로, 삼원계 라인을 개조해 1년 만에 양산에 들어갔고 <span class="nw">2027년 초</span> 국내 배터리 3사 공급이 시작됩니다.</p>
+
+      <div class="part">
+        <div class="part-label"><i></i>무슨 일인가요</div>
+        <ul>
+          <li>포스코퓨처엠이 <b><span class="nw">12월 22일</span></b> 포항 양극재 공장에서 LFP(리튬인산철) 양극재 양산품을 첫 출하했습니다. 국내에서 LFP 양극재 양산품을 대량 출하한 것은 이번이 처음입니다. 출하분은 지난 10월 국내 메이저 배터리사와 맺은 중장기 공급계약에 따른 것으로, <b>북미 ESS 배터리 소재</b>로 쓰입니다.</li>
+          <li>제품은 기존 세대의 낮은 에너지 밀도를 보완한 <b>고밀도 3세대 LFP 양극재</b>입니다. 신규 공장 대신 기존 삼원계 양극재 생산라인 일부를 LFP용으로 개조해 지난해 12월 전환 발표 뒤 1년여 만에 양산에 들어갔고, 조기 생산안정화로 높은 제조수율을 확보했다고 회사는 밝혔습니다.</li>
+          <li>포스코퓨처엠은 올해 국내 배터리 3사와 모두 LFP 양극재 공급계약을 체결하거나 공급을 합의했습니다. 이번 출하를 시작으로 <b><span class="nw">2027년 초</span> 나머지 두 곳에도 대규모 양산 공급</b>을 시작합니다. 언론 보도 기준으로 지난 9월 SK온과 약 1조 1,000억 원, 10월 삼성SDI와 최대 38만 톤·약 6조 원 규모의 공급계약을 맺었고, 10월에는 LG에너지솔루션과 2033년까지 7년간 72만 톤 규모의 양·음극재 협약도 체결했습니다.</li>
+          <li>증설도 이어집니다. 기존 삼원계 라인을 추가로 전환하고 <b><span class="nw">2027년</span> 포항에 씨앤피신소재테크놀로지 합작공장</b>을 준공해 공급을 늘립니다. 전기차용 <b>4세대 LFP 양극재는 2028년 양산 목표</b>이며, 5세대 기술도 확보해 고부가 시장을 겨냥합니다.</li>
+          <li>배경은 ESS입니다. 포스코퓨처엠은 2025년 글로벌 ESS 시장을 548GWh(전년 대비 약 40% 성장), 2035년 1,447GWh로 전망합니다. IEA 집계로는 지난해 세계 ESS용 배터리 수요가 330GWh(전년 대비 약 70% 증가)였고, 신규 설치 ESS 용량의 90% 이상이 LFP였습니다. 중국은 세계 LFP 양극재 생산의 98%를 차지합니다.</li>
+          <li>경쟁사도 움직입니다. 엘앤에프는 대구 LFP 전용 공장(연 3만 t)을 양산 중이며 2027년 상반기까지 6만 t으로 늘립니다. SK온은 2027년부터 5년간 미국 ESS 전문기업 네오볼타파워에 ESS용 LFP 배터리 9GWh(약 1조 5,000억 원 추산)를 공급합니다.</li>
+        </ul>
+      </div>
+
+      <div class="part why">
+        <div class="part-label"><i></i>왜 중요한가요</div>
+        <ul>
+          <li><b>국내 소재 기업에게 LFP는 '중국만 있는 시장'이었습니다.</b> ESS 성장과 미국 대규모감세법(OBBBA)의 비PFE(금지외국기관) 원가비율 요건(2027년 65%까지 상향)이 겹치면서, 북미 셀메이커가 요구하는 <b>Non-PFE LFP 양극재</b>를 국내에서 공급할 첫 양산 체계가 생겼습니다.</li>
+          <li>소싱 관점의 체크포인트는 셋입니다. <b>(1) LFP·ESS 라인의 원재료와 설비</b> — 인산철 계열 원료, 리튬염, 도전재·바인더, 혼합·소성·분쇄 장비의 공급망을 다시 점검. <b>(2) Non-PFE 증빙</b> — 공급사별 원료·제련·가공 단계와 중국 자본·기술 노출 여부 확인. <b>(3) 4세대 EV용 LFP까지 내다본 기술 라인업</b> — 고밀도·고전압 LFP가 요구하는 평가·분석 장비 확인.</li>
+          <li>다만 <b>가격은 숙제</b>입니다. 국산 LFP 양극재 가격은 중국산보다 30~40% 높은 것으로 알려졌고, 에코프로비엠은 가격 경쟁과 고객사 확보 어려움으로 LFP 투자 일정을 연기했습니다. 1분기에는 계약 물량·가동률과 중국의 공급 조절(수출 환급 폐지·감산)이 실제 가격에 미치는 영향을 지켜볼 만합니다.</li>
+        </ul>
+      </div>
+
+      <div class="src">
+        <div class="src-label">출처</div>
+        <ul>
+          <li>포스코그룹 뉴스룸(<span class="nw">2026-12-22</span>) — <a href="https://newsroom.posco.com/kr/%ed%8f%ac%ec%8a%a4%ec%bd%94%ed%93%a8%ec%b2%98%ec%97%a0-%ea%b5%ad%eb%82%b4-%ec%b2%ab-lfp-%ec%96%91%ea%b7%b9%ec%9e%ac-%ec%96%91%ec%82%b0-%ec%b6%9c%ed%95%98-ess-%ec%8b%9c%ec%9e%a5-%ea%b3%b5%eb%9e%b5/">newsroom.posco.com</a></li>
+          <li>전자신문(<span class="nw">2026-12-22</span>) — <a href="https://www.etnews.com/20261222000429">etnews.com</a> · 뉴스1(<span class="nw">2026-12-22</span>) — <a href="https://www.news1.kr/industry/general-industry/6395381">news1.kr</a></li>
+          <li>뉴시스(<span class="nw">2026-12-22</span>) — <a href="https://www.newsis.com/view/NISX20261222_0003919740">newsis.com</a> · 이데일리(<span class="nw">2026-12-23</span>) — <a href="https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=04126246645681472">edaily.co.kr</a></li>
+          <li>조선비즈(<span class="nw">2026-12-28</span>) — <a href="https://biz.chosun.com/industry/company/2026/12/28/B22F6DMLNZAT7INCYDLTGVVAGY/">biz.chosun.com</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= 02 ================= -->
+    <section class="brief">
+      <div class="brief-head">
+        <span class="num">02</span>
+        <span class="chip battery">배터리 공급망</span>
+        <h2>中 NCM 양극재 수입 비중 98.3% — <span class="nw">1월 1일</span> 수출 환급 폐지와 '태양광 악몽' 경고</h2>
+      </div>
+      <p class="lead"><b>한 줄:</b> 1~11월 중국산 NCM 양극재 수입이 19억 4,760만 달러(+60.9%)로 급증해 수입 비중이 98.3%에 달했습니다. 국내 생산 기반 공동화 우려가 커지는 가운데, 중국은 <span class="nw">2027년 1월 1일</span>부터 배터리 수출 부가가치세 환급을 전면 폐지합니다.</p>
+
+      <div class="part">
+        <div class="part-label"><i></i>무슨 일인가요</div>
+        <ul>
+          <li>한국무역협회 집계로 2026년 1~11월 중국산 NCM 양극재 수입액은 <b>19억 4,760만 달러</b>로 전년 동기보다 60.9% 늘었습니다. 전체 NCM 양극재 수입 중 중국산 비중은 2024년 89.6% → 2025년 96.9% → 2026년 <b>98.3%</b>로 올라섰고, 중간 원료인 NCM 전구체 수입액도 43.7% 증가했습니다.</li>
+          <li>SNE리서치 기준으로 1~10월 글로벌 전기차용 양극재 시장에서 중국계 기업 점유율은 87.8%(전년 84.5%)입니다. 3분기 중국계 점유율은 음극재 96.7%, 분리막 92.2%, 전해액 89.3%입니다.</li>
+          <li>국내 소재 기업의 구조조정은 이미 시작됐습니다. SK아이이테크놀로지는 9월 중국 창저우 법인 매각에 이어 11월 충북 증평공장 상업 가동을 중단했고, 엔켐과 하나기술은 최근 기업회생절차를 신청했습니다. 한국배터리산업협회에 따르면 국내 배터리 3사의 국내 생산량은 2022년 34.4GWh에서 지난해 17.8GWh로 반토막 났습니다.</li>
+          <li>반대 방향의 변수도 <b><span class="nw">1월 1일</span></b>부터 시작됩니다. 중국은 <span class="nw">2027년 1월 1일</span>부터 전기차·ESS용 리튬이온 배터리 등 배터리 제품의 <b>수출 부가가치세 환급을 전면 폐지</b>합니다(2026년 4월 9%에서 6%로 낮춘 데 이은 조치). 리튬이온 배터리 소비세도 2026년 9월 2%에서 2027년 9월 4%로 오릅니다.</li>
+          <li>중국 공업정보화부는 <span class="nw">12월 25~26일</span> 전국공업정보화공작회의에서 태양광·리튬배터리 산업의 <b>생산능력 조절</b>을 2027년 중점 과제로 내걸었습니다. 과잉투자 사전 경보 체계 강화와 국가표준 상향이 포함됩니다. 화타이증권은 환급 폐지로 중국 배터리 기업의 수출 판매가격이 6~10% 오를 수 있다고 봤습니다.</li>
+          <li>국내 제도 쪽에서는 '한국형 IRA'로 불리는 국내생산세액공제가 배터리 산업에 포함됐지만, 적자 기업은 공제받을 법인세가 없고 '국내 판매' 요건 탓에 해외 배터리 공장에 납품하는 소재 기업이 혜택을 받기 어렵다는 지적이 나옵니다. 한국배터리산업협회장은 국내 생산 핵심 소재를 일정 비율 이상 쓰는 기업에 추가 인센티브를 주는 방안을 제안했습니다.</li>
+        </ul>
+      </div>
+
+      <div class="part why">
+        <div class="part-label"><i></i>왜 중요한가요</div>
+        <ul>
+          <li><b>'태양광 악몽'은 소재 가격이 아니라 기반이 사라지는 경로로 옵니다.</b> NCM 양극재는 국내 기업이 강점을 가진 삼원계의 핵심 소재인데, 그 비중이 98.3%라는 것은 LFP에 이어 주력 공급망까지 중국에 장악되고 있다는 뜻입니다. 소재 기업 입장에서는 국내 셀메이커의 가동률보다 <b>중국산 저가 소재와의 가격 격차</b>가 먼저 변수입니다.</li>
+          <li><b><span class="nw">2027년 1월 1일</span>, 중국의 수출 환급 폐지와 미국 45X의 비PFE 원가비율 65% 상향이 같은 날 시작됩니다.</b> 중국산 수출 가격이 6~10% 올라도 가격 격차가 여전히 크다면 국내 소재에 미치는 반사이익은 제한적일 수 있습니다. 반대로 미국·유럽향 Non-PFE 수요는 확실히 늘어납니다.</li>
+          <li>소싱 관점에서는 <b>Non-PFE 증빙과 대체 공급망</b>을 계약 조건으로 정리할 시점입니다. NCM 전구체·인조흑연·분리막·전해액·LiPF<sub>6</sub>/LiFSI별로 중국산 비중과 대체 공급사(국내·일본·북미)를 표로 만들어 두면 1분기 견적과 원산지 질의에 바로 답할 수 있습니다.</li>
+        </ul>
+      </div>
+
+      <div class="src">
+        <div class="src-label">출처</div>
+        <ul>
+          <li>국민일보(<span class="nw">2026-12-27</span>) — <a href="https://www.kmib.co.kr/article/20261227501198">kmib.co.kr</a> · <a href="https://www.kmib.co.kr/article/20261227501059">kmib.co.kr</a></li>
+          <li>한국경제(<span class="nw">2026-12-27</span>) — <a href="https://www.hankyung.com/article/202612273841i">hankyung.com</a></li>
+          <li>중국 재정부·세무총국 공고 2026년 제2호(<span class="nw">2026-01-08</span>) — <a href="http://szs.mof.gov.cn/zhengcefabu/202601/t20260109_3981637.htm">szs.mof.gov.cn</a></li>
+          <li>비즈니스포스트(<span class="nw">2026-12-07</span>) — <a href="https://www.businesspost.co.kr/BP?command=article_view&amp;num=453871">businesspost.co.kr</a> · 연합뉴스(<span class="nw">2026-01-10</span>) — <a href="https://www.yna.co.kr/view/AKR20260110039900009">yna.co.kr</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= 03 ================= -->
+    <section class="brief">
+      <div class="brief-head">
+        <span class="num">03</span>
+        <span class="chip battery">전해액·소재</span>
+        <h2>닛폰쇼쿠바이 LiFSI 3,000t/y, 약 430억 엔 키타큐슈 공장 — LiPF<sub>6</sub>를 넘어서는 '차세대 리튬염'</h2>
+      </div>
+      <p class="lead"><b>한 줄:</b> 닛폰쇼쿠바이가 키타큐슈 공장에 LiFSI(이오넬) 3,000t/y 설비를 약 430억 엔에 짓습니다. 상업운전은 2028년 12월이고, 3,000t은 리튬이온 배터리 약 21.4GWh분(전기차 약 21만 대 규모)입니다.</p>
+
+      <div class="part">
+        <div class="part-label"><i></i>무슨 일인가요</div>
+        <ul>
+          <li>닛폰쇼쿠바이(4114)는 8월 27일 공시에서 키타큐슈 공장(후쿠오카현 기타큐슈시 와카마쓰구)의 LiFSI(브랜드 이오넬, IONEL™) 신설 계획을 바꿔 <b>투자액을 약 375억 엔에서 430억 엔으로, 상업운전 시작을 2028년 7월에서 2028년 12월로</b> 조정했습니다. 부지 약 65,000 m², 인원 약 50명, 생산능력 <b>3,000t/년</b>, 2026년 1월 착공입니다.</li>
+          <li>변경 사유는 토지 취득 시점 지연과 유가·구리 등 원자재 가격 상승, 엔저·서일본 건설수요 증가에 따른 공사비 상승입니다. 경제산업성의 배터리 공급망 안정 사업 보조금(최대 125억 엔)은 그대로입니다.</li>
+          <li>이번 주 해외 배터리 매체(EastAsiaBrief, <span class="nw">12/27</span>)가 이 계획을 다시 다루며 규모를 짚었습니다. 3,000t은 리튬이온 배터리 약 <b>21.4GWh분</b>, 전기차 약 21만 대분입니다. 회사는 2013년 LiFSI 공업화 합성을 상용화했고 핵심 특허 40여 건과 99.9% 이상의 순도를 보유합니다. 회사 시험 데이터로는 사이클 수명 60% 연장, 셀 팽창 80% 억제, <span class="nw">-20°C</span> 방전용량 30% 향상을 내세웁니다.</li>
+          <li>LiFSI는 LiPF<sub>6</sub>(육불화인산리튬)를 대체·보완하는 리튬염입니다. 급속충전이나 고온에서 분해와 가스 발생이 큰 LiPF<sub>6</sub>와 달리 화학적 안정성이 높아 내부 저항을 낮추고 저온 성능을 개선합니다.</li>
+          <li>국내에서도 LiFSI 가격이 반등하고 있습니다. 키움증권은 12월 18일 천보 리포트에서 <b>LiFSI 가격이 11월 말 t당 16만 8,000위안</b>으로 한 달 새 11% 올라 연중 최고치를 경신했다고 짚었습니다. 천보의 새만금 공장(북미향 LiFSI·FEC)은 2026년 1분기부터 가동 중입니다.</li>
+          <li>같은 흐름으로 닛폰쇼쿠바이는 중국 후난성 합작법인(Hunan Fluopont, 캡켐 지배·도요타통상 참여)에서 2026년 4월 10,000t 증설을 승인해 중국 측 생산능력을 2,400t에서 12,400t으로 늘릴 계획입니다. 국내에서는 피지티가 코스닥 상장을 추진하며 군산 LiPF<sub>6</sub> 5,000t 추가 증설(2028년 2분기 양산, 총 1만 t)을 밝혔습니다.</li>
+        </ul>
+      </div>
+
+      <div class="part why">
+        <div class="part-label"><i></i>왜 중요한가요</div>
+        <ul>
+          <li><b>전해액의 승부처는 리튬염입니다.</b> LiPF<sub>6</sub>는 중국 집중도가 높고 가격 변동성이 큽니다. LiFSI는 급속충전·저온·고전압 셀에서 먼저 채택돼 왔고, 고니켈 양극재와 4680 원통형 셀로 쓰임이 늘면서 수요가 구조적으로 커집니다. 비중국 전해액 공급망을 찾는 북미·유럽 셀메이커에게 일본·한국산 LiFSI는 대안이 됩니다.</li>
+          <li><b>국내 포지션</b>을 보면 천보(새만금 LiFSI·FEC), 피지티(LiPF<sub>6</sub> 5,000t→1만 t), 동화기업(전해액) 같은 국내 업체가 Non-PFE 전해액 수요를 받을 위치에 있습니다. 소싱 관점에서는 전해액 첨가제(VC, FEC, LiPO<sub>2</sub>F<sub>2</sub>)와 LiFSI를 묶어 공급사를 정리할 필요가 있습니다.</li>
+          <li><b>공급 시점은 2028년</b>입니다. 2027년 1분기에 계약을 서두르기보다, 2027~2028년 증설 로드맵(키타큐슈 2028년 12월, 중국 후난 증설, 국내 새만금·군산)을 놓고 고객 인증 일정을 역산하는 편이 현실적입니다. 가격은 리튬·LiPF<sub>6</sub> 시세와 중국의 공급 조절에 따라 출렁입니다.</li>
+        </ul>
+      </div>
+
+      <div class="src">
+        <div class="src-label">출처</div>
+        <ul>
+          <li>닛폰쇼쿠바이 공시(<span class="nw">2026-08-27</span>, TDnet) — <a href="https://fs2.magicalir.net/tdnet/2026/4114/20260825525728.pdf">tdnet PDF</a> · Japan IR 요약 — <a href="https://japanir.jp/company/company-4114/ir/4114-20260827-01_wp_business_update/">japanir.jp</a></li>
+          <li>EastAsiaBrief(<span class="nw">2026-12-27</span>) — <a href="https://eastasiabrief.com/batteries-ev/nippon-shokubai-invests-43b-kitakyushu-produce-ev-lifsi-salt-2705">eastasiabrief.com</a></li>
+          <li>키움증권 천보 리포트(<span class="nw">2026-12-18</span>) — <a href="https://invest.kiwoom.com/inv/39655">invest.kiwoom.com</a></li>
+          <li>전자신문(피지티, <span class="nw">2026-12-14</span>) — <a href="https://www.etnews.com/20261214000287">etnews.com</a> · 隆众资讯(<span class="nw">2026-12-24</span>) — <a href="https://nenghua.mysteel.com/a/26122417/82F8C40B5E789937.html">mysteel.com</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= 04 ================= -->
+    <section class="brief">
+      <div class="brief-head">
+        <span class="num">04</span>
+        <span class="chip">규제 캘린더</span>
+        <h2>美 배터리 232조 의견기한 <span class="nw">2027-01-15</span>로 연장 · EU 배터리 여권 D-46 — 1분기 마감 두 개</h2>
+      </div>
+      <p class="lead"><b>한 줄:</b> 美 BIS가 배터리·파생제품 232조 국가안보 조사 의견기한을 <span class="nw">1월 6일</span>에서 <span class="nw">1월 15일</span>로 8일 연장했습니다. EU 배터리 여권은 이번 호 발행일 기준 <span class="nw">D-46</span>(<span class="nw">2027-02-18</span>)이고, 접근권한 이행법은 2027년 1분기로 밀려 있습니다.</p>
+
+      <div class="part">
+        <div class="part-label"><i></i>무슨 일인가요</div>
+        <ul>
+          <li>美 상무부 산업안보국(BIS)은 <span class="nw">12월 16일</span> 연방관보(91 FR 82999)에 게재한 「배터리 및 파생제품 수입에 대한 232조 국가안보 조사」 의견 요청의 기한을 <b><span class="nw">2027년 1월 6일</span>에서 <span class="nw">1월 15일</span>로 8일 연장</b>했습니다. 연장 공고(FR Doc. 2026-26454, docket BIS-2026-0199, X-RIN 0694-XC148)는 <span class="nw">12월 23일</span> 접수돼 <b><span class="nw">12월 29일</span> 연방관보에 게재</b>됩니다.</li>
+          <li>이 공고는 <b>의견기한만 옮깁니다.</b> 관세나 쿼터 등 무역조치를 발표하는 문서가 아닙니다. 의견은 regulations.gov(BIS-2026-0199)로 제출합니다.</li>
+          <li>EU 배터리 여권은 규정 (EU) 2023/1542 제77조에 따라 <b><span class="nw">2027년 2월 18일</span></b>부터 경량운송수단(LMT)·EV·2kWh 초과 산업용 배터리에 의무화됩니다. 이번 호 발행일(<span class="nw">2027-01-03</span>) 기준 <b><span class="nw">D-46</span></b>입니다. 같은 날부터 규정 제13조제6항에 따라 모든 배터리에 QR코드가 붙습니다.</li>
+          <li>하위법령은 아직입니다. 집행위원회의 디지털 제품 여권(DPP) 일정에서 배터리 여권 <b>접근권한 이행법</b>은 2026년 4분기에서 <b>2027년 1분기</b>로 옮겨졌습니다(<span class="nw">11월 29일</span> 확인). 접근권한 초안 이행규정은 <span class="nw">10월 26일</span> WTO TBT에 통보돼(G/TBT/N/EU/1248) <span class="nw">12월 25일</span>까지 의견을 받았습니다. DPP 레지스트리는 <span class="nw">2026년 7월 20일</span>부터 운영 중입니다.</li>
+          <li><span class="nw">2월 18일</span>에 모든 정보가 필요한 것은 아닙니다. 탄소발자국·재생원료·실사 정보는 시행일이 따로 있고, 공급망 실사 보고서는 규정 제48조제2항에 따라 2027년 8월부터 요구됩니다. 2월에 당장 요구되는 것은 기본 식별·제조·특성 정보와 QR 연결입니다.</li>
+        </ul>
+      </div>
+
+      <div class="part why">
+        <div class="part-label"><i></i>왜 중요한가요</div>
+        <ul>
+          <li><b>232조 조사는 관세보다 '범위'가 중요합니다.</b> 배터리와 파생제품(배터리를 포함한 제품·부품)이 조사 대상입니다. 의견기한이 <span class="nw">1월 15일</span>로 밀린 만큼 업계·협회가 원가·공급망·의존도 자료를 낼 창구가 2주 길어졌습니다. 국내 소재·장비 기업도 미국 고객사나 협회를 통해 의견을 낼 수 있습니다.</li>
+          <li><b>EU 배터리 여권은 데이터가 관문입니다.</b> 소재·부품 기업은 여권 발급자가 아니라 셀메이커·완성차에 데이터를 주는 공급자입니다. 1월에는 <b>(1) 대상 분류</b> — 제품별로 여권 대상인지 QR만 필요한지, 어떤 사업자 역할인지 정리. <b>(2) 식별자</b> — <span class="nw">2027-02-18</span>까지 계속 열리는 웹 주소와 개체 단위 고유식별자 준비. <b>(3) 데이터 창구</b> — 공정별 에너지·원료 사용량, 원산지·제련·배치 추적 문서의 책임자 지정을 마쳐야 합니다.</li>
+          <li>두 일정을 한 줄로 보면 <b><span class="nw">1월 15일</span>까지 232조 의견, <span class="nw">2월 18일</span>까지 EU 여권 데이터</b>입니다. 접근권한 이행법이 1분기에 나오면 여권의 비공개 정보 범위가 정해지므로, 1분기 안에 계약서에 데이터 이전 조항(서비스 제공자 변경·중단 시)을 넣어 두는 것이 안전합니다.</li>
+        </ul>
+      </div>
+
+      <div class="src">
+        <div class="src-label">출처</div>
+        <ul>
+          <li>연방관보 사전공개(FR Doc. 2026-26454, <span class="nw">2026-12-29</span> 게재 예정) — <a href="https://www.federalregister.gov/public-inspection/2026-26454/request-for-comments-section-232-national-security-investigation-of-imports-of-batteries-and-their">federalregister.gov</a> · Transport News(<span class="nw">2026-12-25</span>) — <a href="https://transportnews.net/a/bis-extends-section-232-batteries-comment-deadline-january-15-2027">transportnews.net</a></li>
+          <li>EU 집행위 디지털 제품 여권 안내 — <a href="https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en">ec.europa.eu</a> · 배터리 여권 FAQ(<span class="nw">2026-09-30</span>) — <a href="https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en">ec.europa.eu</a></li>
+          <li>DPPCompliance(<span class="nw">2026-12-06</span>) — <a href="https://www.dppcompliance.com/updates/2026-11-29-battery-access-rights-q1-2027/">dppcompliance.com</a> · TBT 통보 G/TBT/N/EU/1248 — <a href="https://technical-barriers-trade.ec.europa.eu/en/notification/41130">ec.europa.eu</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= 05 ================= -->
+    <section class="brief">
+      <div class="brief-head">
+        <span class="num">05</span>
+        <span class="chip">제약·바이오</span>
+        <h2>바이오 CDMO 특별법 <span class="nw">2026-12-31</span> 시행 — 식약처, 적합인증 평가 절차 공무원지침서 제정</h2>
+      </div>
+      <p class="lead"><b>한 줄:</b> 세계 첫 바이오의약품 CDMO 특별법이 <span class="nw">12월 31일</span> 시행됩니다. 식약처는 <span class="nw">12월 24일</span> 적합인증 적용범위와 평가 절차를 담은 공무원지침서(지침서-1104-01)를 제정했습니다.</p>
+
+      <div class="part">
+        <div class="part-label"><i></i>무슨 일인가요</div>
+        <ul>
+          <li>「바이오의약품 위탁개발생산 기업 등의 규제지원에 관한 특별법」(법률 제21297호, 2025-12-30 제정)이 <b><span class="nw">2026년 12월 31일</span></b> 시행됩니다. 시행령은 대통령령 제36945호(2026-12-15 제정)로 같은 날 시행됩니다. 식약처는 "세계 최초의 CDMO 특별법"이라고 밝혔습니다.</li>
+          <li>주요 내용은 ① 수출 목적의 <b>바이오의약품 수출제조업 등록제</b> 신설(제5조), ② 수출제조업자의 제형·제조방법별 <b>GMP 적합인증</b>(제9조, 갱신 제10조, 취소 제11조)의 법적 근거 명확화, ③ <b>바이오의약품 원료물질(세포은행·세포주·벡터·배양배지 등) 제조·품질 인증제</b>(제12조), ④ 제조시설 기술자문 등 규제지원(제14조), ⑤ CDMO용 원료의약품·원료물질 <b>수입절차 특례</b>(제15조), ⑥ 전문인력 양성(제16조)입니다.</li>
+          <li>식약처는 <span class="nw">12월 24일</span> 「바이오의약품 위탁개발생산 및 품질관리기준 적합인증 평가 절차」 <b>공무원지침서(등록번호 지침서-1104-01, 바이오의약품품질관리과)</b>를 제정했습니다. 특별법 시행에 맞춰 적합인증 적용범위와 평가 등 세부 업무절차를 정한 것입니다. 고시·등록일은 <span class="nw">2026년 12월 24일</span>입니다.</li>
+          <li>경과조치: 법 시행 당시 종전 지침에 따라 적합판정을 받은 자로서 유효기간이 남아 있으면 적합인증을 받은 것으로 봅니다. 잔여기간이 6개월 미만이면 시행일부터 6개월, 6개월 이상이면 잔여기간이 적합인증 유효기간이 됩니다(부칙 제2조).</li>
+          <li>가장 먼저 체감할 변화는 수입 절차입니다. CDMO에 쓰이는 원료의약품과 배양배지 등 원료물질은 국내 품목허가가 없어도 <b>표준통관예정보고만으로</b> 들여올 수 있게 됩니다. 아주경제는 수입 행정 처리가 약 일주일에서 1~2일로 줄어들 것으로 봤습니다.</li>
+          <li>기대와 과제가 함께 있습니다. 한국보건산업진흥원은 2027년 바이오의약품 수출을 82억 2,000만 달러(전년 대비 +9.5%, 전체 의약품 수출의 63.3%)로 전망합니다. 반면 세제 특례는 국회 심의에서 빠졌고, 기존 제조업 허가·GMP와의 이중 부담, 해외에서 식약처 인증을 얼마나 인정하느냐가 과제로 지적됩니다.</li>
+        </ul>
+      </div>
+
+      <div class="part why">
+        <div class="part-label"><i></i>왜 중요한가요</div>
+        <ul>
+          <li><b>CDMO와 원료물질 기업 모두에 '정부 인증'이라는 문서가 생깁니다.</b> 원료물질 인증은 세포배양 배지·세포주·벡터 같은 핵심 원료를 만드는 기업이 해외 고객사에 품질을 입증하는 수단입니다. 소모품·배지·일회용기기·분석장비까지 공급하는 관점에서는 CDMO 고객의 원료 인증과 공급자 평가 범위가 넓어지는 신호로 읽을 수 있습니다.</li>
+          <li><b>수출제조업 등록과 적합인증은 해외 수주용 '이력서'</b>입니다. <span class="nw">12월 24일</span> 지침서가 적용범위와 평가 절차를 정했으므로, 1분기에는 CDMO 거래처가 어떤 제형·제조방법으로 적합인증을 신청하는지, 그 과정에 어떤 검증(밸리데이션·일탈·데이터 완전성) 장비와 서비스가 필요한지 확인할 시점입니다.</li>
+          <li><b>원료물질 인증제는 국산 공급망 육성</b>이 목적입니다. 배양배지·세포주·벡터처럼 수입 의존도가 높은 원료의 국산화가 진행되면, 그 원료의 품질관리·분석 장비와 소모품 수요도 함께 따라옵니다.</li>
+        </ul>
+      </div>
+
+      <div class="src">
+        <div class="src-label">출처</div>
+        <ul>
+          <li>식약처 공무원지침서(<span class="nw">2026-12-24</span>) — <a href="https://www.mfds.go.kr/brd/m_1059/view.do?seq=15328">mfds.go.kr</a></li>
+          <li>국가법령정보센터 특별법(법률 제21297호) — <a href="https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=015006&amp;lsRvsGubun=all">law.go.kr</a> · 시행령(대통령령 제36945호) — <a href="https://www.law.go.kr/lsInfoP.do?lsiSeq=292681">law.go.kr</a></li>
+          <li>법제처 보도자료(<span class="nw">2026-12-01</span>) — <a href="https://www.moleg.go.kr/boardDownload.es?bid=0048&amp;list_no=161002&amp;seq=2">moleg.go.kr</a> · 의학신문(<span class="nw">2026-11-19</span>) — <a href="https://www.bosa.co.kr/news/articleView.html?idxno=3016718">bosa.co.kr</a></li>
+          <li>아주경제(<span class="nw">2026-12-22</span>) — <a href="https://www.ajunews.com/view/20261222145432553">ajunews.com</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= 06 ================= -->
+    <section class="brief">
+      <div class="brief-head">
+        <span class="num">06</span>
+        <span class="chip gmp">제약·GMP</span>
+        <h2><span class="nw">12/29</span> 무균 GMP 마지막 단계 · 'GMP 원스트라이크 아웃' 대법원 첫 확정 · FDA 제3자 제조소 cGMP 결함 CRL</h2>
+      </div>
+      <p class="lead"><b>한 줄:</b> <span class="nw">12월 29일</span> 무균 원료의약품 전체와 PUPSIT·동결건조기 조항이 시행됩니다. 같은 달 대법원은 'GMP 원스트라이크 아웃' 취소 처분을 확정했고, FDA는 제3자 제조소 cGMP 결함만으로 CRL을 냈습니다.</p>
+
+      <div class="part">
+        <div class="part-label"><i></i>무슨 일인가요</div>
+        <ul>
+          <li><b>무균 GMP 별표 1 마지막 단계(<span class="nw">12/29</span>)</b>: 「의약품 제조 및 품질관리에 관한 규정」 별표 1(무균의약품 제조)은 <span class="nw">2023-12-28</span> 전면 개정(고시 제2023-94호) 뒤 단계적으로 시행됩니다. 무균 완제의약품은 <span class="nw">2025-12-29</span>부터 적용됐고, <b><span class="nw">2026-12-29</span></b>에 ① <b>제8.10호자목 PUPSIT</b>(필터 사용 전 멸균 후 완전성 시험), ② <b>제8.13호다목 동결건조기 간섭 최소화 설계·멸균 빈도</b>(수동 적재·하역은 적재 전 매번 멸균), ③ <b>무균 원료의약품 전체</b>가 시행됩니다.</li>
+          <li>식약처는 시행을 한 달 앞둔 <span class="nw">11월 27일</span> 민원인 안내서 두 건 — 「필터 사용 전 멸균 후 완전성 시험(PUPSIT) 수행 시 고려사항」(안내서-1559-01)과 「동결건조공정 중 작업원 간섭 최소화 관련 고려사항」(안내서-1560-01) — 을 제정했고, <span class="nw">10월 29일</span>에는 PUPSIT·동결건조 사례를 추가한 「바이오 무균의약품 제조 규정 적용 사례집」(안내서-1446-02)을 냈습니다. <span class="nw">12월 18일</span>에는 PIC/S 임상시험용 의약품 GMP를 반영한 고시 개정(제2026-89호)이 시행됐습니다.</li>
+          <li><b>'GMP 원스트라이크 아웃' 대법원 확정</b>: 대법원은 <span class="nw">12월 3일</span> 한국휴텍스제약의 GMP 적합판정(내용고형제) 취소처분 취소소송에서 원고 패소 원심을 심리불속행 기각으로 확정했습니다. 식약처는 2023년 7월 특별기획점검에서 이 회사가 레큐틴정 등 6개 품목의 첨가제를 허가와 다르게 늘리거나 줄이고 제조기록서를 거짓 작성한 사실을 적발해 2024년 1월 적합판정을 취소했습니다. 위반 규모는 136개 제조단위에 달했습니다.</li>
+          <li>연합뉴스(<span class="nw">12/27</span>)에 따르면 제도 시행 이후 취소 처분을 받은 업체는 <b>10곳</b>이지만 적합판정을 다시 받은 곳은 아직 <b>0곳</b>입니다. 한국신텍스제약은 재신청했으나 받지 못했고, 동구바이오제약은 항소심이 진행 중입니다. 국회는 2026년 10월 약사법을 개정해 위반 정도에 따라 최대 6개월의 <b>효력정지</b>를 할 수 있게 했고, 개정법은 <b>2027년 4월 시행</b>(기존 처분 소급 적용 없음)입니다.</li>
+          <li><b>FDA 제3자 제조소 cGMP 결함 CRL</b>: FDA는 <span class="nw">12월 18일</span> Hansa Biopharma의 이믈리피다제(imlifidase) BLA(고감작 신장이식 환자 탈감작)에 완전응답서한(CRL)을 보냈습니다. 사유는 <b>제3자 제조소의 cGMP 준수 결함</b>이며, 임상 안전성·유효성 데이터 결함이나 추가 임상 요구는 없었습니다. Hansa는 FDA와 Type A 회의를 요청할 계획이고, 유럽에서는 <span class="nw">12월 28일</span> CHMP가 조건부 허가를 표준 허가로 전환하는 심사를 시작했습니다.</li>
+        </ul>
+      </div>
+
+      <div class="part why">
+        <div class="part-label"><i></i>왜 중요한가요</div>
+        <ul>
+          <li>세 사건이 같은 방향을 가리킵니다: <b>데이터 완전성과 제조소 현장 실사.</b> 원스트라이크 아웃은 허위 기록 한 번으로 제형 전체의 생산이 멈출 수 있다는 것을 대법원 판결로 확정했고, FDA CRL은 임상 데이터가 좋아도 위탁 제조소의 cGMP 결함 하나로 허가가 멈춘다는 사례입니다.</li>
+          <li>2027년 1분기 GMP 실사 대비 핵심은 셋입니다. <b>(1) 데이터 완전성</b> — 제조기록서·밸리데이션 문서의 조작 불가, 수정 이력·감사추적. <b>(2) 세척 검증과 오염관리전략(CCS)</b> — 품목별·도구별 세척 매트릭스, 최악 조건, 세척 후 보관 기간. <b>(3) 공급자 실사</b> — 무균 원료 제조소의 CCS와 위탁 제조소(제3자 제조소)의 cGMP 이력까지 공급자 평가 범위에 넣기.</li>
+          <li>장비·검증 수요 관점에서는 무균 충전·차압·환경모니터링·동결건조기·필터 완전성 시험 장비와 함께, <span class="nw">12/29</span> 시행 조항에 맞춘 <b>PUPSIT·동결건조 적격성평가와 컴퓨터화 시스템 밸리데이션(CSV)</b>이 1분기 문의 주제가 될 가능성이 큽니다.</li>
+        </ul>
+      </div>
+
+      <div class="src">
+        <div class="src-label">출처</div>
+        <ul>
+          <li>DI Forum Newsletter Vol.11(<span class="nw">2026-11-28</span>) — <a href="https://diforum.org/2026-11-mfds-sterile-annex1.html">diforum.org</a> · REGNA(<span class="nw">2026-11-27</span>) — <a href="https://regna.tailgatelab.com/news/mfds-sterile-pupsit-lyophilization-guidelines-2026-11">regna.tailgatelab.com</a></li>
+          <li>식약처 GMP 정책정보(기술 자료집 2건, <span class="nw">2026-11-27</span>) — <a href="https://mfds.go.kr/brd/m_522/list.do">mfds.go.kr</a> · 「바이오 무균의약품 제조 규정 적용 사례집」(안내서-1446-02, <span class="nw">2026-10-29</span>) — <a href="https://mfds.go.kr/brd/m_1060/down.do?brd_id=data0011&amp;data_tp=A&amp;file_seq=1&amp;seq=15985">mfds.go.kr</a></li>
+          <li>연합뉴스(<span class="nw">2026-12-27</span>) — <a href="https://www.yna.co.kr/view/AKR20261214069700017">yna.co.kr</a> · 데일리팜(<span class="nw">2026-12-04</span>) — <a href="https://www.dailypharm.com/user/news/345384">dailypharm.com</a></li>
+          <li>Hansa Biopharma 보도자료(<span class="nw">2026-12-18</span>) — <a href="https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/">hansabiopharma.com</a></li>
+          <li>BioPharm International(<span class="nw">2026-12-21</span>) — <a href="https://www.biopharminternational.com/view/fda-issues-complete-response-letter-for-hansa-s-imlifidase-over-manufacturing-deficiencies">biopharminternational.com</a> · RTTNews(<span class="nw">2026-12-21</span>) — <a href="https://www.rttnews.com/3724710/hansa-hnsa-st-gets-fda-complete-response-letter-for-imlifidase-ema-validates-full-eu-filing.aspx">rttnews.com</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= CHECKPOINT ================= -->
+    <section class="checkpoint">
+      <h2 class="sec-title"><span>2026년 마지막 주 ~ 2027년 2월 체크리스트</span></h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>날짜</th><th>일정</th><th>무엇을 준비하나</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="date"><span class="nw">12/29</span> (화)</td><td data-label="일정">무균 GMP 별표 1 마지막 단계 시행 — 무균 원료의약품 전체·PUPSIT·동결건조기(제8.13호다목)</td><td data-label="무엇을 준비하나">오염관리전략(CCS)·세척 검증·PUPSIT 위험평가·동결건조 간섭 기록 정비</td></tr>
+            <tr><td class="date"><span class="nw">12/31</span> (목)</td><td data-label="일정">바이오의약품 CDMO 특별법 시행 + 적합인증 평가 절차 지침서(지침서-1104-01) 적용</td><td data-label="무엇을 준비하나">수출제조업 등록·제형별 적합인증 준비, 경과조치(잔여 유효기간) 확인</td></tr>
+            <tr><td class="date"><span class="nw">1/1</span> (금)</td><td data-label="일정">美 45X 비PFE 원가비율 65%·48E ESS 60% 상향, 中 배터리 수출 부가가치세 환급 전면 폐지</td><td data-label="무엇을 준비하나">비중국 LFP·전구체·전해액 공급망의 원산지·지배구조 증빙</td></tr>
+            <tr><td class="date"><span class="nw">1/5</span> (화)</td><td data-label="일정">美 BIS 블랙매스 확대 규칙 효력 발생 <span class="nw">(~2027-08-27)</span></td><td data-label="무엇을 준비하나">폐배터리·블랙매스 수출입 경로와 Schedule B 코드 확인</td></tr>
+            <tr><td class="date"><span class="nw">1/6~9</span></td><td data-label="일정">CES 2027 (미국 라스베이거스, 미디어데이 <span class="nw">1/4~5</span>)</td><td data-label="무엇을 준비하나">AI 데이터센터·ESS·로봇용 원통형 배터리 동향</td></tr>
+            <tr><td class="date"><span class="nw">1/15</span> (금)<small>18:00</small></td><td data-label="일정">美 BIS 배터리 232조 조사 의견 마감(<span class="nw">BIS-2026-0199</span>) · 충북TP 「2027년 이차전지 기술시장 경쟁력강화 지원」 접수 마감</td><td data-label="무엇을 준비하나">관세·공급망 의존도 의견 제출 창구, 도내 본사·사업장 법인(기업당 1.1억 원)</td></tr>
+            <tr><td class="date"><span class="nw">1/25</span> (월)</td><td data-label="일정">2026년 2기 부가가치세 확정신고·납부 (개인 7~12월분·간이 1년분)</td><td data-label="무엇을 준비하나">10월 예정고지 기납부세액 차감·매입세금계산서 대조</td></tr>
+            <tr><td class="date"><span class="nw">2/14</span> (일)</td><td data-label="일정">인터배터리 2027 무료 사전등록 마감</td><td data-label="무엇을 준비하나"><span class="nw">3/10~12</span> 코엑스, 바이어·업계종사자 명함 첨부</td></tr>
+            <tr><td class="date"><span class="nw">2/18</span> (목)</td><td data-label="일정">EU 배터리 여권 의무화(<span class="nw">D-46</span>) + 전 배터리 QR코드 (제13조제6항)</td><td data-label="무엇을 준비하나"><span class="nw">2027-02-18</span> 이후 EU 출시분부터, 역할·고유식별자·데이터 소스 점검</td></tr>
+            <tr><td class="date"><span class="nw">3/10~12</span> (수~금)</td><td data-label="일정">인터배터리 2027 (서울 코엑스)</td><td data-label="무엇을 준비하나">셀·소재·장비·ESS 부스, 소싱 미팅 사전 예약</td></tr>
+            <tr><td class="date"><span class="nw">2027년 4월</span></td><td data-label="일정">개정 약사법 시행 — GMP 적합판정 취소 대신 최대 6개월 효력정지 가능</td><td data-label="무엇을 준비하나">데이터 완전성·기록 관리 점검(기존 처분은 소급 적용 없음)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tip"><b>날짜별 확인:</b> <span class="nw">12/29</span>(화) 무균 별표 1 시행, <span class="nw">12/31</span>(목) CDMO 특별법 시행, <span class="nw">12/29</span>(화) 232조 의견기한 연장 공고 연방관보 게재.</p>
+      <p class="tip"><b>2분기 이후 일정:</b> <span class="nw">2027-06-18</span> 임상시험용의약품 표시 규정(고시 제2026-88호) 시행, 2027-08 EU 공급망 실사 보고서 의무(규정 제48조제2항), 2027년 9월 중국 리튬이온 배터리 소비세 4%.</p>
+      <p class="tip">KEIT 인터넷공시는 과제 신청 접수가 아닌 <b>의견수렴 단계</b>입니다. 출처: <a href="https://www.federalregister.gov/public-inspection/2026-26454/request-for-comments-section-232-national-security-investigation-of-imports-of-batteries-and-their">연방관보 사전공개</a> · <a href="https://www.cbtp.or.kr/bbs/view.do?key=2608180019&amp;pstSn=2612160006">충북테크노파크 모집공고</a> · <a href="https://interbattery.or.kr/sub-5-1?hl=ko">인터배터리 2027</a></p>
+    </section>
+
+    <!-- ================= SALON HIGHLIGHT ================= -->
+    <section class="salon">
+      <h2 class="sec-title">과학 살롱 하이라이트 — 515편 돌파, 다섯 갈래 100화 특집</h2>
+      <p><span class="nw">2026년 12월 28일</span> 기준 그린바이오 과학 살롱은 <b>515편</b>을 넘어섰습니다(이번 호를 더하면 516편). 라디오 104편 · 4컷 131편 · 쇼츠 117편 · 사운드 52편 · 인포그래픽 102편 · 주말 노트 3호 · 뉴스레터(이번 호 포함) 3호 · 시네마틱 루프 2편 · 크리스마스 특별편 2종입니다. 다섯 갈래가 100화(호) 고지를 넘었습니다.</p>
+      <ul class="ms">
+        <li><span class="chip">라디오 100화</span><b>재현성 — 어제와 똑같은 오늘을 만드는 법</b></li>
+        <li><span class="chip">4컷 100화</span><b>두 실험실, 안전을 설계하다</b></li>
+        <li><span class="chip">쇼츠 100화</span><b>탄산리튬, 배터리와 약</b></li>
+        <li><span class="chip">인포그래픽 100호</span><b>배터리 여권 vs 바이오 GMP — 기록·추적</b></li>
+        <li><span class="chip">사운드 50호</span><b>불을 끄는 연말 연구실 — 마지막 스탠드의 온기</b></li>
+      </ul>
+      <p><b>크리스마스 특별편</b> 「영하 10°C 크리스마스, 배터리와 약품이 추위를 견디는 법」은 <span class="nw">12월 25일</span> YouTube 쇼츠와 Instagram 특별 카드로 공개했습니다. <b>최신 회차</b>는 라디오 104화 「무균 공정 시뮬레이션(Media Fill)」, 4컷 131화 「펩타이드 의약품(GLP-1)」, 인포그래픽 102호 「HPLC 검출기 3총사」, 사운드 52호 「겨울 오후의 항온항습 챔버」입니다. 여덟 갈래 작품은 그린바이오 과학 살롱 웹진에서 볼 수 있습니다.</p>
+    </section>
+
+    <!-- ================= WATCHPOINTS ================= -->
+    <section class="watch">
+      <h2 class="sec-title">2027년 1분기 관전 포인트 3가지</h2>
+      <div class="wp">
+        <h3><em>①</em>LFP·NCM·LiFSI — 소재의 원산지가 곧 수주 조건</h3>
+        <p>국내 첫 LFP 양극재 양산 출하(<span class="nw">12/22</span>), 중국산 NCM 양극재 수입 비중 98.3%, 닛폰쇼쿠바이의 LiFSI 3,000t/y 투자가 같은 주에 겹쳤습니다. 세 소식의 공통분모는 <b>Non-PFE 원산지 증빙</b>입니다. <span class="nw">2027년 1월 1일</span>부터 미국 45X 비PFE 원가비율은 65%로 오르고, 같은 날 중국은 배터리 수출 부가세 환급을 없앱니다. 소재를 파는 쪽도 사는 쪽도 "어디서 만들어 누가 자본을 댔는가"를 문서로 답할 수 있어야 견적이 이어집니다.</p>
+      </div>
+      <div class="wp">
+        <h3><em>②</em><span class="nw">1월 15일</span> 232조, <span class="nw">2월 18일</span> EU 배터리 여권 — 1분기는 '마감표'다</h3>
+        <p>美 BIS는 배터리 232조 조사 의견기한을 <span class="nw">1월 15일</span>로 늦췄고, EU 배터리 여권은 발행일 기준 <span class="nw">D-46</span>입니다. 1월은 232조 의견을 낼 마지막 창구이고, <span class="nw">2월 18일</span>까지는 EU 여권의 기본 정보와 QR을 준비해야 합니다. 접근권한 이행법이 1분기에 나오면 비공개 정보 범위가 정해집니다. <b>1월 안에 역할·식별자·데이터 창구를 정리</b>해 두는 것이 2월을 버티는 방법입니다.</p>
+      </div>
+      <div class="wp">
+        <h3><em>③</em><span class="nw">12/29</span> 무균 GMP·<span class="nw">12/31</span> CDMO 특별법·원스트라이크 아웃 확정 — GMP는 '기록과 실사'의 싸움</h3>
+        <p>무균 GMP 별표 1 마지막 단계(<span class="nw">12/29</span>)와 CDMO 특별법(<span class="nw">12/31</span>)이 같은 주에 시행되고, 'GMP 원스트라이크 아웃' 취소 처분은 대법원에서 확정됐으며, FDA는 제3자 제조소 cGMP 결함만으로 CRL을 냈습니다. 공통 키워드는 <b>데이터 완전성, 세척·오염관리, 위탁 제조소 실사</b>입니다. 장비·검증 수요는 PUPSIT·동결건조 적격성평가와 CSV, 공급자 실사 서류 쪽으로 먼저 옵니다.</p>
+      </div>
+    </section>
+
+    <!-- ================= APPENDIX ================= -->
+    <section class="appendix">
+      <h2 class="sec-title">부록 · 링크드인 / 사내 공유용 5줄 요약</h2>
+      <p class="hint">아래 다섯 줄을 그대로 복사해 게시하거나 사내 메신저로 공유해 보세요.</p>
+      <ol>
+        <li>포스코퓨처엠, <span class="nw">12/22</span> 포항에서 국내 첫 LFP 양극재 양산 출하 — 북미 ESS용 고밀도 3세대, <span class="nw">2027년 초</span> 국내 배터리 3사 공급.</li>
+        <li>1~11월 중국산 NCM 양극재 수입 19억 4,760만 달러(+60.9%), 비중 98.3%. 중국은 <span class="nw">2027-01-01</span>부터 배터리 수출 부가가치세 환급 전면 폐지.</li>
+        <li>닛폰쇼쿠바이, 키타큐슈에 LiFSI 3,000t/y 설비 약 430억 엔 투자 — 2028년 12월 가동, 21.4GWh분.</li>
+        <li>美 BIS 배터리 232조 의견기한 <span class="nw">2027-01-15</span>로 연장(원래 1/6), EU 배터리 여권은 <span class="nw">D-46</span>(<span class="nw">2027-02-18</span>) — <span class="nw">1/15</span> 232조, <span class="nw">2/18</span> EU 여권.</li>
+        <li><span class="nw">12/31</span> 바이오 CDMO 특별법 시행·<span class="nw">12/24</span> 적합인증 평가 절차 지침서, <span class="nw">12/29</span> 무균 GMP 마지막 단계 시행, 'GMP 원스트라이크 아웃' 대법원 확정, FDA 제3자 제조소 cGMP 결함 CRL.</li>
+      </ol>
+    </section>
+
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="company">그린바이오소재과학 <span>·</span> <a href="https://www.greenbioms.com">www.greenbioms.com</a> <span>·</span> <a href="mailto:greenbioms@gmail.com">greenbioms@gmail.com</a></div>
+    <p class="notes">본 브리프는 공개된 공시·고시·관보·보도자료를 정리한 것으로 투자 권유가 아닙니다. 원문 링크에서 최신 내용을 확인해 주세요.</p>
+    <div class="stamp">그린바이오 과학 살롱 · 주간 과학·소재 3분 뉴스레터 Vol.03 · 발행일 <span class="nw">2027-01-03</span> (KST) · 작성·최종 수정 <span class="nw">2026-12-28</span> 08:40 (KST)</div>
+  </footer>
+
+</article>
+</div>
+</body>
+</html>
