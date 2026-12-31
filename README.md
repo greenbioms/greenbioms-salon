@@ -1,10 +1,10 @@
-# 그린바이오 과학 살롱 · VOL.01 (527편)
+# 그린바이오 과학 살롱 · VOL.01 (528편)
 
-그린바이오소재과학의 취미 작품 여덟 갈래와 크리스마스 특별편 2종, **오백스물일곱 편**을 한곳에서 보고 듣는 **무료 정적 웹진**입니다.
+그린바이오소재과학의 취미 작품 여덟 갈래와 크리스마스 특별편 2종, **오백스물여덟 편**을 한곳에서 보고 듣는 **무료 정적 웹진**입니다.
 
 - 최종 업데이트: **2026-12-31 (KST)**
 - 구성: `index.html` + `assets/` (CSS · JS · 웹폰트 · 미디어 · 이미지 · 뉴스레터 HTML) + `robots.txt` · `404.html`
-- 미리보기: `salon_527_desktop.png` · `salon_527_mobile.png` (라이브), `_local527_*.png` (로컬)
+- 미리보기: `salon_528_desktop.png` · `salon_528_mobile.png` (라이브), `_local528_*.png` (로컬)
 - 최적화: 모든 `<audio>` · `<video>` 태그를 **`preload="none"`**으로 통일했습니다(283개). 첫 화면에서는 미디어를 내려받지 않고, 재생 버튼을 누를 때 해당 파일만 불러옵니다.
 
 ## 배포
@@ -24,7 +24,7 @@ python3 -m http.server 8000
 # → http://localhost:8000
 ```
 
-## 수록 작품 (527편)
+## 수록 작품 (528편)
 
 | 갈래 | 편수 | 범위 |
 |---|---|---|
@@ -32,7 +32,7 @@ python3 -m http.server 8000
 | 🎨 4컷 연구실 | 133화 | 제1화 실험실 막내 리튬의 이중생활 ~ 제133화 CAR-T 세포 치료제 (1080×1080) |
 | 🎬 1분 과학 모션 쇼츠 | 117편 | 제1화 양극재가 뭐길래 ~ 제117화 CAR-T 세포치료제 (1080×1920 · 0:45~0:55) |
 | 🎵 작업실 사운드·징글 | 54곡 | 1호 밤 10시 작업실 ~ 54호 연말의 초저온 냉동고 (각 60초) |
-| 🔭 주말 호기심 노트 | 3호 | 1호 2026-12-19~20 · 2호 12-26~27 · 3호 2026-12-31~2027-01-03 서울 (각 4곳 + 동선) |
+| 🔭 주말 호기심 노트 | 4호 | 1호 2026-12-19~20 · 2호 12-26~27 · 3호 2026-12-31~2027-01-03 · 4호 2027-01-02~03 서울 (각 4곳 + 동선) |
 | 📊 한눈에 비교 인포그래픽 | 104호 | 1호 NCM vs LFP 양극재 ~ 104호 분말 유동성 3지표 (1080×1350) · 101·102호 1차 출처 정정본 |
 | 📮 주간 과학·소재 뉴스레터 | 3권 | Vol.01 (2026-12-20) · Vol.02 (2026-12-27) · Vol.03 (2027-01-03) — 3분 브리프 HTML |
 | 🎞️ 시네마틱 루프 비주얼 | 2호 | 1호 겨울 오후 유리 실험실 · 2호 겨울 밤 연구실 (1280×720 · 60초 루프) |
@@ -40,7 +40,7 @@ python3 -m http.server 8000
 
 ## 유튜브 게시 메모
 
-YouTube `GreenBioMaterials` 채널(`@GreenBioMaterials-uq3sw`)에 쇼츠 **제1–11화**(1–7화는 2026-12-19 정비본 재업로드 새 링크)와 **1차 배치 8편(제12·13·14·21·26·35·40·50화)** 과 **2차 배치 8편(제15·22·23·24·25·27·29·32화)** 이 모두 공개되어 있습니다(총 27편 · 예약 0편). 크리스마스 특별편 쇼츠도 공개되어 있습니다(2026-12-31 KST oEmbed 실측, build_v527.py가 실측으로 구분). 웹진의 해당 카드에 **「YouTube에서 보기」/「YouTube 예약 공개」** 링크(`target=_blank`, `rel=noopener noreferrer`)를 연결했습니다.
+YouTube `GreenBioMaterials` 채널(`@GreenBioMaterials-uq3sw`)에 쇼츠 **제1–11화**(1–7화는 2026-12-19 정비본 재업로드 새 링크)와 **1차 배치 8편(제12·13·14·21·26·35·40·50화)** 과 **2차 배치 8편(제15·22·23·24·25·27·29·32화)** 이 모두 공개되어 있습니다(총 27편 · 예약 0편). 크리스마스 특별편 쇼츠도 공개되어 있습니다(2026-12-31 KST oEmbed 실측, build_v528.py가 실측으로 구분). 웹진의 해당 카드에 **「YouTube에서 보기」/「YouTube 예약 공개」** 링크(`target=_blank`, `rel=noopener noreferrer`)를 연결했습니다.
 
 | 화 | 제목 | YouTube URL | 상태 |
 |---|---|---|---|
@@ -69,7 +69,7 @@ YouTube `GreenBioMaterials` 채널(`@GreenBioMaterials-uq3sw`)에 쇼츠 **제1�
 - **비디오 120편**(쇼츠 118 + 시네마틱 루프 2): 세로 화면 그대로 재생, 편마다 타임라인 버튼으로 해당 장면부터 재생. 루프는 16:9 · 60초 영상입니다.
 - **4컷 만화 133화 · 인포그래픽 104호 · 크리스마스 특별 카드 1장**: 이미지를 누르면 라이트박스로 크게 봅니다. `ESC` 또는 바깥을 눌러 닫습니다.
 - **에세이·대본·제작 노트**: 접기/펼치기. 라디오 109화 전부에 사실 확인 표가 포함되어 있습니다.
-- **주말 호기심 노트 3호 · 주간 뉴스레터 3권**: 노트 3호는 본문 전체를 HTML로 수록, 뉴스레터는 `assets/newsletter/vol01.html`·`vol02.html`·`vol03.html`로 연결됩니다.
+- **주말 호기심 노트 4호 · 주간 뉴스레터 3권**: 노트 3호·4호는 본문 전체를 HTML로 수록, 뉴스레터는 `assets/newsletter/vol01.html`·`vol02.html`·`vol03.html`로 연결됩니다.
 - 모바일·태블릿 반응형, 스크롤 진행바, 현재 목차 표시, 상단 내비 9갈래(특별편 포함).
 - **`preload="none"` 최적화**: 모든 오디오·비디오(283개)가 재생 전까지 파일을 내려받지 않습니다.
 
@@ -80,19 +80,19 @@ YouTube `GreenBioMaterials` 채널(`@GreenBioMaterials-uq3sw`)에 쇼츠 **제1�
 ```bash
 cd work/hobby-webzine
 python3 sync_assets_v527.py   # work/hobby → assets/media 복사(라디오 107~109 · 사운드 54)
-python3 build_v527.py         # _index_v200_backup.html 기반으로 index.html 527편 재구성 + preload=none
+python3 build_v528.py         # _index_v200_backup.html 기반으로 index.html 528편 재구성(주말 노트 4호 포함) + preload=none
 python3 make_fonts.py         # 새 글자 포함 Pretendard 웹폰트 서브셋 5종 재생성
 ```
 
 - `sync_assets_v527.py` — 523편 이후 신규 자산 4개 복사(라디오 107~109 MP3, 사운드 54 MP3). 쇼츠·4컷·인포그래픽·뉴스레터 자산은 `sync_assets_v524.py`까지로 이미 반영되어 있습니다.
-- `build_v527.py` — 200편 `index.html`(백업 `_index_v200_backup.html`)을 기반으로 51~109화 라디오, 52~133화 4컷, 46~117화 쇼츠, 26~54호 사운드, 23~104호 인포그래픽, 뉴스레터 Vol.03, 크리스마스 특별편 섹션 09를 붙이고, 목차·히어로·챕터 문구와 유튜브 1·2차 배치 링크(oEmbed 실측으로 공개/예약 구분)를 붙인 뒤 모든 `<audio>`·`<video>` 태그를 `preload="none"`으로 바꿔 527편 `index.html`을 만듭니다.
+- `build_v528.py` — 200편 `index.html`(백업 `_index_v200_backup.html`)을 기반으로 51~109화 라디오, 52~133화 4컷, 46~117화 쇼츠, 26~54호 사운드, 23~104호 인포그래픽, **주말 호기심 노트 4호(2027-01-02~03, MD → HTML)**, 뉴스레터 Vol.03, 크리스마스 특별편 섹션 09를 붙이고, 목차·히어로·챕터 문구와 유튜브 1·2차 배치 링크(oEmbed 실측으로 공개/예약 구분)를 붙인 뒤 모든 `<audio>`·`<video>` 태그를 `preload="none"`으로 바꿔 528편 `index.html`을 만듭니다.
 - 웹폰트는 Pretendard 5종(400·500·600·700·800) 서브셋입니다. 새 문구에 글자가 빠져 보이면 `make_fonts.py`로 다시 만들면 됩니다.
 - 쇼츠의 구간 이동은 Range 요청을 지원하는 서버(Cloudflare Pages·`npx serve` 등)에서 바로 이동합니다.
 
 ## 검증
 
-- `verify_local527.py` — Range를 지원하는 로컬 서버에서 Chromium(Playwright)으로 527편·`preload="none"` 283개·미디어 283종 메타데이터 로딩·재생 전환·구간 이동·라이트박스(4컷 133·인포 104·특별 카드 1)·유튜브 링크 28건·사실 확인 표 109개·가로 넘침(1440/1024/834/768/390/360px)·콘솔 오류를 확인합니다. 75/75 통과(`_verify_local527.log`).
-- `verify_live527.py` — Cloudflare Pages 라이브(`https://greenbioms-salon.pages.dev`)에서 527편·`preload="none"`·유튜브 링크·미디어를 확인하고 `salon_527_desktop.png` · `salon_527_mobile.png`를 저장합니다(`_verify_live527.log`).
+- `verify_local528.py` — Range를 지원하는 로컬 서버에서 Chromium(Playwright)으로 528편·`preload="none"` 283개·미디어 283종 메타데이터 로딩·재생 전환·구간 이동·라이트박스(4컷 133·인포 104·특별 카드 1)·유튜브 링크 28건·사실 확인 표 109개·주말 노트 4호(제목·표 5개·네 곳·출처)·가로 넘침(1440/1024/834/768/390/360px)·콘솔 오류를 확인합니다. 79/79 통과(`_verify_local528.log`).
+- `verify_live528.py` — Cloudflare Pages 라이브(`https://greenbioms-salon.pages.dev`)에서 528편·`preload="none"`·유튜브 링크·주말 노트 4호·미디어를 확인하고 `salon_528_desktop.png` · `salon_528_mobile.png`를 저장합니다(`_verify_live528.log`).
 - `check_cf.sh` — 라이브(Cloudflare Pages) 자산 상태·Content-Type·Range 재확인용 스크립트.
 
 ## 개인정보
